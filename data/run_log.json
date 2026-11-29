@@ -1,70 +1,70 @@
 {
- "started": "2026-11-29T17:30+09:00",
+ "started": "2026-11-29T20:47+09:00",
  "model_match": {
   "earth": {
    "items": 5485,
-   "matched": 2132,
-   "by_yahoo": 275,
+   "matched": 2160,
+   "by_yahoo": 302,
    "ambiguous": 0,
-   "unmatched": 2406
+   "unmatched": 2378
   }
  },
  "x_hot": {
-  "posts": 728,
-  "items": 40,
-  "updated": "2026-11-29T05:03:58.288Z",
+  "posts": 750,
+  "items": 43,
+  "updated": "2026-11-29T11:04:11.604Z",
   "stats": {
-   "momonnusan": "初回 5件",
+   "momonnusan": "初回 13件",
    "MATCHANFIRE": "初回 5件",
    "TKC_sedori": "初回 5件",
-   "kitagawaKeikoji": "初回 5件",
+   "kitagawaKeikoji": "初回 6件",
    "mappy_fukugyo": "初回 5件",
-   "sedori_osaka": "初回 4件",
+   "sedori_osaka": "初回 6件",
    "sutti_kun_01": "5件",
-   "okaidoku_77": "初回 4件",
+   "okaidoku_77": "初回 5件",
    "pepusandeth": "初回 5件",
-   "Sunekajiri_Jon": "初回 6件"
+   "Sunekajiri_Jon": "初回 14件"
   }
  },
  "amazon": {
-  "targets": 17953,
+  "targets": 17974,
   "done": 0,
   "failed": 1,
   "last_error": "Amazon 403（{\"message\":\"Your account does not currently meet the eligibility requirements.\",\"reason\":\"AssociateNotEligible\",\"type\":\"AccessDeniedException\"}）",
   "stopped": "Amazon APIの利用資格がありません（403）"
  },
  "model_lookup": {
-  "todo": 2208,
+  "todo": 2175,
   "searched": 30,
-  "found": 24
+  "found": 26
  },
  "rakuten": {
-  "targets": 3562,
-  "done": 3562,
+  "targets": 3803,
+  "done": 3803,
   "failed": 0,
   "last_error": "",
   "stopped": ""
  },
  "yahoo": {
   "targets": 9000,
-  "done": 2504,
+  "done": 3928,
   "failed": 0,
   "errors": {},
   "last_error": "",
   "first_400": "",
   "stopped": "時間切れ（残りは次回）",
-  "skipped_not_due": 6038,
+  "skipped_not_due": 6297,
   "limited_429": 1,
   "first_429": "0件目のあと（開始から5秒）"
  },
  "item_check": {
-  "checked": 3496,
-  "changed": 24,
+  "checked": 1450,
+  "changed": 10,
   "failed": 0,
   "last_error": "",
   "disabled": false
  },
  "variants_fixed": 7,
- "finished": "2026-11-29T20:10+09:00",
- "items": 5651
+ "finished": "2026-11-29T23:28+09:00",
+ "items": 5640
 }
