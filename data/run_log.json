@@ -1,12 +1,12 @@
 {
- "started": "2026-11-29T14:49+09:00",
+ "started": "2026-11-29T17:30+09:00",
  "model_match": {
   "earth": {
    "items": 5485,
-   "matched": 2130,
+   "matched": 2132,
    "by_yahoo": 275,
    "ambiguous": 0,
-   "unmatched": 2408
+   "unmatched": 2406
   }
  },
  "x_hot": {
@@ -34,37 +34,37 @@
   "stopped": "Amazon APIの利用資格がありません（403）"
  },
  "model_lookup": {
-  "todo": 2209,
+  "todo": 2208,
   "searched": 30,
   "found": 24
  },
  "rakuten": {
-  "targets": 1080,
-  "done": 1080,
+  "targets": 3562,
+  "done": 3562,
   "failed": 0,
   "last_error": "",
   "stopped": ""
  },
  "yahoo": {
   "targets": 9000,
-  "done": 3926,
+  "done": 2504,
   "failed": 0,
   "errors": {},
   "last_error": "",
   "first_400": "",
   "stopped": "時間切れ（残りは次回）",
-  "skipped_not_due": 4470,
+  "skipped_not_due": 6038,
   "limited_429": 1,
   "first_429": "0件目のあと（開始から5秒）"
  },
  "item_check": {
-  "checked": 2127,
-  "changed": 13,
+  "checked": 3496,
+  "changed": 24,
   "failed": 0,
   "last_error": "",
   "disabled": false
  },
  "variants_fixed": 7,
- "finished": "2026-11-29T17:30+09:00",
- "items": 5654
+ "finished": "2026-11-29T20:10+09:00",
+ "items": 5651
 }
