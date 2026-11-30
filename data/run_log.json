@@ -1,12 +1,12 @@
 {
- "started": "2026-11-30T14:47+09:00",
+ "started": "2026-11-30T17:28+09:00",
  "model_match": {
   "earth": {
    "items": 5485,
-   "matched": 2238,
+   "matched": 2240,
    "by_yahoo": 392,
    "ambiguous": 0,
-   "unmatched": 2300
+   "unmatched": 2298
   }
  },
  "x_hot": {
@@ -34,37 +34,39 @@
   "stopped": "Amazon APIの利用資格がありません（403）"
  },
  "model_lookup": {
-  "todo": 2068,
+  "todo": 2067,
   "searched": 30,
   "found": 22
  },
  "rakuten": {
-  "targets": 3956,
-  "done": 3956,
+  "targets": 3069,
+  "done": 3069,
   "failed": 0,
   "last_error": "",
   "stopped": ""
  },
  "yahoo": {
   "targets": 9000,
-  "done": 3922,
-  "failed": 0,
-  "errors": {},
-  "last_error": "",
-  "first_400": "",
+  "done": 2513,
+  "failed": 1,
+  "errors": {
+   "HTTP 400": 1
+  },
+  "last_error": "GET失敗 https://shopping.yahooapis.jp/ShoppingWebService/V3/itemSearch: HTTP 400 '{\"Error\":{\"Code\":500,\"Message\":\"\\\\\"Request failed with status code 400\\\\\"\"}}'",
+  "first_400": "10458977962789: GET失敗 https://shopping.yahooapis.jp/ShoppingWebService/V3/itemSearch: HTTP 400 '{\"Error\":{\"Code\":500,\"Message\":\"\\\\\"Request failed with status code 400\\\\\"\"}}'",
   "stopped": "時間切れ（残りは次回）",
-  "skipped_not_due": 6926,
+  "skipped_not_due": 7555,
   "limited_429": 1,
   "first_429": "0件目のあと（開始から5秒）"
  },
  "item_check": {
-  "checked": 1990,
-  "changed": 14,
-  "failed": 1,
-  "last_error": "GET失敗 https://store.shopping.yahoo.co.jp/emedama/4549292119060.html: HTTP 404 '<!DOCTYPE html><html><head><meta charSet=\"utf-8\" data-next-head=\"\"/><link rel=\"stylesheet\" href=\"https://s.yimg.jp/images",
+  "checked": 2696,
+  "changed": 20,
+  "failed": 0,
+  "last_error": "",
   "disabled": false
  },
  "variants_fixed": 7,
- "finished": "2026-11-30T17:27+09:00",
- "items": 5533
+ "finished": "2026-11-30T20:08+09:00",
+ "items": 5526
 }
