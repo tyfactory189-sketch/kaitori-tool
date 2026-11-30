@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T05:06:50.174Z",
+ "updated": "2026-11-30T02:06:50.031Z",
  "posts": [
   {
    "alts": [],
@@ -29,16 +29,6 @@
    "text": "③ ヤフショのセール商品と照らし合わせる\nヤフショの商品検索APIでセール商品の情報を取得し、買取リストとJANコードや型番で照らし合わせます。現金で利益が出る商品やクーポンやポイント還元を含めると実質プラスになる商品をAIに挙げてもらいます。",
    "time": "2026-11-23T13:39:11.000Z",
    "url": "https://x.com/ennmatyama/status/2124860314932093409",
-   "q": "買取 利益 JAN"
-  },
-  {
-   "alts": [],
-   "author": "tamao_hinan",
-   "cards": [],
-   "pinned": false,
-   "text": "Amazon通知垢やり方\n今メイン垢(\n@tamacoin_tamao\n)で回している通知垢のやり方\n\nプロンプト↓↓\nAmazonセールの「買取最高 − 実質価格 > 0」の商品を常時監視し、見つけ次第、Xへ1商品1投稿で予約投稿する仕組みを作って、指定の終了時刻まで止めずに動かして。\n\n# 目的\n-",
-   "time": "2026-10-13T00:21:25.000Z",
-   "url": "https://x.com/tamao_hinan/status/2109801648369684559",
    "q": "買取 利益 JAN"
   },
   {
@@ -73,6 +63,56 @@
   },
   {
    "alts": [],
+   "author": "hatopo0616",
+   "cards": [],
+   "pinned": false,
+   "text": "",
+   "time": "2026-11-29T22:57:13.000Z",
+   "url": "https://x.com/hatopo0616/status/2127175076122595664",
+   "q": "買取 利益 型番"
+  },
+  {
+   "alts": [],
+   "author": "mintle_tcg",
+   "cards": [],
+   "pinned": false,
+   "text": "同じカード番号なのに、買取価格が100倍違うことがある。\n\nカード名も同じ。\nイラストも同じ。\n型番も同じ。\n\n違うのはレアリティ。\n\n「買取価格より安く売ってる！」\nと思って飛びつく前に、必ず仕様を確認したい。\n\nお宝を発見したつもりが、自分がお店のお宝になってしまう",
+   "time": "2026-11-29T11:00:04.000Z",
+   "url": "https://x.com/mintle_tcg/status/2126994599239377063",
+   "q": "買取 利益 型番"
+  },
+  {
+   "alts": [],
+   "author": "hatopo0616",
+   "cards": [],
+   "pinned": false,
+   "text": "ポケカ初心者が「最初の1万円」までにやる順番を、失敗18選とあわせて1本にまとめました。\n手順どおりにやるだけなので、保存して仕入れの前に見返してください",
+   "time": "2026-11-29T08:47:42.000Z",
+   "url": "https://x.com/hatopo0616/status/2126961287402025189",
+   "q": "買取 利益 型番"
+  },
+  {
+   "alts": [],
+   "author": "FmS5a",
+   "cards": [],
+   "pinned": false,
+   "text": "1個目が売れたら、型番と仕入れ値をメモして検索を保存。同じ型が出たら、傷や付属品を比べて2個目を仕入れます。\n\n2個目も同じくらいの利益と日数で売れたら、月4個を目指す。1個2.5万円なら、この1種類で月10万円です。",
+   "time": "2026-11-29T08:15:09.000Z",
+   "url": "https://x.com/FmS5a/status/2126953095645323767",
+   "q": "買取 利益 型番"
+  },
+  {
+   "alts": [],
+   "author": "FmS5a",
+   "cards": [],
+   "pinned": false,
+   "text": "中古店で10.9万円のバッグを見つけたら、型番でメルカリを検索。同じ型・近い状態が15万円前後で何件も売れているか確認します。\n\n手数料・送料を引いて13.4万円残るなら、利益は2.5万円。同じ値段でまた仕入れられそうなら、まず1個試す↓",
+   "time": "2026-11-29T08:15:09.000Z",
+   "url": "https://x.com/FmS5a/status/2126953093753696453",
+   "q": "買取 利益 型番"
+  },
+  {
+   "alts": [],
    "author": "yururaku_",
    "cards": [],
    "pinned": false,
@@ -89,66 +129,6 @@
    "text": "⑤ 美品にこだわりすぎる\n→ 美品はみんなが狙うので競争が多い。A−でも差額が残れば利益です。\n\n⑥ 発売日に高い値段で買う\n→ 発売直後の高値は、すぐ落ち着くことが多い。\n\n⑦ みんなと同じ時に買って、同じ時に売る\n→ 得する人は、みんなが手放す時に買って、欲しがる人が増えた時に売る。\n\n⑧",
    "time": "2026-11-28T17:31:51.000Z",
    "url": "https://x.com/okuri_dog/status/2126730805942833637",
-   "q": "買取 利益 型番"
-  },
-  {
-   "alts": [],
-   "author": "yururaku_",
-   "cards": [],
-   "pinned": false,
-   "text": "",
-   "time": "2026-11-28T07:46:39.000Z",
-   "url": "https://x.com/yururaku_/status/2126583533858938983",
-   "q": "買取 利益 型番"
-  },
-  {
-   "alts": [],
-   "author": "p_seri1",
-   "cards": [],
-   "pinned": false,
-   "text": "三流→二流に一番早く抜け出すなら、ポケカせどり\n\n理由は3つ\n・集客がいらない（カードショップが買い取ってくれる）\n・少額から始められる（資金1万円からでも仕入れを狙える）\n・現金化が早い（仕入れたその日に売却することも可能）\n利益単価×件数で見ると\n1枚5,000円×月20枚で月10万円の計算",
-   "time": "2026-11-28T05:17:34.000Z",
-   "url": "https://x.com/p_seri1/status/2126546018590495131",
-   "q": "買取 利益 型番"
-  },
-  {
-   "alts": [],
-   "author": "hosono_repair",
-   "cards": [],
-   "pinned": false,
-   "text": "",
-   "time": "2026-11-27T23:14:59.000Z",
-   "url": "https://x.com/hosono_repair/status/2126454770856784380",
-   "q": "買取 利益 型番"
-  },
-  {
-   "alts": [],
-   "author": "hatopo0616",
-   "cards": [],
-   "pinned": false,
-   "text": "⑤ 美品にこだわりすぎる\n→ 美品はみんなが狙うので競争が多い。A−でも差額が残れば利益です。\n\n⑥ 発売日に高い値段で買う\n→ 発売直後の高値は、すぐ落ち着くことが多い。\n\n⑦ みんなと同じ時に買って、同じ時に売る\n→ 得する人は、みんなが手放す時に買って、欲しがる人が増えた時に売る。\n\n⑧",
-   "time": "2026-11-27T02:12:33.000Z",
-   "url": "https://x.com/hatopo0616/status/2126137066505576596",
-   "q": "買取 利益 型番"
-  },
-  {
-   "alts": [],
-   "author": "yururaku_",
-   "cards": [],
-   "pinned": false,
-   "text": "",
-   "time": "2026-11-26T11:46:57.000Z",
-   "url": "https://x.com/yururaku_/status/2125919233075003527",
-   "q": "買取 利益 型番"
-  },
-  {
-   "alts": [],
-   "author": "kaitoriX_app",
-   "cards": [],
-   "pinned": false,
-   "text": "【アップデート】利益ランキングに「上級者」タブを追加しました\n\n「利益が出る商品をもっと見たい」という声をいただいて作りました。\nこれまで掲載していなかったショップ（買取Xでは信頼性を確認していないショップ）の商品も並びます。\n怪しいショップや商品は、できるだけ自動で除外しています。",
-   "time": "2026-11-26T03:46:51.000Z",
-   "url": "https://x.com/kaitoriX_app/status/2125798411505107367",
    "q": "買取 利益 型番"
   },
   {
@@ -243,6 +223,30 @@
   },
   {
    "alts": [],
+   "author": "uniunin0",
+   "cards": [
+    "https://\nhb.afl.rakuten.co.jp/ichiba/244a1d0\n6.8a59dee0.244a1d07.f9a63804/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18210487%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D\n…",
+    "books.rakuten.co.jp\nNintendo Switch 2（日本語・国内専用） マリオカート ワールド セット\nNintendo Switch 2 | 2025年06月05日発売",
+    "books.rakuten.co.jp\nNintendo Switch 2（日本語・国内専用） マリオカート ワールド セット\nNintendo Switch 2 | 2025年06月05日発売"
+   ],
+   "pinned": false,
+   "text": "転売商品紹介\n横流しで現金プラス\n\nNintendo Switch 2\nマリオカート ワールド セット\n\n楽天市場：53,980円\n買取：59,100円\n（ゲストモバイル）\n\n現金利益 +5,120円\nポイント10%込み +10,518円\n\n※11/29時点、価格は変動します\n商品はこちら\n\nhttps://\nhb.afl.rakuten.co.jp/ichiba/244a1d0\n6.8a59dee0.244a1d07.f9a63804/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18210487%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D\n…\n\n#PR",
+   "time": "2026-11-29T06:33:27.000Z",
+   "url": "https://x.com/uniunin0/status/2126927502564323829",
+   "q": "楽天 買取 利益"
+  },
+  {
+   "alts": [],
+   "author": "musashi_2ten",
+   "cards": [],
+   "pinned": false,
+   "text": "本当のお得を、数字で。\n\n セール・買い時情報\n ポイント還元・実質価格\n 参考買取相場\n 送料込み想定利益・利益率\n\nAmazon・楽天・Yahoo!のお得情報を厳選！\n\n賢くお得に買いたい方はフォローを\n\n※アフィリエイト広告を含みます。",
+   "time": "2026-11-29T05:31:13.000Z",
+   "url": "https://x.com/musashi_2ten/status/2126911840890589372",
+   "q": "楽天 買取 利益"
+  },
+  {
+   "alts": [],
    "author": "Sunekajiri_Jon",
    "cards": [],
    "pinned": false,
@@ -253,97 +257,64 @@
   },
   {
    "alts": [],
-   "author": "p_seri1",
+   "author": "Koltvweeney",
    "cards": [],
    "pinned": false,
    "text": "",
-   "time": "2026-11-27T05:27:14.000Z",
-   "url": "https://x.com/p_seri1/status/2126186062284497119",
-   "q": "楽天 買取 利益"
+   "time": "2026-11-30T02:05:33.000Z",
+   "url": "https://x.com/Koltvweeney/status/2127222472466669945",
+   "q": "森森買取"
   },
   {
    "alts": [],
-   "author": "yuyu_denno",
+   "author": "igor_ferre1ra",
    "cards": [],
    "pinned": false,
    "text": "",
-   "time": "2026-11-23T23:44:35.000Z",
-   "url": "https://x.com/yuyu_denno/status/2125012666125361389",
-   "q": "楽天 買取 利益"
+   "time": "2026-11-30T02:05:30.000Z",
+   "url": "https://x.com/igor_ferre1ra/status/2127222458780409980",
+   "q": "森森買取"
   },
   {
    "alts": [],
-   "author": "zzzluckycat",
-   "cards": [
-    "https://\ncashback.catzzz.biz/83005/?882356",
-    "海外無在庫せどりeBayマスターズ | 情報商材激安サイト・キャッシュバックの殿堂",
-    "海外無在庫せどりeBayマスターズ | 情報商材激安サイト・キャッシュバックの殿堂",
-    "From cashback.catzzz.biz"
+   "author": "ShepvDaniels",
+   "cards": [],
+   "pinned": false,
+   "text": "",
+   "time": "2026-11-30T02:04:41.000Z",
+   "url": "https://x.com/ShepvDaniels/status/2127222251363893304",
+   "q": "森森買取"
+  },
+  {
+   "alts": [],
+   "author": "Rowavded",
+   "cards": [],
+   "pinned": false,
+   "text": "",
+   "time": "2026-11-30T02:03:48.000Z",
+   "url": "https://x.com/Rowavded/status/2127222029795643500",
+   "q": "森森買取"
+  },
+  {
+   "alts": [],
+   "author": "anasotocm",
+   "cards": [],
+   "pinned": false,
+   "text": "",
+   "time": "2026-11-30T02:03:15.000Z",
+   "url": "https://x.com/anasotocm/status/2127221892524236944",
+   "q": "森森買取"
+  },
+  {
+   "alts": [
+    "👩‍🌾"
    ],
-   "pinned": false,
-   "text": "海外無在庫せどりeBayマスターズ\n\n通常販売価格 39,800円\nレビュー買取価格 3,000円\n実質購入価格 36,800円\n↓キャッシュバックのページはこちら↓\n\nhttps://\ncashback.catzzz.biz/83005/?882356\n\n英語やパソコン操作に自信がない方でも、\n基礎から海外販売に挑戦できる実践型の教材です。",
-   "time": "2026-11-23T07:38:04.000Z",
-   "url": "https://x.com/zzzluckycat/status/2124769435789799504",
-   "q": "楽天 買取 利益"
-  },
-  {
-   "alts": [],
-   "author": "Justin79273215",
+   "author": "kitagawaKeikoji",
    "cards": [],
    "pinned": false,
-   "text": "",
-   "time": "2026-11-29T05:04:56.000Z",
-   "url": "https://x.com/Justin79273215/status/2126905227777630303",
-   "q": "森森買取"
-  },
-  {
-   "alts": [],
-   "author": "Karlagschmidt",
-   "cards": [],
-   "pinned": false,
-   "text": "",
-   "time": "2026-11-29T05:04:56.000Z",
-   "url": "https://x.com/Karlagschmidt/status/2126905225797607641",
-   "q": "森森買取"
-  },
-  {
-   "alts": [],
-   "author": "kmhhashmi92",
-   "cards": [],
-   "pinned": false,
-   "text": "",
-   "time": "2026-11-29T05:04:54.000Z",
-   "url": "https://x.com/kmhhashmi92/status/2126905217103073714",
-   "q": "森森買取"
-  },
-  {
-   "alts": [],
-   "author": "Kristiacersen",
-   "cards": [],
-   "pinned": false,
-   "text": "",
-   "time": "2026-11-29T05:04:45.000Z",
-   "url": "https://x.com/Kristiacersen/status/2126905179949977796",
-   "q": "森森買取"
-  },
-  {
-   "alts": [],
-   "author": "Clayvbins",
-   "cards": [],
-   "pinned": false,
-   "text": "",
-   "time": "2026-11-29T05:03:52.000Z",
-   "url": "https://x.com/Clayvbins/status/2126904958494838964",
-   "q": "森森買取"
-  },
-  {
-   "alts": [],
-   "author": "kei32793085",
-   "cards": [],
-   "pinned": false,
-   "text": "",
-   "time": "2026-11-29T05:03:12.000Z",
-   "url": "https://x.com/kei32793085/status/2126904789216768291",
+   "text": "最高値に変動がありました。\n\n【iPhone Duo 256GB】\n +0.28% ナイトスカイ:+1,000円(354,000円→355,000円)\n +0.28% スターホワイト:+1,000円(354,000円→355,000円)\n\n【iPhone Duo 512GB】\n +0.25% スターホワイト:+1,000円(393,000円→394,000円)\n\n【iPhone Duo 1TB】\n",
+   "time": "2026-11-30T02:02:59.000Z",
+   "url": "https://x.com/kitagawaKeikoji/status/2127221823813357899",
    "q": "森森買取"
   },
   {
@@ -401,9 +372,9 @@
    "author": "kitagawaKeikoji",
    "cards": [],
    "pinned": false,
-   "text": "#iPhone18買取相場 #iPhone18買取相場20261129\n#iPhone17買取相場 #iPhone17買取相場20261129\n更新日時：2026/11/29（日）14時00分\n\n【iPhone Duo 256GB】\nナイトスカイ\n┗ 最高値: ¥354,000 利益: -10,800 前日比: +0\n┗ モバイルミックス、買取ソムリエ、森森買取\nスターホワイト\n┗",
-   "time": "2026-11-29T05:02:47.000Z",
-   "url": "https://x.com/kitagawaKeikoji/status/2126904683155579124",
+   "text": "最高値に変動がありました。\n\n【iPhone Duo 256GB】\n +0.28% ナイトスカイ:+1,000円(354,000円→355,000円)\n +0.28% スターホワイト:+1,000円(354,000円→355,000円)\n\n【iPhone Duo 512GB】\n +0.25% スターホワイト:+1,000円(393,000円→394,000円)\n\n【iPhone Duo 1TB】\n",
+   "time": "2026-11-30T02:02:59.000Z",
+   "url": "https://x.com/kitagawaKeikoji/status/2127221823813357899",
    "q": "買取商店 利益"
   },
   {
@@ -413,9 +384,9 @@
    "author": "kitagawaKeikoji",
    "cards": [],
    "pinned": false,
-   "text": "#iPhone18買取相場 #iPhone18買取相場20261129\n#iPhone17買取相場 #iPhone17買取相場20261129\n更新日時：2026/11/29（日）13時00分\n\n【iPhone Duo 256GB】\nナイトスカイ\n┗ 最高値: ¥354,000 利益: -10,800 前日比: +0\n┗ モバイルミックス、買取ソムリエ、森森買取\nスターホワイト\n┗",
-   "time": "2026-11-29T04:03:07.000Z",
-   "url": "https://x.com/kitagawaKeikoji/status/2126889670017765492",
+   "text": "#iPhone18買取相場 #iPhone18買取相場20261129\n#iPhone17買取相場 #iPhone17買取相場20261129\n更新日時：2026/11/29（日）19時00分\n\n【iPhone Duo 256GB】\nナイトスカイ\n┗ 最高値: ¥354,000 利益: -10,800 前日比: +0\n┗ モバイルミックス、買取ソムリエ、森森買取\nスターホワイト\n┗",
+   "time": "2026-11-29T10:02:48.000Z",
+   "url": "https://x.com/kitagawaKeikoji/status/2126980186948468841",
    "q": "買取商店 利益"
   },
   {
@@ -425,9 +396,9 @@
    "author": "kitagawaKeikoji",
    "cards": [],
    "pinned": false,
-   "text": "#iPhone18買取相場 #iPhone18買取相場20261128\n#iPhone17買取相場 #iPhone17買取相場20261128\n更新日時：2026/11/28（土）19時00分\n\n【iPhone Duo 256GB】\nナイトスカイ\n┗ 最高値: ¥354,000 利益: -10,800 前日比: +0\n┗ モバイルミックス、森森買取、買取ルデヤ、買取ミナト",
-   "time": "2026-11-28T10:03:16.000Z",
-   "url": "https://x.com/kitagawaKeikoji/status/2126617916854657174",
+   "text": "#iPhone18買取相場 #iPhone18買取相場20261129\n#iPhone17買取相場 #iPhone17買取相場20261129\n更新日時：2026/11/29（日）18時00分\n\n【iPhone Duo 256GB】\nナイトスカイ\n┗ 最高値: ¥354,000 利益: -10,800 前日比: +0\n┗ モバイルミックス、買取ソムリエ、森森買取\nスターホワイト\n┗",
+   "time": "2026-11-29T09:02:45.000Z",
+   "url": "https://x.com/kitagawaKeikoji/status/2126965073981927563",
    "q": "買取商店 利益"
   },
   {
@@ -437,9 +408,9 @@
    "author": "kitagawaKeikoji",
    "cards": [],
    "pinned": false,
-   "text": "#iPhone18買取相場 #iPhone18買取相場20261128\n#iPhone17買取相場 #iPhone17買取相場20261128\n更新日時：2026/11/28（土）18時00分\n\n【iPhone Duo 256GB】\nナイトスカイ\n┗ 最高値: ¥354,000 利益: -10,800 前日比: +0\n┗ モバイルミックス、森森買取、買取ルデヤ、買取ミナト",
-   "time": "2026-11-28T09:02:48.000Z",
-   "url": "https://x.com/kitagawaKeikoji/status/2126602697684246853",
+   "text": "#iPhone18買取相場 #iPhone18買取相場20261129\n#iPhone17買取相場 #iPhone17買取相場20261129\n更新日時：2026/11/29（日）17時00分\n\n【iPhone Duo 256GB】\nナイトスカイ\n┗ 最高値: ¥354,000 利益: -10,800 前日比: +0\n┗ モバイルミックス、買取ソムリエ、森森買取\nスターホワイト\n┗",
+   "time": "2026-11-29T08:02:54.000Z",
+   "url": "https://x.com/kitagawaKeikoji/status/2126950011728773195",
    "q": "買取商店 利益"
   }
  ]
