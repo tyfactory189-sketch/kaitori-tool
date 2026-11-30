@@ -1,70 +1,70 @@
 {
- "started": "2026-11-30T11:51+09:00",
+ "started": "2026-11-30T14:47+09:00",
  "model_match": {
   "earth": {
    "items": 5485,
-   "matched": 2217,
-   "by_yahoo": 370,
+   "matched": 2238,
+   "by_yahoo": 392,
    "ambiguous": 0,
-   "unmatched": 2321
+   "unmatched": 2300
   }
  },
  "x_hot": {
-  "posts": 773,
+  "posts": 781,
   "items": 44,
-  "updated": "2026-11-30T02:04:00.146Z",
+  "updated": "2026-11-30T05:03:59.256Z",
   "stats": {
-   "momonnusan": "初回 6件",
+   "momonnusan": "初回 5件",
    "MATCHANFIRE": "初回 5件",
    "TKC_sedori": "初回 5件",
    "kitagawaKeikoji": "初回 5件",
    "mappy_fukugyo": "初回 3件",
    "sedori_osaka": "初回 4件",
-   "sutti_kun_01": "5件",
+   "sutti_kun_01": "3件",
    "okaidoku_77": "初回 4件",
    "pepusandeth": "初回 5件",
    "Sunekajiri_Jon": "初回 4件"
   }
  },
  "amazon": {
-  "targets": 18038,
+  "targets": 18059,
   "done": 0,
   "failed": 1,
   "last_error": "Amazon 403（{\"message\":\"Your account does not currently meet the eligibility requirements.\",\"reason\":\"AssociateNotEligible\",\"type\":\"AccessDeniedException\"}）",
   "stopped": "Amazon APIの利用資格がありません（403）"
  },
  "model_lookup": {
-  "todo": 2097,
+  "todo": 2068,
   "searched": 30,
-  "found": 20
+  "found": 22
  },
  "rakuten": {
-  "targets": 6892,
-  "done": 6816,
+  "targets": 3956,
+  "done": 3956,
   "failed": 0,
   "last_error": "",
-  "stopped": "時間切れ（残りは次回）"
+  "stopped": ""
  },
  "yahoo": {
   "targets": 9000,
-  "done": 3923,
+  "done": 3922,
   "failed": 0,
   "errors": {},
   "last_error": "",
   "first_400": "",
   "stopped": "時間切れ（残りは次回）",
-  "skipped_not_due": 4343,
+  "skipped_not_due": 6926,
   "limited_429": 1,
   "first_429": "0件目のあと（開始から5秒）"
  },
  "item_check": {
-  "checked": 1941,
-  "changed": 15,
-  "failed": 0,
-  "last_error": "",
+  "checked": 1990,
+  "changed": 14,
+  "failed": 1,
+  "last_error": "GET失敗 https://store.shopping.yahoo.co.jp/emedama/4549292119060.html: HTTP 404 '<!DOCTYPE html><html><head><meta charSet=\"utf-8\" data-next-head=\"\"/><link rel=\"stylesheet\" href=\"https://s.yimg.jp/images",
   "disabled": false
  },
  "variants_fixed": 7,
- "finished": "2026-11-30T14:31+09:00",
- "items": 5519
+ "finished": "2026-11-30T17:27+09:00",
+ "items": 5533
 }
