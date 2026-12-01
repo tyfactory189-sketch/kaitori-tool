@@ -2496,7 +2496,7 @@
   "source": "shouten",
   "jan": "4550556170567",
   "name": "AQUOS wish5 SH-M32 4G+128G SIMフリー [スミ]",
-  "price": 23000,
+  "price": 24000,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/24064",
   "note": ""
@@ -2505,7 +2505,7 @@
   "source": "shouten",
   "jan": "4550556170574",
   "name": "AQUOS wish5 SH-M32 4G+128G SIMフリー [ナデシコ]",
-  "price": 23000,
+  "price": 24000,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/24061",
   "note": ""
@@ -2514,7 +2514,7 @@
   "source": "shouten",
   "jan": "4550556170550",
   "name": "AQUOS wish5 SH-M32 4G+128G SIMフリー [ミソラ]",
-  "price": 23000,
+  "price": 24000,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/24060",
   "note": ""
@@ -2523,7 +2523,7 @@
   "source": "shouten",
   "jan": "4550556170598",
   "name": "AQUOS wish5 SH-M32 4G+128G SIMフリー [ユキ]",
-  "price": 23000,
+  "price": 24000,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/24063",
   "note": ""
@@ -2532,7 +2532,7 @@
   "source": "shouten",
   "jan": "4550556170581",
   "name": "AQUOS wish5 SH-M32 4G+128G SIMフリー [ワカバ]",
-  "price": 23000,
+  "price": 24000,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/24062",
   "note": ""
@@ -3873,7 +3873,7 @@
   "source": "shouten",
   "jan": "4582239434253",
   "name": "moto g37j 128G+4G SIMフリー [インペネトラブルグレイ]",
-  "price": 22000,
+  "price": 21500,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26777",
   "note": ""
@@ -3882,7 +3882,7 @@
   "source": "shouten",
   "jan": "4582239434277",
   "name": "moto g37j 128G+4G SIMフリー [カプリシアン]",
-  "price": 22000,
+  "price": 21500,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26779",
   "note": ""
@@ -3891,7 +3891,7 @@
   "source": "shouten",
   "jan": "4582239434260",
   "name": "moto g37j 128G+4G SIMフリー [ノーティカルブルー]",
-  "price": 22000,
+  "price": 21500,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26778",
   "note": ""
@@ -3900,7 +3900,7 @@
   "source": "shouten",
   "jan": "4582239434284",
   "name": "moto g37j 128G+4G SIMフリー [フューシャレッド]",
-  "price": 22000,
+  "price": 21500,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26780",
   "note": ""
@@ -3990,7 +3990,7 @@
   "source": "shouten",
   "jan": "4582239434635",
   "name": "motorola edge 60 8G+128G SIMフリー [ジブラルタルシーネイビー]",
-  "price": 33000,
+  "price": 34000,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26625",
   "note": ""
@@ -4035,7 +4035,7 @@
   "source": "shouten",
   "jan": "4582239434673",
   "name": "motorola edge 70 fusion 256G+12G SIMフリー [オリエントブルー]",
-  "price": 55000,
+  "price": 56000,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/27328",
   "note": ""
@@ -4044,7 +4044,7 @@
   "source": "shouten",
   "jan": "4582239434666",
   "name": "motorola edge 70 fusion 256G+12G SIMフリー [カントリーエアホワイト]",
-  "price": 55000,
+  "price": 56000,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/27326",
   "note": ""
@@ -4053,7 +4053,7 @@
   "source": "shouten",
   "jan": "4582239434659",
   "name": "motorola edge 70 fusion 256G+12G SIMフリー [シルエットブラック]",
-  "price": 55000,
+  "price": 56000,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/27327",
   "note": ""
@@ -4092,6 +4092,24 @@
   "price": 95000,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/25637",
+  "note": ""
+ },
+ {
+  "source": "shouten",
+  "jan": "4582239438145",
+  "name": "motorola signature 256G+12G SIMフリー [オリーブゴールド]",
+  "price": 113000,
+  "category": "スマホ",
+  "url": "https://www.kaitorishouten-co.jp/products/detail/27474",
+  "note": ""
+ },
+ {
+  "source": "shouten",
+  "jan": "4582239434734",
+  "name": "motorola signature 256G+12G SIMフリー [カーボンブラック]",
+  "price": 113000,
+  "category": "スマホ",
+  "url": "https://www.kaitorishouten-co.jp/products/detail/27473",
   "note": ""
  },
  {
@@ -4251,7 +4269,7 @@
   "source": "shouten",
   "jan": "4580038879794",
   "name": "OPPO Reno11 A SIMフリー [コーラルパープル]",
-  "price": 25000,
+  "price": 26000,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/20100",
   "note": ""
@@ -4260,7 +4278,7 @@
   "source": "shouten",
   "jan": "4580038879787",
   "name": "OPPO Reno11 A SIMフリー [ダークグリーン]",
-  "price": 25000,
+  "price": 26000,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/20101",
   "note": ""
@@ -4296,7 +4314,7 @@
   "source": "shouten",
   "jan": "4580038873198",
   "name": "OPPO Reno15 A 12G+256G SIMフリー [アフターグロウピンク]",
-  "price": 46500,
+  "price": 47000,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26672",
   "note": ""
@@ -4332,7 +4350,7 @@
   "source": "shouten",
   "jan": "4580038873303",
   "name": "OPPO Reno16 5G 256G+12G SIMフリー [トワイライトパープル]",
-  "price": 56000,
+  "price": 57000,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26953",
   "note": ""
@@ -4341,7 +4359,7 @@
   "source": "shouten",
   "jan": "4580038873297",
   "name": "OPPO Reno16 5G 256G+12G SIMフリー [ポップホワイト]",
-  "price": 56000,
+  "price": 57000,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26952",
   "note": ""
@@ -4494,7 +4512,7 @@
   "source": "shouten",
   "jan": "6939093016312",
   "name": "POCO F9 Ultra 256G+12G SIMフリー [ブラック]",
-  "price": 102000,
+  "price": 103000,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/27027",
   "note": ""
@@ -4503,7 +4521,7 @@
   "source": "shouten",
   "jan": "6932554429409",
   "name": "POCO M7 Pro 5G 8G+256G SIMフリー [グリーン]",
-  "price": 16000,
+  "price": 21000,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/23208",
   "note": ""
@@ -4512,7 +4530,7 @@
   "source": "shouten",
   "jan": "6932554429386",
   "name": "POCO M7 Pro 5G 8G+256G SIMフリー [シルバー]",
-  "price": 16000,
+  "price": 21000,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/23209",
   "note": ""
@@ -4521,7 +4539,7 @@
   "source": "shouten",
   "jan": "6932554429393",
   "name": "POCO M7 Pro 5G 8G+256G SIMフリー [パープル]",
-  "price": 16000,
+  "price": 21000,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/23210",
   "note": ""
@@ -4611,7 +4629,7 @@
   "source": "shouten",
   "jan": "6932554454265",
   "name": "REDMI 15 5G 4GB+128GB SIMフリー [チタングレー]",
-  "price": 22500,
+  "price": 23000,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/25535",
   "note": ""
@@ -4620,7 +4638,7 @@
   "source": "shouten",
   "jan": "6932554438258",
   "name": "REDMI 15 5G 4GB+128GB SIMフリー [ミッドナイトブラック]",
-  "price": 22500,
+  "price": 23000,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/25534",
   "note": ""
@@ -4629,7 +4647,7 @@
   "source": "shouten",
   "jan": "6932554454548",
   "name": "REDMI 15 5G 4GB+128GB SIMフリー [リップルグリーン]",
-  "price": 22500,
+  "price": 23000,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/25536",
   "note": ""
@@ -4638,7 +4656,7 @@
   "source": "shouten",
   "jan": "6932554454418",
   "name": "REDMI 15 5G 8GB+256GB SIMフリー [チタングレー]",
-  "price": 24000,
+  "price": 27000,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/25538",
   "note": ""
@@ -4647,7 +4665,7 @@
   "source": "shouten",
   "jan": "6932554452902",
   "name": "REDMI 15 5G 8GB+256GB SIMフリー [ミッドナイトブラック]",
-  "price": 24000,
+  "price": 27000,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/25537",
   "note": ""
@@ -4656,7 +4674,7 @@
   "source": "shouten",
   "jan": "6932554454395",
   "name": "REDMI 15 5G 8GB+256GB SIMフリー [リップルグリーン]",
-  "price": 24000,
+  "price": 27000,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/25539",
   "note": ""
@@ -4665,7 +4683,7 @@
   "source": "shouten",
   "jan": "6939093046333",
   "name": "REDMI 17 128G+4G SIMフリー [オークグリーン]",
-  "price": 21000,
+  "price": 23000,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26987",
   "note": ""
@@ -4674,7 +4692,7 @@
   "source": "shouten",
   "jan": "6939093046289",
   "name": "REDMI 17 128G+4G SIMフリー [ディープブルー]",
-  "price": 21000,
+  "price": 23000,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26989",
   "note": ""
@@ -4683,7 +4701,7 @@
   "source": "shouten",
   "jan": "6939093046272",
   "name": "REDMI 17 128G+4G SIMフリー [ブラック]",
-  "price": 21000,
+  "price": 23000,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26990",
   "note": ""
@@ -4692,7 +4710,7 @@
   "source": "shouten",
   "jan": "6939093046296",
   "name": "REDMI 17 128G+4G SIMフリー [ロータスパープル]",
-  "price": 21000,
+  "price": 23000,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26988",
   "note": ""
@@ -4701,7 +4719,7 @@
   "source": "shouten",
   "jan": "6939093046302",
   "name": "REDMI 17 256G+4G SIMフリー [オークグリーン]",
-  "price": 28000,
+  "price": 30000,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26991",
   "note": ""
@@ -4710,7 +4728,7 @@
   "source": "shouten",
   "jan": "6939093046326",
   "name": "REDMI 17 256G+4G SIMフリー [ディープブルー]",
-  "price": 28000,
+  "price": 30000,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26993",
   "note": ""
@@ -4719,7 +4737,7 @@
   "source": "shouten",
   "jan": "6939093046319",
   "name": "REDMI 17 256G+4G SIMフリー [ブラック]",
-  "price": 28000,
+  "price": 30000,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26994",
   "note": ""
@@ -4728,7 +4746,7 @@
   "source": "shouten",
   "jan": "6939093046265",
   "name": "REDMI 17 256G+4G SIMフリー [ロータスパープル]",
-  "price": 28000,
+  "price": 30000,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26992",
   "note": ""
@@ -4845,7 +4863,7 @@
   "source": "shouten",
   "jan": "6932554470043",
   "name": "Redmi Note 15 Pro 5G 8G+256G SIMフリー [グレイシャーブルー]",
-  "price": 39000,
+  "price": 39500,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26056",
   "note": ""
@@ -4854,7 +4872,7 @@
   "source": "shouten",
   "jan": "6932554470050",
   "name": "Redmi Note 15 Pro 5G 8G+256G SIMフリー [チタングレー]",
-  "price": 39000,
+  "price": 39500,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26055",
   "note": ""
@@ -4863,7 +4881,7 @@
   "source": "shouten",
   "jan": "6932554471408",
   "name": "Redmi Note 15 Pro 5G 8G+256G SIMフリー [ブラック]",
-  "price": 39000,
+  "price": 39500,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26054",
   "note": ""
@@ -4872,7 +4890,7 @@
   "source": "shouten",
   "jan": "6932554478407",
   "name": "Redmi Note 15 Pro 5G 8G+512G SIMフリー [グレイシャーブルー]",
-  "price": 43000,
+  "price": 45000,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26059",
   "note": ""
@@ -4881,7 +4899,7 @@
   "source": "shouten",
   "jan": "6932554485146",
   "name": "Redmi Note 15 Pro 5G 8G+512G SIMフリー [チタングレー]",
-  "price": 43000,
+  "price": 45000,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26058",
   "note": ""
@@ -4890,7 +4908,7 @@
   "source": "shouten",
   "jan": "6932554478490",
   "name": "Redmi Note 15 Pro 5G 8G+512G SIMフリー [ブラック]",
-  "price": 43000,
+  "price": 45000,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26057",
   "note": ""
@@ -5115,7 +5133,7 @@
   "source": "shouten",
   "jan": "6932554423520",
   "name": "Xiaomi 17T 12G+512G SIMフリー [バイオレット]",
-  "price": 79000,
+  "price": 80000,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26610",
   "note": ""
@@ -5124,7 +5142,7 @@
   "source": "shouten",
   "jan": "6932554485092",
   "name": "Xiaomi 17T 12G+512G SIMフリー [ブラック]",
-  "price": 79000,
+  "price": 80000,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26612",
   "note": ""
@@ -5133,7 +5151,7 @@
   "source": "shouten",
   "jan": "6932554423544",
   "name": "Xiaomi 17T 12G+512G SIMフリー [ブルー]",
-  "price": 79000,
+  "price": 80000,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26611",
   "note": ""
@@ -5781,7 +5799,7 @@
   "source": "shouten",
   "jan": "4942857251739",
   "name": "arrows We3 F-52G 4G+64G docomo [ブラック]",
-  "price": 21500,
+  "price": 21000,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26655",
   "note": ""
@@ -5790,7 +5808,7 @@
   "source": "shouten",
   "jan": "4942857251746",
   "name": "arrows We3 F-52G 4G+64G docomo [ホワイト]",
-  "price": 21500,
+  "price": 21000,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26654",
   "note": ""
@@ -5799,7 +5817,7 @@
   "source": "shouten",
   "jan": "4942857251722",
   "name": "arrows We3 F-52G 4G+64G docomo [ライトブルー]",
-  "price": 21500,
+  "price": 21000,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26656",
   "note": ""
@@ -6699,7 +6717,7 @@
   "source": "shouten",
   "jan": "4549046151926",
   "name": "OPPO Reno13 A 8GB+128GB Y!mobile [アイスブルー]",
-  "price": 28000,
+  "price": 28500,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/24074",
   "note": ""
@@ -6708,7 +6726,7 @@
   "source": "shouten",
   "jan": "4549046151919",
   "name": "OPPO Reno13 A 8GB+128GB Y!mobile [チャコールグレー]",
-  "price": 28000,
+  "price": 28500,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/24075",
   "note": ""
@@ -6717,7 +6735,7 @@
   "source": "shouten",
   "jan": "4549046151902",
   "name": "OPPO Reno13 A 8GB+128GB Y!mobile [ルミナスネイビー]",
-  "price": 28000,
+  "price": 28500,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/24076",
   "note": ""
@@ -6825,7 +6843,7 @@
   "source": "shouten",
   "jan": "4941787147013",
   "name": "OPPO Reno13 A 8GB+128GB UQモバイル [アイスブルー]",
-  "price": 28000,
+  "price": 28500,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/24081",
   "note": ""
@@ -6834,7 +6852,7 @@
   "source": "shouten",
   "jan": "4941787137007",
   "name": "OPPO Reno13 A 8GB+128GB UQモバイル [ルミナスネイビー]",
-  "price": 28000,
+  "price": 28500,
   "category": "スマホ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/24082",
   "note": ""
@@ -7203,7 +7221,7 @@
   "source": "shouten",
   "jan": "4902370554564",
   "name": "Nintendo Switch 2 Proコントローラー ゼルダの伝説 40周年 アニバーサリーエディション",
-  "price": 13100,
+  "price": 13250,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/27042",
   "note": ""
@@ -7248,7 +7266,7 @@
   "source": "shouten",
   "jan": "4902370553024",
   "name": "Nintendo Switch 2 日本語・国内専用",
-  "price": 54200,
+  "price": 54400,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/23170",
   "note": ""
@@ -7275,7 +7293,7 @@
   "source": "shouten",
   "jan": "4902370554779",
   "name": "Nintendo Switch 2（日本語・国内専用）スプラトゥーン レイダース セット",
-  "price": 55400,
+  "price": 55500,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26635",
   "note": ""
@@ -7374,7 +7392,7 @@
   "source": "shouten",
   "jan": "4902370550733",
   "name": "Nintendo Switch  ネオンブルー・ネオンレッド 新モデル",
-  "price": 39000,
+  "price": 39200,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/15486",
   "note": ""
@@ -7473,7 +7491,7 @@
   "source": "shouten",
   "jan": "4902370542936",
   "name": "Nintendo Switch Lite イエロー",
-  "price": 28400,
+  "price": 28900,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/4703",
   "note": ""
@@ -7482,7 +7500,7 @@
   "source": "shouten",
   "jan": "4902370542929",
   "name": "Nintendo Switch Lite グレー",
-  "price": 28500,
+  "price": 28800,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/4702",
   "note": ""
@@ -7518,7 +7536,7 @@
   "source": "shouten",
   "jan": "4902370542943",
   "name": "Nintendo Switch Lite ターコイズ",
-  "price": 28400,
+  "price": 28500,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/4704",
   "note": ""
@@ -7554,7 +7572,7 @@
   "source": "shouten",
   "jan": "4902370547672",
   "name": "Nintendo Switch Lite ブルー",
-  "price": 28300,
+  "price": 28900,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/8051",
   "note": ""
@@ -7923,7 +7941,7 @@
   "source": "shouten",
   "jan": "4948872417525",
   "name": "PS5 ワイヤレスコントローラー “グランド・セフト・オートVI” ブラック リミテッドエディション CFI-ZCT2JZH",
-  "price": 14800,
+  "price": 15050,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/27044",
   "note": ""
@@ -7932,7 +7950,7 @@
   "source": "shouten",
   "jan": "4948872417501",
   "name": "PS5 ワイヤレスコントローラー “グランド・セフト・オートVI” ホワイト リミテッドエディション CFI-ZCT2JZI",
-  "price": 14800,
+  "price": 15050,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/27045",
   "note": ""
@@ -8283,7 +8301,7 @@
   "source": "shouten",
   "jan": "4948872416320",
   "name": "プレイステーション5 Pro [CFI-7000B01]",
-  "price": 228700,
+  "price": 229700,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/21060",
   "note": ""
@@ -8292,7 +8310,7 @@
   "source": "shouten",
   "jan": "4948872417075",
   "name": "プレイステーション5 Pro [CFI-7100B01] 2025版",
-  "price": 228700,
+  "price": 229700,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/25543",
   "note": ""
@@ -8301,7 +8319,7 @@
   "source": "shouten",
   "jan": "4948872415934",
   "name": "プレイステーション5 Slimモデル CFI-2000A01",
-  "price": 120700,
+  "price": 120900,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/18612",
   "note": ""
@@ -8310,7 +8328,7 @@
   "source": "shouten",
   "jan": "4948872016940",
   "name": "プレイステーション5 Slimモデル ワイヤレスコントローラー ダブルパック CFIJ-10018",
-  "price": 123000,
+  "price": 123400,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/18663",
   "note": ""
@@ -8319,7 +8337,7 @@
   "source": "shouten",
   "jan": "4948872850391",
   "name": "プレイステーション5 Slimモデル“Ghost of Yotei“ ゴールド リミテッドエディション CFIJ-10029",
-  "price": 120700,
+  "price": 120800,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/24565",
   "note": ""
@@ -8328,7 +8346,7 @@
   "source": "shouten",
   "jan": "4948872415910",
   "name": "プレイステーション5 デジタル Slimモデル CFI-2000B01",
-  "price": 111200,
+  "price": 111800,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/18613",
   "note": ""
@@ -8337,7 +8355,7 @@
   "source": "shouten",
   "jan": "4948872850995",
   "name": "プレイステーション5 デジタル・エディション \"Marvel’s Wolverine\" バトルイエロー リミテッドエディション(CFIJ-10033)",
-  "price": 110900,
+  "price": 112100,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26986",
   "note": ""
@@ -8346,7 +8364,7 @@
   "source": "shouten",
   "jan": "4948872016957",
   "name": "プレイステーション5 デジタル・エディション Slimモデル  ダブルパック CFIJ-10019",
-  "price": 113500,
+  "price": 113600,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/18664",
   "note": ""
@@ -8355,7 +8373,7 @@
   "source": "shouten",
   "jan": "4948872418249",
   "name": "プレイステーション5 デジタル・エディション ミッドナイト ブラック 日本語専用 CFI-2200B02S",
-  "price": 48900,
+  "price": 49500,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/27351",
   "note": ""
@@ -8364,7 +8382,7 @@
   "source": "shouten",
   "jan": "4948872417419",
   "name": "プレイステーション5 デジタル・エディション 日本語専用 CFI-2200B01",
-  "price": 50700,
+  "price": 51200,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/25239",
   "note": ""
@@ -8436,7 +8454,7 @@
   "source": "shouten",
   "jan": "4549576275383",
   "name": "Xbox Series X 1TB ディスクモデル EP2-63835（ブラック）",
-  "price": 123800,
+  "price": 124000,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/25777",
   "note": ""
@@ -8445,7 +8463,7 @@
   "source": "shouten",
   "jan": "4549576247038",
   "name": "Xbox Series X 1TB デジタル モデル [EP2-00708]",
-  "price": 113300,
+  "price": 113800,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/20715",
   "note": ""
@@ -8895,7 +8913,7 @@
   "source": "shouten",
   "jan": "815820024170",
   "name": "Meta Quest 3 512GB",
-  "price": 92500,
+  "price": 92300,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/18493",
   "note": ""
@@ -8904,7 +8922,7 @@
   "source": "shouten",
   "jan": "0815820025238",
   "name": "Meta Quest 3S 128GB",
-  "price": 48300,
+  "price": 48100,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/21038",
   "note": ""
@@ -8913,7 +8931,7 @@
   "source": "shouten",
   "jan": "0815820025290",
   "name": "Meta Quest 3S 256GB",
-  "price": 62400,
+  "price": 62300,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/21039",
   "note": ""
@@ -8922,7 +8940,7 @@
   "source": "shouten",
   "jan": "0814585022803",
   "name": "Steam Controller コントローラー",
-  "price": 22100,
+  "price": 22200,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26509",
   "note": ""
@@ -8931,7 +8949,7 @@
   "source": "shouten",
   "jan": "0814585022629",
   "name": "Steam Deck 有機EL 1TB",
-  "price": 164800,
+  "price": 164900,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/24555",
   "note": ""
@@ -8940,7 +8958,7 @@
   "source": "shouten",
   "jan": "0814585022605",
   "name": "Steam Deck 有機EL 512GB",
-  "price": 138000,
+  "price": 138100,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/24832",
   "note": ""
@@ -9066,7 +9084,7 @@
   "source": "shouten",
   "jan": "4988601012287",
   "name": "『オクトパストラベラー』+『オクトパストラベラーII』バンドル",
-  "price": 3500,
+  "price": 3100,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/27390",
   "note": ""
@@ -9291,7 +9309,7 @@
   "source": "shouten",
   "jan": "4580635950261",
   "name": "カルドセプト ビギンズ/Switch 2",
-  "price": 2600,
+  "price": 2100,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/27003",
   "note": ""
@@ -9534,7 +9552,7 @@
   "source": "shouten",
   "jan": "4988615211270",
   "name": "真・三國無双 ORIGINS/Switch 2",
-  "price": 4800,
+  "price": 4000,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/24815",
   "note": ""
@@ -9606,7 +9624,7 @@
   "source": "shouten",
   "jan": "8809459216602",
   "name": "007 ファースト・ライト/PS5",
-  "price": 5800,
+  "price": 5500,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26570",
   "note": ""
@@ -9669,7 +9687,7 @@
   "source": "shouten",
   "jan": "4571304479312",
   "name": "グランド・セフト・オートVI/PS5",
-  "price": 8300,
+  "price": 8500,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26985",
   "note": ""
@@ -9687,7 +9705,7 @@
   "source": "shouten",
   "jan": "4976219137751",
   "name": "鬼武者 Way of the Sword/PS5",
-  "price": 6200,
+  "price": 6000,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/27022",
   "note": ""
@@ -9831,7 +9849,7 @@
   "source": "shouten",
   "jan": "4549995504460",
   "name": "Apple Pencil Pro MX2D3ZA/A",
-  "price": 17000,
+  "price": 16500,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/19597",
   "note": ""
@@ -11316,7 +11334,7 @@
   "source": "shouten",
   "jan": "4548736074033",
   "name": "デジタルカメラ サイバーショット DSC-RX10M4",
-  "price": 230000,
+  "price": 225000,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/3964",
   "note": ""
@@ -12225,7 +12243,7 @@
   "source": "shouten",
   "jan": "4547410581942",
   "name": "instax SQUARE 2 スレートブルー",
-  "price": 14000,
+  "price": 14300,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/27400",
   "note": ""
@@ -12234,7 +12252,7 @@
   "source": "shouten",
   "jan": "4547410581911",
   "name": "instax SQUARE 2 ブリックレッド",
-  "price": 14200,
+  "price": 14300,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/27402",
   "note": ""
@@ -12243,7 +12261,7 @@
   "source": "shouten",
   "jan": "4547410581881",
   "name": "instax SQUARE 2 ミスティホワイト",
-  "price": 14200,
+  "price": 14300,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/27401",
   "note": ""
@@ -12396,7 +12414,7 @@
   "source": "shouten",
   "jan": "4547410564648",
   "name": "インスタントカメラ instax mini 13 チェキ[キャンディーピンク]",
-  "price": 11200,
+  "price": 10500,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26501",
   "note": ""
@@ -12405,7 +12423,7 @@
   "source": "shouten",
   "jan": "4547410564662",
   "name": "インスタントカメラ instax mini 13 チェキ[クレイホワイト]",
-  "price": 11200,
+  "price": 10500,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26500",
   "note": ""
@@ -12414,7 +12432,7 @@
   "source": "shouten",
   "jan": "4547410564679",
   "name": "インスタントカメラ instax mini 13 チェキ[ドリーミーパープル]",
-  "price": 11200,
+  "price": 10500,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26499",
   "note": ""
@@ -12423,7 +12441,7 @@
   "source": "shouten",
   "jan": "4547410564631",
   "name": "インスタントカメラ instax mini 13 チェキ[フロストブルー]",
-  "price": 11200,
+  "price": 10500,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26497",
   "note": ""
@@ -12432,7 +12450,7 @@
   "source": "shouten",
   "jan": "4547410564655",
   "name": "インスタントカメラ instax mini 13 チェキ[ラグーングリーン]",
-  "price": 11000,
+  "price": 10500,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26498",
   "note": ""
@@ -13737,7 +13755,7 @@
   "source": "shouten",
   "jan": "4548736156470",
   "name": "イヤホン・ヘッドホン SONY LinkBuds OPEN WF-L910BZ ブラック",
-  "price": 5000,
+  "price": 4500,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/21073",
   "note": ""
@@ -13746,7 +13764,7 @@
   "source": "shouten",
   "jan": "4548736156524",
   "name": "イヤホン・ヘッドホン SONY LinkBuds OPEN WF-L910WZ ホワイト",
-  "price": 5000,
+  "price": 4500,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/21074",
   "note": ""
@@ -13800,7 +13818,7 @@
   "source": "shouten",
   "jan": "4548736171763",
   "name": "イヤホン・ヘッドホン SONY WF-1000XM6 BZ［ブラック］",
-  "price": 33500,
+  "price": 33000,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/25780",
   "note": ""
@@ -13809,7 +13827,7 @@
   "source": "shouten",
   "jan": "4548736171817",
   "name": "イヤホン・ヘッドホン SONY WF-1000XM6 SZ［プラチナシルバー］",
-  "price": 33500,
+  "price": 33000,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/25781",
   "note": ""
@@ -14349,7 +14367,7 @@
   "source": "shouten",
   "jan": "4548736163614",
   "name": "イヤホン・ヘッドホン WF-1000XM5 スモーキーピンク",
-  "price": 20000,
+  "price": 19000,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/20966",
   "note": ""
@@ -14439,7 +14457,7 @@
   "source": "shouten",
   "jan": "0840353970458",
   "name": "Google Fitbit Air Pokemon Sleep GA13096-JP [Sleepy Blue]",
-  "price": 15500,
+  "price": 15000,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/27024",
   "note": ""
@@ -14448,7 +14466,7 @@
   "source": "shouten",
   "jan": "0840353963986",
   "name": "Google Fitbit Air[Berry]",
-  "price": 15500,
+  "price": 15000,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26512",
   "note": ""
@@ -14457,7 +14475,7 @@
   "source": "shouten",
   "jan": "0840353943384",
   "name": "Google Fitbit Air[Fog]",
-  "price": 15500,
+  "price": 15000,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26622",
   "note": ""
@@ -14466,7 +14484,7 @@
   "source": "shouten",
   "jan": "0840353943353",
   "name": "Google Fitbit Air[Lavender]",
-  "price": 15500,
+  "price": 15000,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26511",
   "note": ""
@@ -15051,7 +15069,7 @@
   "source": "shouten",
   "jan": "0850049670302",
   "name": "SpaceX 02535001 Starlink Mini WiFiルーター内蔵 スターリンクミニ",
-  "price": 28000,
+  "price": 26000,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/25887",
   "note": ""
@@ -15060,7 +15078,7 @@
   "source": "shouten",
   "jan": "0850049670180",
   "name": "SPACEX Starlink Standard kit 02534013",
-  "price": 40000,
+  "price": 38000,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26067",
   "note": ""
@@ -15249,7 +15267,7 @@
   "source": "shouten",
   "jan": "4547410570014",
   "name": "FUJIFILM instax mini用フィルム パステルギャラクシー 1パック（10枚入り）",
-  "price": 1500,
+  "price": 1400,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26446",
   "note": ""
@@ -15339,7 +15357,7 @@
   "source": "shouten",
   "jan": "4547410533484",
   "name": "FUJIFILM チェキ インスタントフィルム　カラー instax mini PHOTO SLIDE 1パック（10枚入）",
-  "price": 1320,
+  "price": 1250,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/20443",
   "note": ""
@@ -15501,7 +15519,7 @@
   "source": "shouten",
   "jan": "4547410426663",
   "name": "FUJIFILM チェキ フィルム instax mini用フィルム 「MERMAID TAIL」 1パック（10枚入）",
-  "price": 1500,
+  "price": 1450,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/19825",
   "note": ""
@@ -15519,7 +15537,7 @@
   "source": "shouten",
   "jan": "4547410341300",
   "name": "FUJIFILM チェキ フィルム instax mini用フィルム 「ブラック」 1パック（10枚入）",
-  "price": 1250,
+  "price": 1200,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/19836",
   "note": ""
@@ -15573,7 +15591,7 @@
   "source": "shouten",
   "jan": "4547410370003",
   "name": "フイルム スクエアフィルム 2本パック",
-  "price": 2400,
+  "price": 2380,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/19004",
   "note": ""
@@ -15627,7 +15645,7 @@
   "source": "shouten",
   "jan": "4547410377224",
   "name": "富士フイルム チェキ フイルム instax mini JP1(10枚入)",
-  "price": 1220,
+  "price": 1200,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/16241",
   "note": ""
@@ -16185,7 +16203,7 @@
   "source": "shouten",
   "jan": "4549980973974",
   "name": "Panasonic  ヘアドライヤー イオニティ EH-NE8N-H [モダングレー]",
-  "price": 11500,
+  "price": 12500,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/25394",
   "note": ""
@@ -16572,7 +16590,7 @@
   "source": "shouten",
   "jan": "4550719162279",
   "name": "Panasonic ドライヤー EH-NB70-E シアーベージュ",
-  "price": 29000,
+  "price": 30500,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/27278",
   "note": ""
@@ -16590,7 +16608,7 @@
   "source": "shouten",
   "jan": "4550719162293",
   "name": "Panasonic ドライヤー EH-NB70-P ミスティローズ",
-  "price": 29000,
+  "price": 30500,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/27280",
   "note": ""
@@ -16734,7 +16752,7 @@
   "source": "shouten",
   "jan": "4549980857779",
   "name": "Panasonic ナノケア EH-NA7M-H [モイストグレー]",
-  "price": 15200,
+  "price": 15000,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/20488",
   "note": ""
@@ -16752,7 +16770,7 @@
   "source": "shouten",
   "jan": "4549980630624",
   "name": "Panasonic ナノケア EH-NA9F-PN [ピンクゴールド]",
-  "price": 19500,
+  "price": 19800,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/21912",
   "note": ""
@@ -16995,7 +17013,7 @@
   "source": "shouten",
   "jan": "4550556143868",
   "name": "SHARP Plasmacluster Beauty IB-WX902-B [ミッドナイトブラック]",
-  "price": 21000,
+  "price": 20000,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/20603",
   "note": ""
@@ -17400,7 +17418,7 @@
   "source": "shouten",
   "jan": "0753759325855",
   "name": "GARMIN Approach S70 47mm [Black]",
-  "price": 67000,
+  "price": 66000,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/17610",
   "note": ""
@@ -17499,7 +17517,7 @@
   "source": "shouten",
   "jan": "0753759375713",
   "name": "GARMIN Forerunner 70 010-04307-33 [Cool Lavender]",
-  "price": 27800,
+  "price": 28000,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26605",
   "note": ""
@@ -17553,7 +17571,7 @@
   "source": "shouten",
   "jan": "0753759354688",
   "name": "GARMIN Forerunner 970 010-02969-52 [French Grey/Indigo]",
-  "price": 74700,
+  "price": 74600,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/24016",
   "note": ""
@@ -17625,7 +17643,7 @@
   "source": "shouten",
   "jan": "0753759356460",
   "name": "GARMIN Venu X1 010-02980-12 [Black]",
-  "price": 67900,
+  "price": 68000,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/24132",
   "note": ""
@@ -17706,7 +17724,7 @@
   "source": "shouten",
   "jan": "6942103150470",
   "name": "HUAWEI Band 10 Aluminum Edition [マットブラック]",
-  "price": 2200,
+  "price": 3200,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/23674",
   "note": ""
@@ -17715,7 +17733,7 @@
   "source": "shouten",
   "jan": "6942103183003",
   "name": "HUAWEI Band 11 Aluminum Edition [グリーン]",
-  "price": 3200,
+  "price": 2800,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/25826",
   "note": ""
@@ -17724,7 +17742,7 @@
   "source": "shouten",
   "jan": "6942103182983",
   "name": "HUAWEI Band 11 Aluminum Edition [パープル]",
-  "price": 3200,
+  "price": 2800,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/25824",
   "note": ""
@@ -17742,7 +17760,7 @@
   "source": "shouten",
   "jan": "6942103182990",
   "name": "HUAWEI Band 11 Aluminum Edition [ベージュ]",
-  "price": 3100,
+  "price": 2700,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/25825",
   "note": ""
@@ -17850,7 +17868,7 @@
   "source": "shouten",
   "jan": "6941812706251",
   "name": "Xiaomi Smart Band 9 Active [ブラック]",
-  "price": 1300,
+  "price": 1000,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/24855",
   "note": ""
@@ -18471,7 +18489,7 @@
   "source": "shouten",
   "jan": "4549980711989",
   "name": "Panasonic ES-PV6A-K [マーブルブラック]",
-  "price": 29200,
+  "price": 29500,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/17070",
   "note": ""
@@ -18480,7 +18498,7 @@
   "source": "shouten",
   "jan": "4549980711972",
   "name": "Panasonic ES-PV6A-W [マーブルホワイト]",
-  "price": 28800,
+  "price": 29000,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/17069",
   "note": ""
@@ -18993,7 +19011,7 @@
   "source": "shouten",
   "jan": "4549980852361",
   "name": "Panasonic ラムダッシュPRO ES-L690U-K [クラフトブラック]",
-  "price": 52000,
+  "price": 50000,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/20535",
   "note": ""
@@ -19209,7 +19227,7 @@
   "source": "shouten",
   "jan": "4549980961902",
   "name": "Panasonic 電気シェーバー ラムダッシュ パームイン 70th ANNIVERSARY EDITION ES-PV70-A [藍]",
-  "price": 35000,
+  "price": 35500,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/23778",
   "note": ""
@@ -19290,7 +19308,7 @@
   "source": "shouten",
   "jan": "4549980885512",
   "name": "Panasonic 電気シェーバー ラムダッシュ パームイン LITE ES-P330U-H [ミストグレー]",
-  "price": 15200,
+  "price": 15000,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/23773",
   "note": ""
@@ -19308,7 +19326,7 @@
   "source": "shouten",
   "jan": "4550719178409",
   "name": "Panasonic 電気シェーバー ラムダッシュ パームイン PRO ES-P650U-W [マーブルホワイト]",
-  "price": 40000,
+  "price": 40500,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26800",
   "note": ""
@@ -19317,7 +19335,7 @@
   "source": "shouten",
   "jan": "4550719178393",
   "name": "Panasonic 電気シェーバー ラムダッシュ パームイン PRO ES-P680U-S [メタルシルバー]",
-  "price": 56000,
+  "price": 54000,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26799",
   "note": ""
@@ -20550,7 +20568,7 @@
   "source": "shouten",
   "jan": "8710103968597",
   "name": "電動歯ブラシ ソニッケアー 9900 プレステージ HX9992/21 [シャンパン]",
-  "price": 31000,
+  "price": 30500,
   "category": "家電",
   "url": "https://www.kaitorishouten-co.jp/products/detail/10388",
   "note": ""
@@ -20901,7 +20919,7 @@
   "source": "shouten",
   "jan": "4582770015775",
   "name": "BANDAI たまごっちパラダイスTamagotchi Paradise - White Glacier",
-  "price": 4800,
+  "price": 5000,
   "category": "おもちゃ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26567",
   "note": ""
@@ -20982,7 +21000,7 @@
   "source": "shouten",
   "jan": "4904810914570",
   "name": "BEYBLADE X BX-35 ランダムブースターVol.4",
-  "price": 2800,
+  "price": 1200,
   "category": "おもちゃ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26574",
   "note": ""
@@ -21063,7 +21081,7 @@
   "source": "shouten",
   "jan": "4904810939627",
   "name": "BEYBLADE X CX-05 ランダムブースターVol.6",
-  "price": 3400,
+  "price": 2400,
   "category": "おもちゃ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26551",
   "note": ""
@@ -21135,7 +21153,7 @@
   "source": "shouten",
   "jan": "4904810096146",
   "name": "BEYBLADE X CX-17 ランダムブースターVol.10",
-  "price": 1800,
+  "price": 1100,
   "category": "おもちゃ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26552",
   "note": ""
@@ -21189,7 +21207,7 @@
   "source": "shouten",
   "jan": "4904810990154",
   "name": "BEYBLADE X UX-16 ランダムブースター クロックミラージュセレクト",
-  "price": 2500,
+  "price": 2300,
   "category": "おもちゃ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26549",
   "note": ""
@@ -21198,7 +21216,7 @@
   "source": "shouten",
   "jan": "4904810097167",
   "name": "BEYBLADE X UX-18 ランダムブースターVol.8",
-  "price": 3700,
+  "price": 2800,
   "category": "おもちゃ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26553",
   "note": ""
@@ -21207,7 +21225,7 @@
   "source": "shouten",
   "jan": "4904810096160",
   "name": "BEYBLADE X UX-19 スターター バレットグリフォンH",
-  "price": 600,
+  "price": 1200,
   "category": "おもちゃ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26586",
   "note": ""
@@ -21216,7 +21234,7 @@
   "source": "shouten",
   "jan": "4904810096139",
   "name": "BEYBLADE X UX-20 スターター グローリーワルキューレLF",
-  "price": 2300,
+  "price": 2100,
   "category": "おもちゃ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26644",
   "note": ""
@@ -21279,7 +21297,7 @@
   "source": "shouten",
   "jan": "4521329463872",
   "name": "ポケモンカードゲーム MEGA 30th CELEBRATION FUTURISTIC BOX",
-  "price": 43000,
+  "price": 34000,
   "category": "おもちゃ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/27144",
   "note": ""
@@ -21288,7 +21306,7 @@
   "source": "shouten",
   "jan": "9900000008291",
   "name": "ポケモンカードゲーム MEGA 30th CELEBRATION カードセット 9種セット",
-  "price": 12500,
+  "price": 11000,
   "category": "おもちゃ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/27343",
   "note": ""
@@ -21333,7 +21351,7 @@
   "source": "shouten",
   "jan": "4521329431529",
   "name": "ポケモンカードゲーム MEGA 拡張パック インフェルノX BOX",
-  "price": 16000,
+  "price": 12500,
   "category": "おもちゃ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/24838",
   "note": ""
@@ -21342,7 +21360,7 @@
   "source": "shouten",
   "jan": "4521329462233",
   "name": "ポケモンカードゲーム MEGA 拡張パック ストームエメラルダ BOX",
-  "price": 6500,
+  "price": 5000,
   "category": "おもちゃ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26717",
   "note": ""
@@ -21351,7 +21369,7 @@
   "source": "shouten",
   "jan": "4521329432786",
   "name": "ポケモンカードゲーム MEGA 拡張パック ニンジャスピナー BOX",
-  "price": 7000,
+  "price": 6000,
   "category": "おもちゃ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26060",
   "note": ""
@@ -21360,7 +21378,7 @@
   "source": "shouten",
   "jan": "4521329462448",
   "name": "ポケモンカードゲーム MEGA 拡張パック ハドウシーカー BOX",
-  "price": 6000,
+  "price": 5500,
   "category": "おもちゃ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/27472",
   "note": ""
@@ -21576,7 +21594,7 @@
   "source": "shouten",
   "jan": "4521329427782",
   "name": "ポケモンカードゲーム スカーレット＆バイオレット 拡張パック ホワイトフレア BOX",
-  "price": 20000,
+  "price": 17000,
   "category": "おもちゃ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/23994",
   "note": ""
@@ -21612,7 +21630,7 @@
   "source": "shouten",
   "jan": "4582769733727",
   "name": "ONE PIECEカードゲーム エクストラブースター Anime 25th collection EB-02 [BOX]",
-  "price": 26500,
+  "price": 24000,
   "category": "おもちゃ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/25611",
   "note": ""
@@ -21666,7 +21684,7 @@
   "source": "shouten",
   "jan": "4582769982897",
   "name": "ONE PIECEカードゲーム ブースターパック 決戦の刻 OP-16 [BOX]",
-  "price": 8000,
+  "price": 6000,
   "category": "おもちゃ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/26590",
   "note": ""
@@ -21729,7 +21747,7 @@
   "source": "shouten",
   "jan": "4570118259493",
   "name": "ONE PIECEカードゲーム 新たなる皇帝 OP-09 [BOX]",
-  "price": 16000,
+  "price": 13000,
   "category": "おもちゃ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/25613",
   "note": ""
@@ -21765,7 +21783,7 @@
   "source": "shouten",
   "jan": "4582769922978",
   "name": "ONE PIECEカードゲーム 蒼海の七傑 OP-14 [BOX]",
-  "price": 9000,
+  "price": 8500,
   "category": "おもちゃ",
   "url": "https://www.kaitorishouten-co.jp/products/detail/25606",
   "note": ""
