@@ -3,21 +3,21 @@
   "error": "2026-10-23T06:28+09:00 GET失敗 https://kadenkaitori.tokyo/category/: HTTP Error 403: "
  },
  "shouten": {
-  "count": 2438,
-  "updated": "2026-12-02T01:41+09:00",
+  "count": 2437,
+  "updated": "2026-12-03T00:52+09:00",
   "error": ""
  },
  "morimori": {
   "error": "2026-10-23T07:24+09:00 GET失敗 https://www.morimori-kaitori.jp/: Failed to perform, curl: (28) Connection timed out after 30001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
  },
  "kaikyo": {
-  "count": 2042,
-  "updated": "2026-12-02T01:43+09:00",
+  "count": 2034,
+  "updated": "2026-12-03T00:54+09:00",
   "error": ""
  },
  "earth": {
   "count": 5485,
-  "updated": "2026-12-02T01:49+09:00",
+  "updated": "2026-12-03T00:59+09:00",
   "error": ""
  }
 }
