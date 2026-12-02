@@ -1,72 +1,70 @@
 {
- "started": "2026-12-02T00:52+09:00",
+ "started": "2026-12-02T11:52+09:00",
  "model_match": {
   "earth": {
    "items": 5485,
-   "matched": 2362,
-   "by_yahoo": 517,
+   "matched": 2384,
+   "by_yahoo": 539,
    "ambiguous": 0,
-   "unmatched": 2176
+   "unmatched": 2154
   }
  },
  "x_hot": {
-  "posts": 850,
-  "items": 51,
-  "updated": "2026-12-01T11:04:02.540Z",
+  "posts": 871,
+  "items": 57,
+  "updated": "2026-12-02T02:04:09.267Z",
   "stats": {
    "momonnusan": "初回 15件",
-   "MATCHANFIRE": "初回 5件",
+   "MATCHANFIRE": "初回 2件",
    "TKC_sedori": "初回 5件",
-   "kitagawaKeikoji": "初回 5件",
-   "mappy_fukugyo": "初回 4件",
+   "kitagawaKeikoji": "初回 2件",
+   "mappy_fukugyo": "初回 5件",
    "sedori_osaka": "初回 4件",
-   "sutti_kun_01": "5件",
+   "sutti_kun_01": "4件",
    "okaidoku_77": "初回 4件",
    "pepusandeth": "初回 5件",
-   "Sunekajiri_Jon": "初回 5件"
+   "Sunekajiri_Jon": "初回 6件"
   }
  },
  "amazon": {
-  "targets": 18182,
+  "targets": 18193,
   "done": 0,
   "failed": 1,
   "last_error": "Amazon 403（{\"message\":\"Your account does not currently meet the eligibility requirements.\",\"reason\":\"AssociateNotEligible\",\"type\":\"AccessDeniedException\"}）",
   "stopped": "Amazon APIの利用資格がありません（403）"
  },
  "model_lookup": {
-  "todo": 1889,
+  "todo": 1859,
   "searched": 30,
-  "found": 19
+  "found": 22
  },
  "rakuten": {
-  "targets": 5202,
-  "done": 4401,
+  "targets": 4932,
+  "done": 4932,
   "failed": 0,
   "last_error": "",
-  "stopped": "時間切れ（残りは次回）"
+  "stopped": ""
  },
  "yahoo": {
   "targets": 9000,
-  "done": 2512,
-  "failed": 1,
-  "errors": {
-   "HTTP 400": 1
-  },
-  "last_error": "GET失敗 https://shopping.yahooapis.jp/ShoppingWebService/V3/itemSearch: HTTP 400 '{\"Error\":{\"Code\":500,\"Message\":\"\\\\\"Request failed with status code 400\\\\\"\"}}'",
-  "first_400": "10458977962789: GET失敗 https://shopping.yahooapis.jp/ShoppingWebService/V3/itemSearch: HTTP 400 '{\"Error\":{\"Code\":500,\"Message\":\"\\\\\"Request failed with status code 400\\\\\"\"}}'",
+  "done": 3925,
+  "failed": 0,
+  "errors": {},
+  "last_error": "",
+  "first_400": "",
   "stopped": "時間切れ（残りは次回）",
-  "skipped_not_due": 6064,
+  "skipped_not_due": 1185,
   "limited_429": 1,
   "first_429": "0件目のあと（開始から5秒）"
  },
  "item_check": {
-  "checked": 2095,
-  "changed": 16,
+  "checked": 3767,
+  "changed": 27,
   "failed": 0,
   "last_error": "",
   "disabled": false
  },
  "variants_fixed": 7,
- "finished": "2026-12-02T03:32+09:00",
- "items": 5581
+ "finished": "2026-12-02T14:32+09:00",
+ "items": 5580
 }
