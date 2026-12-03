@@ -1,11 +1,5 @@
 [
  {
-  "jan": "4550556178846",
-  "name": "AQUOS sense10 SH-M33 128GB SIMフリー [フルブラック]",
-  "price": 52500,
-  "url": "https://www.mobile-ichiban.com/Prod/1"
- },
- {
   "jan": "4550556212342",
   "name": "AQUOS sense11 SH-M37 128GB SIMフリー [ブラック]",
   "price": 75500,
@@ -591,6 +585,12 @@
   "jan": "4550556144285",
   "name": "AQUOS sense9 SH-M29 128GB SIMフリー [ブルー]",
   "price": 43000,
+  "url": "https://www.mobile-ichiban.com/Prod/1"
+ },
+ {
+  "jan": "4550556178846",
+  "name": "AQUOS sense10 SH-M33 128GB SIMフリー [フルブラック]",
+  "price": 52500,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
@@ -3396,15 +3396,9 @@
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
-  "jan": "8806095700670",
-  "name": "Samsung microSD Express Card 256GB for Nintendo Switch 2",
-  "price": 7100,
-  "url": "https://www.mobile-ichiban.com/Prod/2"
- },
- {
   "jan": "4902370542929",
   "name": "Nintendo Switch Lite グレー",
-  "price": 29500,
+  "price": 29600,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3416,31 +3410,31 @@
  {
   "jan": "4948872417419",
   "name": "PlayStation 5 デジタル・エディション 日本語専用 CFI-2200B01 [825GB]",
-  "price": 51700,
+  "price": 52000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4948872417075",
   "name": "PlayStation 5 Pro CFI-7100B01 2TB 2025版",
-  "price": 235000,
+  "price": 236700,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4948872415934",
   "name": "PlayStation 5 slim CFI-2000A01",
-  "price": 123200,
+  "price": 125700,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4948872416030",
   "name": "PS5 ディスクドライブ(Slimモデル用) CFI-ZDD1J",
-  "price": 9500,
+  "price": 9600,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4549576275383",
   "name": "Xbox series x",
-  "price": 125100,
+  "price": 125500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3450,15 +3444,27 @@
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
+  "jan": "4547410377224",
+  "name": "FUJIFILM チェキ用フィルム 10枚入 INSTAX MINI JP 1",
+  "price": 1130,
+  "url": "https://www.mobile-ichiban.com/Prod/2"
+ },
+ {
   "jan": "4549292119060",
   "name": "Canon PowerShot SX740 HS シルバー",
-  "price": 69500,
+  "price": 70000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4549292119008",
   "name": "CANON PowerShot SX740 HS ブラック",
   "price": 76000,
+  "url": "https://www.mobile-ichiban.com/Prod/2"
+ },
+ {
+  "jan": "0840414601390",
+  "name": "Amazon Kindle 16GB グラファイト 2026年発売",
+  "price": 25200,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3470,7 +3476,7 @@
  {
   "jan": "4902370554564",
   "name": "Nintendo Switch 2 Proコントローラー ゼルダの伝説 40周年 アニバーサリーエディション ディスプレイスタンド付き",
-  "price": 13700,
+  "price": 13900,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3488,7 +3494,7 @@
  {
   "jan": "4902370552683",
   "name": "Nintendo Switch 2 多言語対応版",
-  "price": 82000,
+  "price": 81500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3518,7 +3524,7 @@
  {
   "jan": "4902370552744",
   "name": "Nintendo Switch Joy-Con 2 (L)/(R) ライトブルー/ライトレッド BEE-A-JAAAA",
-  "price": 8300,
+  "price": 8400,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3536,37 +3542,43 @@
  {
   "jan": "4523052030185",
   "name": "SanDisk microSD Express Card 256GB for Nintendo Switch 2",
-  "price": 7700,
+  "price": 7800,
+  "url": "https://www.mobile-ichiban.com/Prod/2"
+ },
+ {
+  "jan": "8806095700670",
+  "name": "Samsung microSD Express Card 256GB for Nintendo Switch 2",
+  "price": 7200,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4902370555257",
   "name": "Nintendo Switch 2（日本語・国内専用）選べるソフト セット",
-  "price": 57000,
+  "price": 56500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4902370548495",
   "name": "Nintendo Switch (有機ELモデル) ホワイト",
-  "price": 42400,
+  "price": 42500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4902370548501",
   "name": "Nintendo Switch (有機ELモデル) ネオンブルー・ネオンレッド",
-  "price": 44000,
+  "price": 44600,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4902370550733",
   "name": "Nintendo Switch Joy-Con(L) ネオンブルー/(R) ネオンレッド　新型 HAD-S-KABAH",
-  "price": 41500,
+  "price": 42500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4902370551198",
   "name": "Nintendo Switch Joy-Con(L)/(R) グレー 新型 HAD-S-KAAAH",
-  "price": 41000,
+  "price": 42500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3584,7 +3596,7 @@
  {
   "jan": "4902370552195",
   "name": "Nintendo Switch ニンテンドーサウンドクロック Alarmo",
-  "price": 10700,
+  "price": 10800,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3608,25 +3620,25 @@
  {
   "jan": "4902370542943",
   "name": "Nintendo Switch Lite ターコイズ",
-  "price": 29000,
+  "price": 29500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4902370545302",
   "name": "Nintendo Switch Lite コーラル",
-  "price": 29100,
+  "price": 29600,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4902370542936",
   "name": "Nintendo Switch Lite イエロー",
-  "price": 29400,
+  "price": 29700,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4902370547672",
   "name": "Nintendo Switch Lite ブルー",
-  "price": 29400,
+  "price": 29700,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3698,7 +3710,7 @@
  {
   "jan": "4948872850995",
   "name": "PlayStation 5 デジタル・エディション \"Marvel’s Wolverine\" バトルイエロー リミテッドエディション CFIJ-10033",
-  "price": 115200,
+  "price": 117000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3722,13 +3734,13 @@
  {
   "jan": "4948872850391",
   "name": "PlayStation 5 Ghost of Yoteiゴールド リミテッドエディション CFIJ-10029",
-  "price": 123200,
+  "price": 124700,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4948872416320",
   "name": "PlayStation 5 Pro CFI-7000B01 2TB",
-  "price": 235000,
+  "price": 236700,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3740,7 +3752,7 @@
  {
   "jan": "4948872415910",
   "name": "PlayStation 5 デジタル・エディション slim CFI-2000B01",
-  "price": 115000,
+  "price": 117300,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3782,13 +3794,13 @@
  {
   "jan": "4948872017084",
   "name": "PlayStation Portal リモートプレーヤー CFIJ-18000",
-  "price": 33500,
+  "price": 34200,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4948872017251",
   "name": "PlayStation Portal リモートプレーヤー ミッドナイト ブラック CFIJ-18001",
-  "price": 33500,
+  "price": 34200,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3962,7 +3974,7 @@
  {
   "jan": "4948872017244",
   "name": "PlayStation Portal リモートプレーヤー 30周年アニバーサリー CFIJ-18030",
-  "price": 35000,
+  "price": 35400,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -4016,7 +4028,7 @@
  {
   "jan": "4549576247038",
   "name": "Xbox Series X デジタル エディション 1TB ロボット ホワイト　EP2-00708",
-  "price": 115100,
+  "price": 115600,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -4130,7 +4142,7 @@
  {
   "jan": "0814585022803",
   "name": "Steam Controller",
-  "price": 21000,
+  "price": 21500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -4142,7 +4154,7 @@
  {
   "jan": "0814585022254",
   "name": "Steam Deck OLED 512GB",
-  "price": 138000,
+  "price": 137000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -4580,25 +4592,25 @@
  {
   "jan": "4547410581881",
   "name": "instax SQUARE 2 チェキ ミスティホワイト",
-  "price": 14500,
+  "price": 14600,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4547410581911",
   "name": "instax SQUARE 2 チェキ ブリックレッド",
-  "price": 14500,
+  "price": 14600,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4547410581942",
   "name": "instax SQUARE 2 チェキ スレートブルー",
-  "price": 14500,
+  "price": 14600,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4547410570632",
   "name": "instax WIDE 400 チェキ JET BLACK",
-  "price": 20000,
+  "price": 19500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -4634,31 +4646,25 @@
  {
   "jan": "4547410529975",
   "name": "instax WIDE 400 チェキ GREEN",
-  "price": 20000,
+  "price": 19500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4547410576467",
   "name": "instax mini 99 チェキ シルバー",
-  "price": 22500,
+  "price": 21500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4547410529845",
   "name": "instax mini 99 ブラック",
-  "price": 22000,
-  "url": "https://www.mobile-ichiban.com/Prod/2"
- },
- {
-  "jan": "4547410377224",
-  "name": "FUJIFILM チェキ用フィルム 10枚入 INSTAX MINI JP 1",
-  "price": 1120,
+  "price": 21500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4547410550955",
   "name": "FUJIFILM 写ルンです シンプルエース 27枚撮り 2025版",
-  "price": 2600,
+  "price": 2580,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -4808,7 +4814,7 @@
  {
   "jan": "4547410511178",
   "name": "FUJIFILM instax SQUARE SQ40 チェキスクエア [ブラック]",
-  "price": 18000,
+  "price": 17500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -5420,25 +5426,25 @@
  {
   "jan": "0840353961715",
   "name": "Google Fitbit Edge GA11585-AU Satin Pyrite アルミケースアクティブ バンド Olive",
-  "price": 21000,
+  "price": 20000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "0840353961753",
   "name": "Google Fitbit Edge GA11584-AU Silver アルミケースアクティブ バンド Fog",
-  "price": 21000,
+  "price": 20000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "0840353961678",
   "name": "Google Fitbit Edge GA11586-AU Champagne Gold アルミケースアクティブ バンド Canyon",
-  "price": 21000,
+  "price": 20000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "0840353961791",
   "name": "Google Fitbit Edge GA11583-AU Matte Black アルミケースアクティブ バンド Obsidian",
-  "price": 20000,
+  "price": 19000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -5606,7 +5612,7 @@
  {
   "jan": "4571411215179",
   "name": "ANKER Nebula Capsule 3 D2425N11 [ブラック]",
-  "price": 42500,
+  "price": 41500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -5798,19 +5804,19 @@
  {
   "jan": "4549980975312",
   "name": "Panasonic Technics EAH-AZ100-N シャンパンゴールド",
-  "price": 28500,
+  "price": 26000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4549980797297",
   "name": "Panasonic Technics EAH-AZ100-S シルバー",
-  "price": 28500,
+  "price": 26000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4549980797280",
   "name": "Panasonic Technics EAH-AZ100-K ブラック",
-  "price": 28500,
+  "price": 26000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -5864,13 +5870,7 @@
  {
   "jan": "0840414689626",
   "name": "Amazon Kindle 16GB ウベパープル 2026年発売",
-  "price": 25100,
-  "url": "https://www.mobile-ichiban.com/Prod/2"
- },
- {
-  "jan": "0840414601390",
-  "name": "Amazon Kindle 16GB グラファイト 2026年発売",
-  "price": 25100,
+  "price": 25200,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -5918,19 +5918,19 @@
  {
   "jan": "0840268942847",
   "name": "New Kindle Paperwhite 16GB ブラック 2024年発売",
-  "price": 22200,
+  "price": 22500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "0840268918132",
   "name": "New Kindle Paperwhite シグニチャーエディション 32GB メタリックジェード 2024年発売",
-  "price": 24000,
+  "price": 28500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "0840414610231",
   "name": "New Amazon Kindle Colorsoft シグニチャーエディション 16GB 2025年発売",
-  "price": 26000,
+  "price": 25000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -6026,7 +6026,7 @@
  {
   "jan": "4549980975046",
   "name": "Panasonic ナノケア EH-NA0K-H [ミストグレー]",
-  "price": 28000,
+  "price": 27000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -6050,13 +6050,13 @@
  {
   "jan": "0850049670180",
   "name": "SpaceX 2534013 Starlink Standard kit V4",
-  "price": 35000,
+  "price": 36000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "0850049670302",
   "name": "SpaceX 02535001 Starlink Mini WiFiルーター内蔵 スターリンクミニ",
-  "price": 25500,
+  "price": 25800,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -6128,7 +6128,7 @@
  {
   "jan": "4548736155374",
   "name": "SONY BDZ-FBW2200",
-  "price": 92500,
+  "price": 95000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -6140,13 +6140,13 @@
  {
   "jan": "4550556126700",
   "name": "シャープ AQUOSブルーレイ 2B-C10GW1",
-  "price": 48000,
+  "price": 48500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4549980770580",
   "name": "パナソニック 全自動ディーガ DMR-2X303",
-  "price": 74000,
+  "price": 73000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -6158,13 +6158,13 @@
  {
   "jan": "4550719034798",
   "name": "パナソニック 4Kディーガ DMR-4TS204S",
-  "price": 68000,
+  "price": 70000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4549980888216",
   "name": "パナソニック DMP-BD90S",
-  "price": 11800,
+  "price": 12000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -6272,7 +6272,7 @@
  {
   "jan": "4549980852392",
   "name": "パナソニック ラムダッシュPRO ES-L650D-K [クラフトブラック]",
-  "price": 34000,
+  "price": 33000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -6464,19 +6464,19 @@
  {
   "jan": "0840414647961",
   "name": "Amazon Echo Dot Max 2025年発売 グレーシャーホワイト",
-  "price": 8500,
+  "price": 8300,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "0840414609464",
   "name": "Amazon Echo Dot Max 2025年発売 アメジスト",
-  "price": 8500,
+  "price": 8300,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "0840414666054",
   "name": "Amazon Echo Dot Max 2025年発売 グラファイト",
-  "price": 8500,
+  "price": 8300,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -8942,7 +8942,7 @@
  {
   "jan": "0840268929282",
   "name": "New Kindle Paperwhite シグニチャーエディション 32GB メタリックブラック 2024年発売",
-  "price": 24000,
+  "price": 28500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -9356,7 +9356,7 @@
  {
   "jan": "5025155139349",
   "name": "Dyson V12 Detect Slim Fluffy SV46 FF2 [シルバー]",
-  "price": 38500,
+  "price": 38000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -9620,7 +9620,7 @@
  {
   "jan": "4549980973981",
   "name": "パナソニック イオニティ EH-NE8N-W [モダンホワイト]",
-  "price": 12000,
+  "price": 11500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -9720,45 +9720,9 @@
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
-  "jan": "4549980487471",
-  "name": "Panasonic おうちクラウドディーガ DMR-2W101",
-  "price": 43000,
-  "url": "https://www.mobile-ichiban.com/Prod/2"
- },
- {
-  "jan": "4974019184326",
-  "name": "SHARP 4B-C10DW3",
-  "price": 38000,
-  "url": "https://www.mobile-ichiban.com/Prod/2"
- },
- {
-  "jan": "4549980712573",
-  "name": "Panasonic 4Kディーガ DMR-4T403",
-  "price": 82500,
-  "url": "https://www.mobile-ichiban.com/Prod/2"
- },
- {
-  "jan": "4548736155398",
-  "name": "SONY BDZ-FBT2200",
-  "price": 115000,
-  "url": "https://www.mobile-ichiban.com/Prod/2"
- },
- {
-  "jan": "4548736155404",
-  "name": "SONY BDZ-FBT4200",
-  "price": 118500,
-  "url": "https://www.mobile-ichiban.com/Prod/2"
- },
- {
   "jan": "4548736155428",
   "name": "SONY BDZ-ZW1900",
-  "price": 70000,
-  "url": "https://www.mobile-ichiban.com/Prod/2"
- },
- {
-  "jan": "4974019221816",
-  "name": "シャープ AQUOS 4Kレコーダー 4B-C20ET3",
-  "price": 56000,
+  "price": 74500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -9770,13 +9734,13 @@
  {
   "jan": "4549980878989",
   "name": "パナソニック ディーガ DMR-2W103",
-  "price": 50000,
+  "price": 51500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4549980878972",
   "name": "パナソニック ディーガ DMR-2W203",
-  "price": 62500,
+  "price": 63000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -9788,13 +9752,13 @@
  {
   "jan": "4550556126670",
   "name": "シャープ AQUOS 4Kレコーダー 4B-C20GT3",
-  "price": 75000,
+  "price": 76000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4549980712580",
   "name": "Panasonic 4Kディーガ DMR-4T303",
-  "price": 73500,
+  "price": 85000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -10520,7 +10484,7 @@
  {
   "jan": "4974305230768",
   "name": "象印 STAN. NW-SB10-WA [ホワイト]",
-  "price": 27000,
+  "price": 21000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -10533,12 +10497,6 @@
   "jan": "4904530138379",
   "name": "東芝 RC-6PXX(W) [ミルキーホワイト]",
   "price": 17000,
-  "url": "https://www.mobile-ichiban.com/Prod/2"
- },
- {
-  "jan": "4974305227140",
-  "name": "象印 炎舞炊き NW-NA10-WA [ホワイト]",
-  "price": 61500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
