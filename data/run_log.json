@@ -1,70 +1,70 @@
 {
- "started": "2026-12-03T14:46+09:00",
+ "started": "2026-12-03T20:47+09:00",
  "model_match": {
   "earth": {
    "items": 5485,
-   "matched": 2485,
-   "by_yahoo": 633,
+   "matched": 2508,
+   "by_yahoo": 653,
    "ambiguous": 0,
-   "unmatched": 2053
+   "unmatched": 2030
   }
  },
  "x_hot": {
-  "posts": 920,
-  "items": 60,
-  "updated": "2026-12-03T05:04:02.484Z",
+  "posts": 938,
+  "items": 61,
+  "updated": "2026-12-03T11:04:01.678Z",
   "stats": {
-   "momonnusan": "初回 2件",
+   "momonnusan": "初回 5件",
    "MATCHANFIRE": "初回 5件",
    "TKC_sedori": "初回 5件",
-   "kitagawaKeikoji": "初回 4件",
-   "mappy_fukugyo": "初回 6件",
+   "kitagawaKeikoji": "初回 5件",
+   "mappy_fukugyo": "初回 4件",
    "sedori_osaka": "初回 4件",
    "sutti_kun_01": "5件",
    "okaidoku_77": "初回 4件",
    "pepusandeth": "初回 5件",
-   "Sunekajiri_Jon": "初回 6件"
+   "Sunekajiri_Jon": "初回 5件"
   }
  },
  "amazon": {
-  "targets": 18261,
+  "targets": 18271,
   "done": 0,
   "failed": 1,
   "last_error": "Amazon 403（{\"message\":\"Your account does not currently meet the eligibility requirements.\",\"reason\":\"AssociateNotEligible\",\"type\":\"AccessDeniedException\"}）",
   "stopped": "Amazon APIの利用資格がありません（403）"
  },
  "model_lookup": {
-  "todo": 1705,
+  "todo": 1672,
   "searched": 30,
-  "found": 16
+  "found": 19
  },
  "rakuten": {
-  "targets": 5476,
-  "done": 5476,
+  "targets": 5771,
+  "done": 5771,
   "failed": 0,
   "last_error": "",
   "stopped": ""
  },
  "yahoo": {
   "targets": 9000,
-  "done": 3913,
+  "done": 3924,
   "failed": 0,
   "errors": {},
   "last_error": "",
   "first_400": "",
   "stopped": "時間切れ（残りは次回）",
-  "skipped_not_due": 3401,
+  "skipped_not_due": 3790,
   "limited_429": 1,
   "first_429": "0件目のあと（開始から5秒）"
  },
  "item_check": {
-  "checked": 981,
-  "changed": 10,
+  "checked": 3836,
+  "changed": 28,
   "failed": 0,
   "last_error": "",
   "disabled": false
  },
  "variants_fixed": 7,
- "finished": "2026-12-03T17:26+09:00",
- "items": 5566
+ "finished": "2026-12-03T23:27+09:00",
+ "items": 5541
 }
