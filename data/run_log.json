@@ -1,12 +1,12 @@
 {
- "started": "2026-12-04T21:16+09:00",
+ "started": "2026-12-05T05:40+09:00",
  "model_match": {
   "earth": {
    "items": 5485,
-   "matched": 2551,
-   "by_yahoo": 679,
+   "matched": 2572,
+   "by_yahoo": 699,
    "ambiguous": 0,
-   "unmatched": 1987
+   "unmatched": 1966
   }
  },
  "x_hot": {
@@ -30,46 +30,44 @@
   }
  },
  "amazon": {
-  "targets": 18510,
+  "targets": 18530,
   "done": 0,
   "failed": 1,
   "last_error": "Amazon 403（{\"message\":\"Your account does not currently meet the eligibility requirements.\",\"reason\":\"AssociateNotEligible\",\"type\":\"AccessDeniedException\"}）",
   "stopped": "Amazon APIの利用資格がありません（403）"
  },
  "model_lookup": {
-  "todo": 1607,
-  "searched": 33,
+  "todo": 1572,
+  "searched": 30,
   "found": 20
  },
  "rakuten": {
-  "targets": 12234,
-  "done": 6804,
+  "targets": 11340,
+  "done": 4277,
   "failed": 0,
   "last_error": "",
   "stopped": "時間切れ（残りは次回）"
  },
  "yahoo": {
   "targets": 9000,
-  "done": 3908,
-  "failed": 10,
-  "errors": {
-   "HTTP 400": 10
-  },
-  "last_error": "GET失敗 https://shopping.yahooapis.jp/ShoppingWebService/V3/itemSearch: HTTP 400 '{\"Error\":{\"Code\":500,\"Message\":\"\\\\\"Request failed with status code 400\\\\\"\"}}'",
-  "first_400": "85126694654: GET失敗 https://shopping.yahooapis.jp/ShoppingWebService/V3/itemSearch: HTTP 400 '{\"Error\":{\"Code\":500,\"Message\":\"\\\\\"Request failed with status code 400\\\\\"\"}}'",
+  "done": 2512,
+  "failed": 0,
+  "errors": {},
+  "last_error": "",
+  "first_400": "",
   "stopped": "時間切れ（残りは次回）",
-  "skipped_not_due": 1880,
+  "skipped_not_due": 1859,
   "limited_429": 1,
   "first_429": "0件目のあと（開始から5秒）"
  },
  "item_check": {
-  "checked": 1750,
-  "changed": 17,
-  "failed": 1,
-  "last_error": "GET失敗 https://store.shopping.yahoo.co.jp/outletplaza/40001059110.html: HTTP 500 '<!DOCTYPE html><html><head><meta charSet=\"utf-8\" data-next-head=\"\"/><link rel=\"stylesheet\" href=\"https://s.yimg.jp/imag",
+  "checked": 3740,
+  "changed": 18,
+  "failed": 0,
+  "last_error": "",
   "disabled": false
  },
  "variants_fixed": 7,
- "finished": "2026-12-04T23:56+09:00",
- "items": 5648
+ "finished": "2026-12-05T08:21+09:00",
+ "items": 5646
 }
