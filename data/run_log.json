@@ -1,12 +1,12 @@
 {
- "started": "2026-12-06T20:43+09:00",
+ "started": "2026-12-06T23:23+09:00",
  "model_match": {
   "earth": {
    "items": 5485,
-   "matched": 2727,
+   "matched": 2726,
    "by_yahoo": 850,
    "ambiguous": 0,
-   "unmatched": 1811
+   "unmatched": 1812
   }
  },
  "x_hot": {
@@ -42,34 +42,32 @@
   "found": 17
  },
  "rakuten": {
-  "targets": 10263,
-  "done": 4372,
+  "targets": 6463,
+  "done": 6463,
   "failed": 0,
   "last_error": "",
   "stopped": "時間切れ（残りは次回）"
  },
  "yahoo": {
   "targets": 9000,
-  "done": 2508,
-  "failed": 1,
-  "errors": {
-   "HTTP 400": 1
-  },
-  "last_error": "GET失敗 https://shopping.yahooapis.jp/ShoppingWebService/V3/itemSearch: HTTP 400 '{\"Error\":{\"Code\":500,\"Message\":\"\\\\\"Request failed with status code 400\\\\\"\"}}'",
-  "first_400": "10458977962789: GET失敗 https://shopping.yahooapis.jp/ShoppingWebService/V3/itemSearch: HTTP 400 '{\"Error\":{\"Code\":500,\"Message\":\"\\\\\"Request failed with status code 400\\\\\"\"}}'",
+  "done": 3933,
+  "failed": 0,
+  "errors": {},
+  "last_error": "",
+  "first_400": "",
   "stopped": "時間切れ（残りは次回）",
-  "skipped_not_due": 6261,
+  "skipped_not_due": 8038,
   "limited_429": 1,
   "first_429": "0件目のあと（開始から5秒）"
  },
  "item_check": {
-  "checked": 3086,
+  "checked": 1510,
   "changed": 13,
   "failed": 0,
   "last_error": "",
   "disabled": false
  },
  "variants_fixed": 7,
- "finished": "2026-12-06T23:23+09:00",
- "items": 5642
+ "finished": "2026-12-07T02:03+09:00",
+ "items": 5640
 }
