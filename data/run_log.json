@@ -1,75 +1,73 @@
 {
- "started": "2026-12-06T05:19+09:00",
+ "started": "2026-12-06T11:14+09:00",
  "model_match": {
   "earth": {
    "items": 5485,
-   "matched": 2672,
-   "by_yahoo": 788,
+   "matched": 2692,
+   "by_yahoo": 808,
    "ambiguous": 0,
-   "unmatched": 1866
+   "unmatched": 1846
   }
  },
  "x_hot": {
-  "posts": 107,
-  "items": 17,
-  "updated": "2026-12-05T11:05:18.851Z",
+  "posts": 144,
+  "items": 23,
+  "updated": "2026-12-06T02:05:13.577Z",
   "stats": {
-   "momonnusan": "初回 2件",
-   "MATCHANFIRE": "初回 6件",
+   "momonnusan": "初回 15件",
+   "MATCHANFIRE": "初回 5件",
    "TKC_sedori": "初回 5件",
    "kitagawaKeikoji": "初回 5件",
-   "mappy_fukugyo": "初回 5件",
-   "sedori_osaka": "初回 4件",
-   "sutti_kun_01": "初回 13件",
-   "okaidoku_77": "初回 5件",
+   "mappy_fukugyo": "初回 6件",
+   "sedori_osaka": "初回 5件",
+   "sutti_kun_01": "初回 5件",
+   "okaidoku_77": "初回 6件",
    "pepusandeth": "初回 5件",
-   "Sunekajiri_Jon": "初回 6件",
+   "Sunekajiri_Jon": "初回 5件",
    "AnzuNotice": "初回 5件",
    "yahucheck": "初回 5件",
    "nao70_king": "初回 3件"
   }
  },
  "amazon": {
-  "targets": 18625,
+  "targets": 18647,
   "done": 0,
   "failed": 1,
   "last_error": "Amazon 403（{\"message\":\"Your account does not currently meet the eligibility requirements.\",\"reason\":\"AssociateNotEligible\",\"type\":\"AccessDeniedException\"}）",
   "stopped": "Amazon APIの利用資格がありません（403）"
  },
  "model_lookup": {
-  "todo": 1431,
+  "todo": 1401,
   "searched": 30,
-  "found": 24
+  "found": 19
  },
  "rakuten": {
-  "targets": 9182,
-  "done": 4383,
+  "targets": 6614,
+  "done": 4365,
   "failed": 0,
   "last_error": "",
   "stopped": "時間切れ（残りは次回）"
  },
  "yahoo": {
   "targets": 9000,
-  "done": 2513,
-  "failed": 1,
-  "errors": {
-   "HTTP 400": 1
-  },
-  "last_error": "GET失敗 https://shopping.yahooapis.jp/ShoppingWebService/V3/itemSearch: HTTP 400 '{\"Error\":{\"Code\":500,\"Message\":\"\\\\\"Request failed with status code 400\\\\\"\"}}'",
-  "first_400": "10458977962789: GET失敗 https://shopping.yahooapis.jp/ShoppingWebService/V3/itemSearch: HTTP 400 '{\"Error\":{\"Code\":500,\"Message\":\"\\\\\"Request failed with status code 400\\\\\"\"}}'",
+  "done": 2514,
+  "failed": 0,
+  "errors": {},
+  "last_error": "",
+  "first_400": "",
   "stopped": "時間切れ（残りは次回）",
-  "skipped_not_due": 5098,
+  "skipped_not_due": 3240,
   "limited_429": 1,
   "first_429": "0件目のあと（開始から5秒）"
  },
  "item_check": {
-  "checked": 3090,
-  "changed": 13,
+  "checked": 2818,
+  "changed": 21,
   "failed": 0,
   "last_error": "",
   "disabled": false
  },
  "variants_fixed": 7,
- "finished": "2026-12-06T07:59+09:00",
- "items": 5692
+ "finished": "2026-12-06T13:54+09:00",
+ "items": 5693
 }
