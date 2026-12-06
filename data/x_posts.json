@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-06T02:05:13.577Z",
+ "updated": "2026-12-06T05:05:17.717Z",
  "stats": {
-  "momonnusan": "初回 15件",
-  "MATCHANFIRE": "初回 5件",
+  "momonnusan": "初回 2件",
+  "MATCHANFIRE": "初回 12件",
   "TKC_sedori": "初回 5件",
-  "kitagawaKeikoji": "初回 5件",
+  "kitagawaKeikoji": "初回 2件",
   "mappy_fukugyo": "初回 6件",
-  "sedori_osaka": "初回 5件",
+  "sedori_osaka": "初回 4件",
   "sutti_kun_01": "初回 5件",
   "okaidoku_77": "初回 6件",
   "pepusandeth": "初回 5件",
-  "Sunekajiri_Jon": "初回 5件",
+  "Sunekajiri_Jon": "初回 6件",
   "AnzuNotice": "初回 5件",
   "yahucheck": "初回 5件",
   "nao70_king": "初回 3件"
@@ -19,10 +19,7 @@
   {
    "alts": [],
    "author": "momonnusan",
-   "cards": [
-    "momonnu.com\nヤフショお得リスト\nYahoo!ショッピングのお得商品を紹介します！",
-    "momonnu.com\nヤフショお得リスト\nYahoo!ショッピングのお得商品を紹介します！"
-   ],
+   "cards": [],
    "pinned": false,
    "text": "ヤフショお得リスト更新しました！",
    "time": "2026-12-06T01:57:18.000Z",
@@ -32,10 +29,7 @@
   {
    "alts": [],
    "author": "momonnusan",
-   "cards": [
-    "momonnu.com\n楽天 お得リスト\n楽天市場のお得商品を紹介します！",
-    "momonnu.com\n楽天 お得リスト\n楽天市場のお得商品を紹介します！"
-   ],
+   "cards": [],
    "pinned": false,
    "text": "楽天お得リスト更新しました！",
    "time": "2026-12-06T00:34:21.000Z",
@@ -412,6 +406,62 @@
    "alts": [],
    "author": "MATCHANFIRE",
    "cards": [
+    "https://\nlink.amazon/B04Id4jJW",
+    "ブラックフライデーセール: レグザ75V型 75E350S 4K液晶テレビ 30W音響 低遅延ゲームモード【2026年モデル】 | 2スピーカー/新ざんまい/ 裏番組録画/瞬速ゲームモード(4K...",
+    "ブラックフライデーセール: レグザ75V型 75E350S 4K液晶テレビ 30W音響 低遅延ゲームモード【2026年モデル】 | 2スピーカー/新ざんまい/ 裏番組録画/瞬速ゲームモード(4K...",
+    "From amazon.co.jp"
+   ],
+   "pinned": false,
+   "text": "販売相場198000円\nAmazon128000円＋P\nREGZA 75E350S [75インチ]\n4570177941445B0H8SKYX8Z\n参考138000\n\nhttps://\nlink.amazon/B04Id4jJW\n#PR",
+   "time": "2026-11-26T16:25:18.000Z",
+   "url": "https://x.com/MATCHANFIRE/status/2125989281344962667",
+   "acct": "MATCHANFIRE"
+  },
+  {
+   "alts": [],
+   "author": "MATCHANFIRE",
+   "cards": [
+    "https://\nlink.amazon/B0f1Hcf82",
+    "シャープ ヘアドライヤー IB-P601-W プラズマクラスター 速乾 大風量 静電気抑制 美髪ケア うるおい シンプル操作 ルミナスホワイト | 大量の速い風を地肌に届け、髪を根元から乾かす「...",
+    "シャープ ヘアドライヤー IB-P601-W プラズマクラスター 速乾 大風量 静電気抑制 美髪ケア うるおい シンプル操作 ルミナスホワイト | 大量の速い風を地肌に届け、髪を根元から乾かす「...",
+    "From amazon.co.jp"
+   ],
+   "pinned": false,
+   "text": "販売相場13800円\nAmazon9,980円＋ポイント\nドライヤー買いたい人どぞ\nPlasmacluster Beauty IB-P601-W [ルミナスホワイト]\n4550556108348\nB0DK87JHHT\n\nhttps://\nlink.amazon/B0f1Hcf82\n#PR",
+   "time": "2026-11-26T16:20:53.000Z",
+   "url": "https://x.com/MATCHANFIRE/status/2125988171330797785",
+   "acct": "MATCHANFIRE"
+  },
+  {
+   "alts": [],
+   "author": "MATCHANFIRE",
+   "cards": [
+    "https://\nlink.amazon/B0fskIdCK"
+   ],
+   "pinned": false,
+   "text": "購入完了！\nZ 5 24-50 レンズキット\n4960759904515\n\nhttps://\nlink.amazon/B0fskIdCK\n#PR",
+   "time": "2026-11-05T05:48:25.000Z",
+   "url": "https://x.com/MATCHANFIRE/status/2118218860436525080",
+   "acct": "MATCHANFIRE"
+  },
+  {
+   "alts": [],
+   "author": "MATCHANFIRE",
+   "cards": [
+    "https://\nlink.amazon/B0h2JDcm1",
+    "amazon.co.jp\nASUS Dual GeForce RTX 5070 12GB GDDR7 OC Edition ビデオカード DUAL-RTX5070-O12G 国内正規代理店品\nグラフィックスコア : NVIDIA GeForce RTX 5070 / バスインターフェース : PCI Express5.0 / OpenGL : OpenGL 4.6 コアクロック : OC mode: 2572MHz/ Default mode: 2542MHz (Boost Clock) 搭載ポート:Yes x1(Native HDMI 2.1b),Yes x 3 (Native...",
+    "amazon.co.jp\nASUS Dual GeForce RTX 5070 12GB GDDR7 OC Edition ビデオカード DUAL-RTX5070-O12G 国内正規代理店品\nグラフィックスコア : NVIDIA GeForce RTX 5070 / バスインターフェース : PCI Express5.0 / OpenGL : OpenGL 4.6 コアクロック : OC mode: 2572MHz/ Default mode: 2542MHz (Boost Clock) 搭載ポート:Yes x1(Native HDMI 2.1b),Yes x 3 (Native..."
+   ],
+   "pinned": false,
+   "text": "相場上昇してるので買いました！\nまだまだ上がっていくのかな\nDUAL-RTX5070-O12G [PCIExp 12GB]\n0199291046214\n\nhttps://\nlink.amazon/B0h2JDcm1\n#PR",
+   "time": "2026-11-04T01:13:21.000Z",
+   "url": "https://x.com/MATCHANFIRE/status/2117787250817990693",
+   "acct": "MATCHANFIRE"
+  },
+  {
+   "alts": [],
+   "author": "MATCHANFIRE",
+   "cards": [
     "2025年改訂版 ビックカメラ来店予約攻略への道筋｜まっちゃん",
     "2025年改訂版 ビックカメラ来店予約攻略への道筋｜まっちゃん",
     "From note.com"
@@ -425,11 +475,7 @@
   {
    "alts": [],
    "author": "TKC_sedori",
-   "cards": [
-    "TOSHIBA（東芝） 東芝過熱水蒸気オーブンレンジ 石窯ドーム ルナホワイト ER-D7000C-W : デンキチWeb Yahoo!店 - 通販 - Yahoo!ショッピング",
-    "TOSHIBA（東芝） 東芝過熱水蒸気オーブンレンジ 石窯ドーム ルナホワイト ER-D7000C-W : デンキチWeb Yahoo!店 - 通販 - Yahoo!ショッピング",
-    "From store.shopping.yahoo.co.jp"
-   ],
+   "cards": [],
    "pinned": false,
    "text": "レンジが安いなぁ\n#PR",
    "time": "2026-12-05T10:10:51.000Z",
@@ -481,16 +527,24 @@
   {
    "alts": [],
    "author": "TKC_sedori",
-   "cards": [
-    "TKC家電せどりと卸物販",
-    "TKC家電せどりと卸物販",
-    "From line.me"
-   ],
+   "cards": [],
    "pinned": true,
    "text": "副業初心者におすすめ家電せどりに特化した無料のグループを作成しました。\n\nこのオプチャでは普段Twitterに載せられない、家電せどりで稼ぐコツ、利益が取れる商品を発信していきます\n\n質疑なども色々と受け付けます。\n\n↓参加はこちらから↓",
    "time": "2024-03-18T09:00:01.000Z",
    "url": "https://x.com/TKC_sedori/status/1769649952387658234",
    "acct": "TKC_sedori"
+  },
+  {
+   "alts": [
+    "👩‍🌾"
+   ],
+   "author": "kitagawaKeikoji",
+   "cards": [],
+   "pinned": false,
+   "text": "最高値に変動がありました。\n\n【iPhone 18 Pro Max 256GB】\n +2.67% グレイシャー:+6,000円(225,000円→231,000円)\n +0.87% ブラック:+2,000円(229,000円→231,000円)\n\n【iPhone 18 Pro Max 512GB】\n +0.39% バーガンディ:+1,000円(259,000円→260,000円)",
+   "time": "2026-12-06T02:02:44.000Z",
+   "url": "https://x.com/kitagawaKeikoji/status/2129396090168598841",
+   "acct": "kitagawaKeikoji"
   },
   {
    "alts": [
@@ -678,6 +732,16 @@
    "time": "2026-10-11T10:00:00.000Z",
    "url": "https://x.com/mappy_fukugyo/status/2109222477708546277",
    "acct": "mappy_fukugyo"
+  },
+  {
+   "alts": [],
+   "author": "sedori_osaka",
+   "cards": [],
+   "pinned": false,
+   "text": "【プリンター、みなさん大丈夫ですか!?】\n\nこんな忙しい年末商戦の時期にプリンターが故障して使えなくなったら、マジで終わりです\n\n僕のプリンターにもついに「インク吸収体が満杯に近づいています」という警告が…。\n\n数件の発送ならコンビニなどで印刷して対応できるかもしれません。\n\nでも…",
+   "time": "2026-12-06T02:24:00.000Z",
+   "url": "https://x.com/sedori_osaka/status/2129401439722086674",
+   "acct": "sedori_osaka"
   },
   {
    "alts": [],
@@ -1207,6 +1271,16 @@
    "author": "Sunekajiri_Jon",
    "cards": [],
    "pinned": false,
+   "text": "【一撃10万超えは草】\n\n商品: PS5 Pro 7100B01\n定価: 137,980円\n買取: 240,000円\n\n⇛利益:102,020円\n\nずっと利益上がり続けてますし、発売当初のiPhone Duoよりエグい。\n【定価13.8万のPS5 Proが買取23万に化けた特大バグ】\n\nPS5 Proの買取価格を見て思わず二度見しましたw 定価137,980円のゲーム機が、今や買取230,000円まで跳ね上がってます\n\n定価：137,980円\n買取：230,000円\n\n見込み利益：+92,020円\n\n1台で一撃9万円超えの利益はさすがにエグいですね。",
+   "time": "2026-12-06T02:24:15.000Z",
+   "url": "https://x.com/Sunekajiri_Jon/status/2129401502070649190",
+   "acct": "Sunekajiri_Jon"
+  },
+  {
+   "alts": [],
+   "author": "Sunekajiri_Jon",
+   "cards": [],
+   "pinned": false,
    "text": "ハッキリ言います。綺麗事だけで自分の人生は1ミリも変わりません。\n\nめっちゃその通りです。僕も普段は物販と言っていますが、世間から見れば転売もせどりも全部一緒です。一次流通の正式な契約がない以上、胸を張って誇れる商売じゃないのも分かっています。\n転売は白か黒か恥ずかしいか恥ずかしくないかみたいな話は何度も言ってますがもう結論出てて、「卸や問屋、自社商品など一次流通として正式な契約をとっている」以外のケースは手法問わず全部グレーだし全く胸張る要素はない日陰ものです。他人様の商品を勝手に売る商売に誇らしい要素など一切ないです",
    "time": "2026-12-05T22:36:00.000Z",
    "url": "https://x.com/Sunekajiri_Jon/status/2129344061546926393",
@@ -1291,6 +1365,76 @@
    "time": "2026-11-22T17:35:09.000Z",
    "url": "https://x.com/Sunekajiri_Jon/status/2124557309288624231",
    "acct": "Sunekajiri_Jon"
+  },
+  {
+   "alts": [],
+   "author": "AnzuNotice",
+   "cards": [],
+   "pinned": false,
+   "text": "ポイント:  4300pt  (10%)\n富士フイルム(FUJIFILM) チェキ Evo instax mini Evo ハイブリッドインスタントカメラ ブラック\n\nhttps://\namazon.co.jp/dp/B0HQZQRYKY?\nm=AN1VRQENFRJN5&tag=koiwai0a-22\n… #PR",
+   "time": "2026-12-06T04:28:17.000Z",
+   "url": "https://x.com/AnzuNotice/status/2129432719474176161",
+   "acct": "AnzuNotice"
+  },
+  {
+   "alts": [],
+   "author": "AnzuNotice",
+   "cards": [
+    "https://\namazon.co.jp/dp/B0HQZQRYKY?\nm=AN1VRQENFRJN5&tag=koiwai0a-22\n…",
+    "富士フイルム(FUJIFILM) チェキ Evo instax mini Evo ハイブリッドインスタントカメラ ブラック",
+    "富士フイルム(FUJIFILM) チェキ Evo instax mini Evo ハイブリッドインスタントカメラ ブラック",
+    "From amazon.co.jp"
+   ],
+   "pinned": false,
+   "text": "富士フイルム(FUJIFILM) チェキ Evo instax mini Evo ハイブリッドインスタントカメラ ブラック\n\nhttps://\namazon.co.jp/dp/B0HQZQRYKY?\nm=AN1VRQENFRJN5&tag=koiwai0a-22\n… #PR",
+   "time": "2026-12-06T04:28:02.000Z",
+   "url": "https://x.com/AnzuNotice/status/2129432654349300115",
+   "acct": "AnzuNotice"
+  },
+  {
+   "alts": [],
+   "author": "AnzuNotice",
+   "cards": [
+    "https://\nlink.amazon/B07oVLLqU",
+    "otona MUSE（オトナミューズ）2027年2月号",
+    "otona MUSE（オトナミューズ）2027年2月号",
+    "From amazon.co.jp"
+   ],
+   "pinned": false,
+   "text": "otona MUSE（オトナミューズ）2027年2月号\n\nhttps://\nlink.amazon/B07oVLLqU #PR",
+   "time": "2026-12-06T03:37:42.000Z",
+   "url": "https://x.com/AnzuNotice/status/2129419986867479037",
+   "acct": "AnzuNotice"
+  },
+  {
+   "alts": [],
+   "author": "AnzuNotice",
+   "cards": [
+    "https://\nlink.amazon/B0ieLse1w",
+    "[BANDAI] [バンダイ SUPER BEST 変身ベルト DXゲーマドライバー 対象年齢 3 才以上 仮面ライダーエグゼイド",
+    "[BANDAI] [バンダイ SUPER BEST 変身ベルト DXゲーマドライバー 対象年齢 3 才以上 仮面ライダーエグゼイド",
+    "From amazon.co.jp"
+   ],
+   "pinned": false,
+   "text": "[BANDAI] [バンダイ SUPER BEST 変身ベルト DXゲーマドライバー\n\nhttps://\nlink.amazon/B0ieLse1w #PR",
+   "time": "2026-12-06T03:36:31.000Z",
+   "url": "https://x.com/AnzuNotice/status/2129419690418344248",
+   "acct": "AnzuNotice"
+  },
+  {
+   "alts": [],
+   "author": "AnzuNotice",
+   "cards": [
+    "https://\nlink.amazon/B0f4lrmM0",
+    "『ゴジラ-1.0』 豪華版 4K Ultra HD Blu-ray　同梱4枚組 [Blu-ray]",
+    "『ゴジラ-1.0』 豪華版 4K Ultra HD Blu-ray　同梱4枚組 [Blu-ray]",
+    "From amazon.co.jp"
+   ],
+   "pinned": false,
+   "text": "57％OFF 5,154円\n\n『ゴジラ-1.0』 豪華版 4K Ultra HD Blu-ray　同梱4枚組 [Blu-ray]\n\nhttps://\nlink.amazon/B0f4lrmM0 #PR \n\n（2026/12/06 12:30）",
+   "time": "2026-12-06T03:30:57.000Z",
+   "url": "https://x.com/AnzuNotice/status/2129418291299160315",
+   "acct": "AnzuNotice"
   },
   {
    "alts": [],
