@@ -6,15 +6,15 @@
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
-  "jan": "4942857242850",
-  "name": "Galaxy A25 5G SC-53F 4G+64G docomo [ブラック]",
-  "price": 16500,
+  "jan": "4582239434185",
+  "name": "moto g06 4GB+128GB SIMフリー [タペストリーブルー]",
+  "price": 14500,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
-  "jan": "4942857251746",
-  "name": "arrows We3 F-52G 4G+64G docomo [ホワイト]",
-  "price": 21000,
+  "jan": "4942857242850",
+  "name": "Galaxy A25 5G SC-53F 4G+64G docomo [ブラック]",
+  "price": 16500,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
@@ -194,25 +194,25 @@
  {
   "jan": "0840353949874",
   "name": "Google Pixel 10a 128GB SIMフリー Lavender",
-  "price": 68000,
+  "price": 68500,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
   "jan": "0840353949812",
   "name": "Google Pixel 10a 128GB SIMフリー Fog",
-  "price": 68000,
+  "price": 68500,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
   "jan": "0840353949751",
   "name": "Google Pixel 10a 128GB SIMフリー Obsidian",
-  "price": 68000,
+  "price": 68500,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
   "jan": "0840353949935",
   "name": "Google Pixel 10a 128GB SIMフリー Berry",
-  "price": 68000,
+  "price": 68500,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
@@ -615,12 +615,6 @@
   "jan": "4582239436974",
   "name": "moto g24 SIMフリー [アイスグリーン]",
   "price": 14000,
-  "url": "https://www.mobile-ichiban.com/Prod/1"
- },
- {
-  "jan": "4582239434185",
-  "name": "moto g06 4GB+128GB SIMフリー [タペストリーブルー]",
-  "price": 14500,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
@@ -1047,6 +1041,12 @@
   "jan": "4942857239119",
   "name": "arrows We2 F-52E docomo [ライトブルー]",
   "price": 15500,
+  "url": "https://www.mobile-ichiban.com/Prod/1"
+ },
+ {
+  "jan": "4942857251746",
+  "name": "arrows We3 F-52G 4G+64G docomo [ホワイト]",
+  "price": 21000,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
@@ -2102,25 +2102,25 @@
  {
   "jan": "4582239434253",
   "name": "moto g37j SIMフリー [PANTONE Impenetrable(インペネトラブルグレイ)]",
-  "price": 20000,
+  "price": 21000,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
   "jan": "4582239434260",
   "name": "moto g37j SIMフリー [PANTONE Nautical Blue(ノーティカルブルー)]",
-  "price": 20000,
+  "price": 21000,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
   "jan": "4582239434277",
   "name": "moto g37j SIMフリー [PANTONE Capri(カプリシアン)]",
-  "price": 20000,
+  "price": 21000,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
   "jan": "4582239434284",
   "name": "moto g37j SIMフリー [PANTONE Fuchsia Red(フューシャレッド)]",
-  "price": 20000,
+  "price": 21000,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
@@ -3414,39 +3414,33 @@
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
-  "jan": "4902370553871",
-  "name": "Nintendo Switch Joy-Con 2 (L)/(R) ライトパープル/ライトグリーン BEE-A-JABAB",
-  "price": 8400,
-  "url": "https://www.mobile-ichiban.com/Prod/2"
- },
- {
   "jan": "4902370542929",
   "name": "Nintendo Switch Lite グレー",
   "price": 29500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
-  "jan": "4948872417525",
-  "name": "PS5 ワイヤレスコントローラー “グランド・セフト・オートVI” ブラック リミテッドエディション CFI-ZCT2JZH",
-  "price": 15000,
+  "jan": "4948872417419",
+  "name": "PlayStation 5 デジタル・エディション 日本語専用 CFI-2200B01 [825GB]",
+  "price": 53300,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
-  "jan": "4948872417419",
-  "name": "PlayStation 5 デジタル・エディション 日本語専用 CFI-2200B01 [825GB]",
-  "price": 52600,
+  "jan": "4948872418249",
+  "name": "PlayStation 5 デジタル・エディション ミッドナイト ブラック 日本語専用 CFI-2200B02S",
+  "price": 53300,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4948872417075",
   "name": "PlayStation 5 Pro CFI-7100B01 2TB 2025版",
-  "price": 239700,
+  "price": 241200,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4948872415934",
   "name": "PlayStation 5 slim CFI-2000A01",
-  "price": 126500,
+  "price": 127500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3458,19 +3452,13 @@
  {
   "jan": "4549576275383",
   "name": "Xbox series x",
-  "price": 126800,
+  "price": 127300,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "0815820024170",
   "name": "Meta Quest 3 512GB",
   "price": 92500,
-  "url": "https://www.mobile-ichiban.com/Prod/2"
- },
- {
-  "jan": "4547410377224",
-  "name": "FUJIFILM チェキ用フィルム 10枚入 INSTAX MINI JP 1",
-  "price": 1140,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3546,6 +3534,12 @@
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
+  "jan": "4902370553871",
+  "name": "Nintendo Switch Joy-Con 2 (L)/(R) ライトパープル/ライトグリーン BEE-A-JABAB",
+  "price": 8400,
+  "url": "https://www.mobile-ichiban.com/Prod/2"
+ },
+ {
   "jan": "4902370552706",
   "name": "Nintendo Switch Joy-Con 2 (L) ライトブルー",
   "price": 3800,
@@ -3578,7 +3572,7 @@
  {
   "jan": "4902370548495",
   "name": "Nintendo Switch (有機ELモデル) ホワイト",
-  "price": 42000,
+  "price": 42300,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3644,7 +3638,7 @@
  {
   "jan": "4902370545302",
   "name": "Nintendo Switch Lite コーラル",
-  "price": 29800,
+  "price": 29900,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3726,6 +3720,12 @@
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
+  "jan": "4948872417525",
+  "name": "PS5 ワイヤレスコントローラー “グランド・セフト・オートVI” ブラック リミテッドエディション CFI-ZCT2JZH",
+  "price": 15500,
+  "url": "https://www.mobile-ichiban.com/Prod/2"
+ },
+ {
   "jan": "4948872850995",
   "name": "PlayStation 5 デジタル・エディション \"Marvel’s Wolverine\" バトルイエロー リミテッドエディション CFIJ-10033",
   "price": 118900,
@@ -3744,21 +3744,15 @@
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
-  "jan": "4948872418249",
-  "name": "PlayStation 5 デジタル・エディション ミッドナイト ブラック 日本語専用 CFI-2200B02S",
-  "price": 52600,
-  "url": "https://www.mobile-ichiban.com/Prod/2"
- },
- {
   "jan": "4948872850391",
   "name": "PlayStation 5 Ghost of Yoteiゴールド リミテッドエディション CFIJ-10029",
-  "price": 126500,
+  "price": 127500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4948872416320",
   "name": "PlayStation 5 Pro CFI-7000B01 2TB",
-  "price": 239700,
+  "price": 241200,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3770,7 +3764,7 @@
  {
   "jan": "4948872415910",
   "name": "PlayStation 5 デジタル・エディション slim CFI-2000B01",
-  "price": 118700,
+  "price": 120000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3782,13 +3776,13 @@
  {
   "jan": "4948872016940",
   "name": "PlayStation 5 DualSense  slim ダブルパック CFIJ-10018",
-  "price": 128500,
+  "price": 129500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4948872016957",
   "name": "PlayStation 5 デジタル・エディション DualSense  slim CFIJ-10019 ダブルパック",
-  "price": 121000,
+  "price": 122000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -4046,7 +4040,7 @@
  {
   "jan": "4549576247038",
   "name": "Xbox Series X デジタル エディション 1TB ロボット ホワイト　EP2-00708",
-  "price": 117000,
+  "price": 118300,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -4058,13 +4052,13 @@
  {
   "jan": "4549576250632",
   "name": "Xbox Series S 512GB EP2-10065",
-  "price": 80300,
+  "price": 80800,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4549576167718",
   "name": "Xbox series s",
-  "price": 80300,
+  "price": 80800,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -4160,7 +4154,7 @@
  {
   "jan": "0814585022803",
   "name": "Steam Controller",
-  "price": 21600,
+  "price": 21000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -4478,7 +4472,7 @@
  {
   "jan": "4902370540437",
   "name": "スーパーマリオパーティ",
-  "price": 4300,
+  "price": 4000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -4671,6 +4665,12 @@
   "jan": "4547410529845",
   "name": "instax mini 99 ブラック",
   "price": 20500,
+  "url": "https://www.mobile-ichiban.com/Prod/2"
+ },
+ {
+  "jan": "4547410377224",
+  "name": "FUJIFILM チェキ用フィルム 10枚入 INSTAX MINI JP 1",
+  "price": 1150,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -4958,7 +4958,7 @@
  {
   "jan": "4960759916921",
   "name": "Nikon Z50II ダブルズームキット",
-  "price": 155000,
+  "price": 150000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -4988,7 +4988,7 @@
  {
   "jan": "4960759904485",
   "name": "Nikon Z 5 ボディ",
-  "price": 116000,
+  "price": 113000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {

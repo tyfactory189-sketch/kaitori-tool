@@ -1,12 +1,12 @@
 {
- "started": "2026-12-07T20:51+09:00",
+ "started": "2026-12-07T23:32+09:00",
  "model_match": {
   "earth": {
    "items": 5485,
-   "matched": 2824,
-   "by_yahoo": 956,
+   "matched": 2821,
+   "by_yahoo": 955,
    "ambiguous": 0,
-   "unmatched": 1714
+   "unmatched": 1717
   }
  },
  "x_hot": {
@@ -30,44 +30,44 @@
   }
  },
  "amazon": {
-  "targets": 18808,
+  "targets": 18809,
   "done": 0,
   "failed": 1,
   "last_error": "Amazon 403（{\"message\":\"Your account does not currently meet the eligibility requirements.\",\"reason\":\"AssociateNotEligible\",\"type\":\"AccessDeniedException\"}）",
   "stopped": "Amazon APIの利用資格がありません（403）"
  },
  "model_lookup": {
-  "todo": 1210,
+  "todo": 1212,
   "searched": 30,
   "found": 26
  },
  "rakuten": {
-  "targets": 4610,
-  "done": 4610,
+  "targets": 4301,
+  "done": 4301,
   "failed": 0,
   "last_error": "",
   "stopped": ""
  },
  "yahoo": {
   "targets": 9000,
-  "done": 3923,
+  "done": 2502,
   "failed": 0,
   "errors": {},
   "last_error": "",
   "first_400": "",
   "stopped": "時間切れ（残りは次回）",
-  "skipped_not_due": 7429,
+  "skipped_not_due": 8655,
   "limited_429": 1,
   "first_429": "0件目のあと（開始から5秒）"
  },
  "item_check": {
-  "checked": 2565,
-  "changed": 19,
-  "failed": 12,
-  "last_error": "GET失敗 https://store.shopping.yahoo.co.jp/ecj/22190753.html: HTTP 404 '<!DOCTYPE html><html><head><meta charSet=\"utf-8\" data-next-head=\"\"/><link rel=\"stylesheet\" href=\"https://s.yimg.jp/images/shp_shar",
+  "checked": 3227,
+  "changed": 29,
+  "failed": 14,
+  "last_error": "GET失敗 https://store.shopping.yahoo.co.jp/ecjoyecj30/20052508.html: HTTP 404 '<!DOCTYPE html><html><head><meta charSet=\"utf-8\" data-next-head=\"\"/><link rel=\"stylesheet\" href=\"https://s.yimg.jp/images/s",
   "disabled": false
  },
  "variants_fixed": 7,
- "finished": "2026-12-07T23:32+09:00",
- "items": 5605
+ "finished": "2026-12-08T02:12+09:00",
+ "items": 5596
 }
