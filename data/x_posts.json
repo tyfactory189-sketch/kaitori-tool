@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-07T05:05:20.698Z",
+ "updated": "2026-12-07T11:05:20.917Z",
  "stats": {
-  "momonnusan": "初回 6件",
-  "MATCHANFIRE": "初回 5件",
+  "momonnusan": "初回 5件",
+  "MATCHANFIRE": "初回 6件",
   "TKC_sedori": "初回 5件",
-  "kitagawaKeikoji": "初回 12件",
+  "kitagawaKeikoji": "初回 13件",
   "mappy_fukugyo": "初回 5件",
   "sedori_osaka": "初回 4件",
-  "sutti_kun_01": "初回 4件",
-  "okaidoku_77": "初回 13件",
+  "sutti_kun_01": "初回 6件",
+  "okaidoku_77": "初回 5件",
   "pepusandeth": "初回 5件",
   "Sunekajiri_Jon": "初回 6件",
   "AnzuNotice": "初回 5件",
@@ -19,7 +19,10 @@
   {
    "alts": [],
    "author": "momonnusan",
-   "cards": [],
+   "cards": [
+    "momonnu.com\n楽天 お得リスト\n楽天市場のお得商品を紹介します！",
+    "momonnu.com\n楽天 お得リスト\n楽天市場のお得商品を紹介します！"
+   ],
    "pinned": false,
    "text": "楽天お得リスト更新しました！",
    "time": "2026-12-07T04:46:50.000Z",
@@ -29,7 +32,10 @@
   {
    "alts": [],
    "author": "momonnusan",
-   "cards": [],
+   "cards": [
+    "momonnu.com\nヤフショお得リスト\nYahoo!ショッピングのお得商品を紹介します！",
+    "momonnu.com\nヤフショお得リスト\nYahoo!ショッピングのお得商品を紹介します！"
+   ],
    "pinned": false,
    "text": "ヤフショお得リスト更新しました！！",
    "time": "2026-12-06T08:11:02.000Z",
@@ -355,10 +361,7 @@
    "alts": [],
    "author": "MATCHANFIRE",
    "cards": [
-    "https://\namazon.co.jp/dp/B07G28MFV5",
-    "Canon コンパクトデジタルカメラ PowerShot SX740 HS シルバー 光学40倍ズーム/4K動画/Wi-Fi対応 PSSX740HSSL",
-    "Canon コンパクトデジタルカメラ PowerShot SX740 HS シルバー 光学40倍ズーム/4K動画/Wi-Fi対応 PSSX740HSSL",
-    "From amazon.co.jp"
+    "https://\namazon.co.jp/dp/B07G28MFV5"
    ],
    "pinned": false,
    "text": "Canon コンパクトデジタルカメラ PowerShot SX740 HS シ…\nAmazon¥98,000＋P32.8%\n参考価格\n71,000円\n12/3 12:09時点\n\nhttps://\namazon.co.jp/dp/B07G28MFV5\n#PR",
@@ -500,11 +503,7 @@
   {
    "alts": [],
    "author": "MATCHANFIRE",
-   "cards": [
-    "2025年改訂版 ビックカメラ来店予約攻略への道筋｜まっちゃん",
-    "2025年改訂版 ビックカメラ来店予約攻略への道筋｜まっちゃん",
-    "From note.com"
-   ],
+   "cards": [],
    "pinned": true,
    "text": "久しぶりにnote更新\n今年はAIも出てきて作りやすくなってるし\n何個か書こうかな？ \nあんまり書いたら怒る人いるから控えめに(´・ω・)  \nAIで書いたからちょっとおかしいとこあるかも？\n\nビックカメラ来店予約とかで\nワイより詳しい人って少ないだろうな('ω')",
    "time": "2025-03-20T06:40:50.000Z",
@@ -747,6 +746,36 @@
    "author": "mappy_fukugyo",
    "cards": [],
    "pinned": false,
+   "text": "初日に楽天スーパーDEALショップでポイントバックが大きいものをリサーチ。Xboxのコントローラーなどもオススメ。これからはMuseがリサーチしてくれるから知らなくてもいっか",
+   "time": "2026-12-07T10:07:50.000Z",
+   "url": "https://x.com/mappy_fukugyo/status/2129880555013738988",
+   "acct": "mappy_fukugyo"
+  },
+  {
+   "alts": [],
+   "author": "mappy_fukugyo",
+   "cards": [],
+   "pinned": false,
+   "text": "楽天スーパーセールで「motorola edge 60 pro」買ったんだけど、6,500円分のクーポンがあって、35%ポイントバック、ここにSPUと買いまわりがのってくる。どうやって知るか？ただリアルタイムランキング見てるだけ。これでらくらく終了。（本当は）",
+   "time": "2026-12-07T10:07:49.000Z",
+   "url": "https://x.com/mappy_fukugyo/status/2129880551394099604",
+   "acct": "mappy_fukugyo"
+  },
+  {
+   "alts": [],
+   "author": "mappy_fukugyo",
+   "cards": [],
+   "pinned": false,
+   "text": "正直、副業で毎日2時間コツコツ頑張るほど一生稼げないって気づいてしまいました。昔は本業のあとに時間を削って時給500円の作業を積み上げてたんですよね。僕が1日1時間だけで結果を変えたのって、\n「作業量」を増やしたからじゃないんです。変えたのは、たった1つ「時給単価」を上げただけ。",
+   "time": "2026-12-07T08:54:33.000Z",
+   "url": "https://x.com/mappy_fukugyo/status/2129862114487767441",
+   "acct": "mappy_fukugyo"
+  },
+  {
+   "alts": [],
+   "author": "mappy_fukugyo",
+   "cards": [],
+   "pinned": false,
    "text": " 3位 iPhone 18 Pro(256GB 219,800円〜)\n\n・A20 Pro(2nm)チップ\n・可変絞りのカメラ\n・放熱の面積が、17 Proの3倍\n・動画再生は最大36時間\n・4色(黒・シルバー・グレイシャー・バーガンディ)\n\n「高いのに売れている」Proモデルです",
    "time": "2026-12-07T04:11:16.000Z",
    "url": "https://x.com/mappy_fukugyo/status/2129790822262718718",
@@ -907,6 +936,16 @@
    "author": "sedori_osaka",
    "cards": [],
    "pinned": false,
+   "text": "【本日の一湯 ウェルビー今池】\n\n今回は愛知県名古屋市にある「ウェルビー今池」\n\n僕も以前訪れたことのある、サウナ好きにはたまらない名古屋の名施設です\n\n■ウェルビー今池の魅力\n\n・本格的なフィンランドサウナ\n・一人だけの空間を楽しめる「からふろ」",
+   "time": "2026-12-07T10:30:01.000Z",
+   "url": "https://x.com/sedori_osaka/status/2129886137061888413",
+   "acct": "sedori_osaka"
+  },
+  {
+   "alts": [],
+   "author": "sedori_osaka",
+   "cards": [],
+   "pinned": false,
    "text": "【来年から物販を始めようと思っている人へ】\n\nこの年末商戦を体感しとかないと、本当に勿体ないです\n\n「来年から頑張ろう！」\n「年明けから本格的に始めよう！」\n\nそう思っている方も多いと思いますが、今は1年の中でも物販の面白さを体感できる絶好のタイミングです\n\n■年末商戦で起こること",
    "time": "2026-12-07T02:50:00.000Z",
    "url": "https://x.com/sedori_osaka/status/2129770370756395507",
@@ -993,6 +1032,60 @@
    "time": "2026-10-31T04:43:47.000Z",
    "url": "https://x.com/sedori_osaka/status/2116390656801407324",
    "acct": "sedori_osaka"
+  },
+  {
+   "alts": [],
+   "author": "sutti_kun_01",
+   "cards": [],
+   "pinned": false,
+   "text": "9年目 → 売り先から逆算する \n10年目 → 無駄な仕入れを減らす \n11年目 → 情報の速さを重視 \n12年目 → 価格差の理由を考える \n13年目 → 複数の収益源を意識 \n14年目 → 仕入れない勇気を持つ \n15年目 → 結局、基本が一番大事\n※実際の年ごとの経歴ではなく、15年間で学んだことを並べてみた。",
+   "time": "2026-12-07T10:58:37.000Z",
+   "url": "https://x.com/sutti_kun_01/status/2129893336014352856",
+   "acct": "sutti_kun_01"
+  },
+  {
+   "alts": [],
+   "author": "sutti_kun_01",
+   "cards": [],
+   "pinned": false,
+   "text": "炎上覚悟で物販歴15年の本音を言います。\n\n初心者時代 → 安ければ買ってた\n1年目 → 売れたら大喜び\n2年目 → 利益率ばかり見てた\n3年目 → 売上を伸ばすのに必死\n4年目 → 在庫の怖さを知る\n5年目 → 回転率の重要性に気づく\n6年目 → 仕入れ先を増やす\n7年目 → 販路の違いを理解する\n8年目 →",
+   "time": "2026-12-07T10:58:36.000Z",
+   "url": "https://x.com/sutti_kun_01/status/2129893333015376203",
+   "acct": "sutti_kun_01"
+  },
+  {
+   "alts": [],
+   "author": "sutti_kun_01",
+   "cards": [
+    "Add LINE friend",
+    "Add LINE friend",
+    "From line.me"
+   ],
+   "pinned": false,
+   "text": " 国内版・海外版・正確な型番。\n\nこれ意外と大事。\n\n同じ機種名でも、\n\n・販売された国や地域\n・SIMの仕様\n・モデル番号\n・買取店の取扱条件\nこれらが違えば買取価格や受付可否が変わることもある。\n「同じiPhoneなのに、なんで査定額が違うの？」\nその答えが機種名以外に隠れている場合も。",
+   "time": "2026-12-07T08:17:10.000Z",
+   "url": "https://x.com/sutti_kun_01/status/2129852705346863507",
+   "acct": "sutti_kun_01"
+  },
+  {
+   "alts": [],
+   "author": "sutti_kun_01",
+   "cards": [],
+   "pinned": false,
+   "text": "iPhoneの買取価格で勘違いしてる人、多すぎｗ\n\n 初心者\n・機種名だけ確認する\n 中級者\n・容量とカラーまで確認する\n\n 物販歴15年のワイが追加で確認すること↓",
+   "time": "2026-12-07T08:17:09.000Z",
+   "url": "https://x.com/sutti_kun_01/status/2129852703581073870",
+   "acct": "sutti_kun_01"
+  },
+  {
+   "alts": [],
+   "author": "sutti_kun_01",
+   "cards": [],
+   "pinned": false,
+   "text": "物販初心者が嬉しそうに報告してきた。\n\n初心者「今月10万円利益出ました！」\n\n僕「おお！すごいじゃん！」\n\n初心者「ありがとうございます！」\n\n僕「ちなみに今、口座にいくらある？」\n\n初心者「え？」\n\n僕「現金、いくら残ってる？」\n\n初心者「……2万円です」\n\n僕「仕入れはいくら？」",
+   "time": "2026-12-07T06:05:00.000Z",
+   "url": "https://x.com/sutti_kun_01/status/2129819444306145665",
+   "acct": "sutti_kun_01"
   },
   {
    "alts": [],
@@ -1255,6 +1348,34 @@
    "time": "2026-10-08T15:06:26.000Z",
    "url": "https://x.com/sutti_kun_01/status/2108212428165304523",
    "acct": "sutti_kun_01"
+  },
+  {
+   "alts": [],
+   "author": "okaidoku_77",
+   "cards": [
+    "https://\nhb.afl.rakuten.co.jp/hgc/1fc13d71.7\n357a35a.1fc13d72.e233efd7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F4948872417419%2F\n…",
+    "https://\nhb.afl.rakuten.co.jp/hgc/1fc13d71.7\n357a35a.1fc13d72.e233efd7/?pc=https%3A%2F%2Fbiccamera.rakuten.co.jp%2Fitem%2F4948872417419%2F\n…",
+    "item.rakuten.co.jp\n【楽天市場】ソニー・インタラクティブエンタテインメント PlayStation5 デジタル・エディション 日本語専用 Console Language: Japanese only PS5_DE...\nソニー・インタラクティブエンタテインメント PlayStation5 デジタル・エディション 日本語専用 Console Language: Japanese only PS5_DEJapanese [CFI-2200B01][ゲーム機本体] [振込不可] [代引不可]",
+    "item.rakuten.co.jp\n【楽天市場】ソニー・インタラクティブエンタテインメント PlayStation5 デジタル・エディション 日本語専用 Console Language: Japanese only PS5_DE...\nソニー・インタラクティブエンタテインメント PlayStation5 デジタル・エディション 日本語専用 Console Language: Japanese only PS5_DEJapanese [CFI-2200B01][ゲーム機本体] [振込不可] [代引不可]"
+   ],
+   "pinned": false,
+   "text": "楽天スーパーセール #PR \nPlayStation5 デジタル・エディション 日本語専用\n55000円で販売中\nJAN;4948872417419\n\nソフマップ楽天市場店\n\nhttps://\nhb.afl.rakuten.co.jp/hgc/1fc13d71.7\n357a35a.1fc13d72.e233efd7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F4948872417419%2F\n…\n\n楽天ビック \n\nhttps://\nhb.afl.rakuten.co.jp/hgc/1fc13d71.7\n357a35a.1fc13d72.e233efd7/?pc=https%3A%2F%2Fbiccamera.rakuten.co.jp%2Fitem%2F4948872417419%2F\n…\n\n-",
+   "time": "2026-12-07T08:55:48.000Z",
+   "url": "https://x.com/okaidoku_77/status/2129862430121701525",
+   "acct": "okaidoku_77"
+  },
+  {
+   "alts": [],
+   "author": "okaidoku_77",
+   "cards": [
+    "item.rakuten.co.jp\n【楽天市場】キヤノン キヤノンデジタルカメラ PowerShot SX740 HS (BK) ( PSSX740HS(BK) 2955C004 )：配管材料プロ トキワ\n【条件付送料無料】【測定・計測用品】【カメラ・ドローン】【ウェアラブルカメラ】。キヤノン キヤノンデジタルカメラ PowerShot SX740 HS (BK) ( PSSX740HS(BK) 2955C004 )",
+    "item.rakuten.co.jp\n【楽天市場】キヤノン キヤノンデジタルカメラ PowerShot SX740 HS (BK) ( PSSX740HS(BK) 2955C004 )：配管材料プロ トキワ\n【条件付送料無料】【測定・計測用品】【カメラ・ドローン】【ウェアラブルカメラ】。キヤノン キヤノンデジタルカメラ PowerShot SX740 HS (BK) ( PSSX740HS(BK) 2955C004 )"
+   ],
+   "pinned": false,
+   "text": "配管材料プロ トキワ　#pr\n【SALE価格】キヤノン キヤノンデジタルカメラ PowerShot SX740 HS (BK) ( PSSX740HS(BK) 2955C004 )\n78100円で販売中\n\nJAN:4549292119008",
+   "time": "2026-12-07T07:58:28.000Z",
+   "url": "https://x.com/okaidoku_77/status/2129848001372029332",
+   "acct": "okaidoku_77"
   },
   {
    "alts": [],
@@ -1832,6 +1953,76 @@
   {
    "alts": [],
    "author": "AnzuNotice",
+   "cards": [],
+   "pinned": false,
+   "text": "ソフトヘイズ復活\nFUJIFILM スクエアフォーマットフィルム instax SQUARE ソフトヘイズ 10枚入 INS SQ SOFTHAZE WW 1  \n \nhttps://\namazon.co.jp/dp/B0HGRM59ZC?\nm=AN1VRQENFRJN5&tag=koiwai0a-22\n… #PR",
+   "time": "2026-12-07T10:21:12.000Z",
+   "url": "https://x.com/AnzuNotice/status/2129883919659225257",
+   "acct": "AnzuNotice"
+  },
+  {
+   "alts": [],
+   "author": "AnzuNotice",
+   "cards": [
+    "https://\nkoiwai-checker.com/entry/2026/11/\n26/124715\n…",
+    "【ジョーシンYahoo店】NS 2(日本語・国内専用) 選べるソフトセット (マリオカート ワールド/ Switch Sports Resort/ トモダチコレクション わくわく生活) -...",
+    "【ジョーシンYahoo店】NS 2(日本語・国内専用) 選べるソフトセット (マリオカート ワールド/ Switch Sports Resort/ トモダチコレクション わくわく生活) -...",
+    "From koiwai-checker.com"
+   ],
+   "pinned": false,
+   "text": "【ジョーシン（Yahoo!ショッピング）】\nNS2(日本語・国内専用) 選べるソフトセット (マリオカート ワールド/ Switch Sports Resort/ トモダチコレクション わくわく生活) が販売開始しました\n\nhttps://\nkoiwai-checker.com/entry/2026/11/\n26/124715\n…\n(18:10:58)\n#PR",
+   "time": "2026-12-07T09:10:59.000Z",
+   "url": "https://x.com/AnzuNotice/status/2129866247559111019",
+   "acct": "AnzuNotice"
+  },
+  {
+   "alts": [],
+   "author": "AnzuNotice",
+   "cards": [
+    "https://\nkoiwai-checker.com/entry/2026/10/\n01/111354\n…",
+    "【楽天ビック】SIE PlayStation5 デジタル・エディション 日本語専用 Console Language: Japanese only CFI-2200B01 - トレンド情報★小岩...",
+    "【楽天ビック】SIE PlayStation5 デジタル・エディション 日本語専用 Console Language: Japanese only CFI-2200B01 - トレンド情報★小岩...",
+    "From koiwai-checker.com"
+   ],
+   "pinned": false,
+   "text": "【楽天ビック】\nPlayStation5 デジタル・エディション 日本語専用 Console Language: Japanese only CFI-2200B01\n\nhttps://\nkoiwai-checker.com/entry/2026/10/\n01/111354\n… #PR",
+   "time": "2026-12-07T08:56:44.000Z",
+   "url": "https://x.com/AnzuNotice/status/2129862662289019206",
+   "acct": "AnzuNotice"
+  },
+  {
+   "alts": [],
+   "author": "AnzuNotice",
+   "cards": [
+    "https://\nkoiwai-checker.com/entry/2026/10/\n01/114628\n…",
+    "【ソフマップ楽天】PlayStation5 デジタル・エディション 日本語専用 Console Language: Japanese only PS5_DEJapanese [CFI-2200B...",
+    "【ソフマップ楽天】PlayStation5 デジタル・エディション 日本語専用 Console Language: Japanese only PS5_DEJapanese [CFI-2200B...",
+    "From koiwai-checker.com"
+   ],
+   "pinned": false,
+   "text": "ソフマップ楽天にて販売中\n\nPlayStation5 デジタル・エディション 日本語専用 Console Language: Japanese only PS5_DEJapanese [CFI-2200B01\n \nhttps://\nkoiwai-checker.com/entry/2026/10/\n01/114628\n… #PR",
+   "time": "2026-12-07T08:56:29.000Z",
+   "url": "https://x.com/AnzuNotice/status/2129862600716603420",
+   "acct": "AnzuNotice"
+  },
+  {
+   "alts": [],
+   "author": "AnzuNotice",
+   "cards": [
+    "https://\nkoiwai-checker.com/entry/2026/12/\n07/173214\n…",
+    "【いまどき本舗】FUJIFILM フジフィルム SPRINKLES スプリンクルズ チェキ専用フィルム - トレンド情報★小岩井チェッカー",
+    "【いまどき本舗】FUJIFILM フジフィルム SPRINKLES スプリンクルズ チェキ専用フィルム - トレンド情報★小岩井チェッカー",
+    "From koiwai-checker.com"
+   ],
+   "pinned": false,
+   "text": "いまどき本舗にて販売中\n\nFUJIFILM フジフィルム SPRINKLES スプリンクルズ チェキ専用フィルム\n\nhttps://\nkoiwai-checker.com/entry/2026/12/\n07/173214\n… #PR",
+   "time": "2026-12-07T08:32:44.000Z",
+   "url": "https://x.com/AnzuNotice/status/2129856622059213103",
+   "acct": "AnzuNotice"
+  },
+  {
+   "alts": [],
+   "author": "AnzuNotice",
    "cards": [
     "https://\nkoiwai-checker.com/entry/2026/12/\n07/134021\n…",
     "【ECカレントYahoo店】SONY（ソニー） E 70-350mm F4.5-6.3 G OSS SEL70350G Eマウント用 APS-C ズームレンズ - トレンド情報★小岩井チェッカー",
@@ -2316,6 +2507,30 @@
    "alts": [],
    "author": "yahucheck",
    "cards": [
+    "https://\nyahucheck.one-cc.com/gric_item.php?\ncode=12514\n…"
+   ],
+   "pinned": false,
+   "text": "『S.H.Figuarts(真骨彫製法) シャドームーン シャドーフラッシュエディション』がでじたみん Yahoo!店にて販売開始！ \nhttps://\nyahucheck.one-cc.com/gric_item.php?\ncode=12514\n… (17:48)",
+   "time": "2026-12-07T08:48:55.000Z",
+   "url": "https://x.com/yahucheck/status/2129860695839936649",
+   "acct": "yahucheck"
+  },
+  {
+   "alts": [],
+   "author": "yahucheck",
+   "cards": [
+    "https://\nyahucheck.one-cc.com/gric_item.php?\ncode=12800\n…"
+   ],
+   "pinned": false,
+   "text": "【新着】『仮面ライダーマイス　DX Xライズスラッシャー』があみあみ Yahoo!店にて販売開始！ \nhttps://\nyahucheck.one-cc.com/gric_item.php?\ncode=12800\n…",
+   "time": "2026-12-07T08:26:12.000Z",
+   "url": "https://x.com/yahucheck/status/2129854978097578453",
+   "acct": "yahucheck"
+  },
+  {
+   "alts": [],
+   "author": "yahucheck",
+   "cards": [
     "https://\nyahucheck.one-cc.com/gric_item.php?\ncode=12799\n…"
    ],
    "pinned": false,
@@ -2539,6 +2754,21 @@
    "time": "2026-12-04T04:04:08.000Z",
    "url": "https://x.com/yahucheck/status/2128701864187445314",
    "acct": "yahucheck"
+  },
+  {
+   "alts": [],
+   "author": "nao70_king",
+   "cards": [
+    "https://\nlink.amazon/B06if3Ve0",
+    "[バンダイ(BANDAI)] Tamagotchi Paradise - White Glacier 対象年齢 6 才以上 | 2026Amazon トイオブザイヤー ベーシックトイ部門 1位...",
+    "[バンダイ(BANDAI)] Tamagotchi Paradise - White Glacier 対象年齢 6 才以上 | 2026Amazon トイオブザイヤー ベーシックトイ部門 1位...",
+    "From amazon.co.jp"
+   ],
+   "pinned": false,
+   "text": "#Amazon #Amazonブラックフライデー #PR\n\n[バンダイ(BANDAI)] Tamagotchi Paradise - White Glacier \n\n価格：5155円\n還元：232pt（基本4.5%計算）\n実質：4923円\n買取屋：ホムラ5100円\n\n\nhttps://\nlink.amazon/B06if3Ve0\n\n2026/12/07 19:23",
+   "time": "2026-12-07T10:23:46.000Z",
+   "url": "https://x.com/nao70_king/status/2129884567498805454",
+   "acct": "nao70_king"
   },
   {
    "alts": [],
