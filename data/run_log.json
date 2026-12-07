@@ -1,10 +1,10 @@
 {
- "started": "2026-12-07T11:26+09:00",
+ "started": "2026-12-07T14:07+09:00",
  "model_match": {
   "earth": {
    "items": 5485,
    "matched": 2773,
-   "by_yahoo": 901,
+   "by_yahoo": 902,
    "ambiguous": 0,
    "unmatched": 1765
   }
@@ -30,7 +30,7 @@
   }
  },
  "amazon": {
-  "targets": 18722,
+  "targets": 18721,
   "done": 0,
   "failed": 1,
   "last_error": "Amazon 403（{\"message\":\"Your account does not currently meet the eligibility requirements.\",\"reason\":\"AssociateNotEligible\",\"type\":\"AccessDeniedException\"}）",
@@ -39,37 +39,35 @@
  "model_lookup": {
   "todo": 1280,
   "searched": 30,
-  "found": 23
+  "found": 24
  },
  "rakuten": {
-  "targets": 6079,
-  "done": 4382,
+  "targets": 4663,
+  "done": 4663,
   "failed": 0,
   "last_error": "",
-  "stopped": "時間切れ（残りは次回）"
+  "stopped": ""
  },
  "yahoo": {
   "targets": 9000,
-  "done": 2513,
-  "failed": 1,
-  "errors": {
-   "HTTP 400": 1
-  },
-  "last_error": "GET失敗 https://shopping.yahooapis.jp/ShoppingWebService/V3/itemSearch: HTTP 400 '{\"Error\":{\"Code\":500,\"Message\":\"\\\\\"Request failed with status code 400\\\\\"\"}}'",
-  "first_400": "10458977962789: GET失敗 https://shopping.yahooapis.jp/ShoppingWebService/V3/itemSearch: HTTP 400 '{\"Error\":{\"Code\":500,\"Message\":\"\\\\\"Request failed with status code 400\\\\\"\"}}'",
+  "done": 3923,
+  "failed": 0,
+  "errors": {},
+  "last_error": "",
+  "first_400": "",
   "stopped": "時間切れ（残りは次回）",
-  "skipped_not_due": 3466,
+  "skipped_not_due": 4009,
   "limited_429": 1,
   "first_429": "0件目のあと（開始から5秒）"
  },
  "item_check": {
-  "checked": 2090,
-  "changed": 17,
-  "failed": 4,
-  "last_error": "GET失敗 https://store.shopping.yahoo.co.jp/ecj/19189218.html: HTTP 404 '<!DOCTYPE html><html><head><meta charSet=\"utf-8\" data-next-head=\"\"/><link rel=\"stylesheet\" href=\"https://s.yimg.jp/images/shp_shar",
+  "checked": 2587,
+  "changed": 21,
+  "failed": 7,
+  "last_error": "GET失敗 https://store.shopping.yahoo.co.jp/murauchi3/7340055399449.html: HTTP 404 '<!DOCTYPE html><html><head><meta charSet=\"utf-8\" data-next-head=\"\"/><link rel=\"stylesheet\" href=\"https://s.yimg.jp/imag",
   "disabled": false
  },
  "variants_fixed": 7,
- "finished": "2026-12-07T14:06+09:00",
- "items": 5621
+ "finished": "2026-12-07T16:47+09:00",
+ "items": 5584
 }
