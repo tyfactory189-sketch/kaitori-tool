@@ -3458,7 +3458,7 @@
  {
   "jan": "4549576275383",
   "name": "Xbox series x",
-  "price": 126500,
+  "price": 126800,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3578,7 +3578,7 @@
  {
   "jan": "4902370548495",
   "name": "Nintendo Switch (有機ELモデル) ホワイト",
-  "price": 42500,
+  "price": 42000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -4046,7 +4046,7 @@
  {
   "jan": "4549576247038",
   "name": "Xbox Series X デジタル エディション 1TB ロボット ホワイト　EP2-00708",
-  "price": 116500,
+  "price": 117000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -4148,13 +4148,13 @@
  {
   "jan": "0814585023503",
   "name": "Steam Machine 2TB",
-  "price": 260000,
+  "price": 240000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "0814585023527",
   "name": "Steam Machine 2TB + Steam Controller",
-  "price": 280000,
+  "price": 255000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -5426,7 +5426,7 @@
  {
   "jan": "6977644762387",
   "name": "Insta360 X5 ブラック",
-  "price": 51000,
+  "price": 50000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -5906,7 +5906,7 @@
  {
   "jan": "0840268907280",
   "name": "Amazon Kindle Paperwhite 16GB グラファイト 2026年発売",
-  "price": 36000,
+  "price": 34500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -5924,13 +5924,13 @@
  {
   "jan": "0840414673731",
   "name": "New Kindle 16GB マッチャ 2024年発売",
-  "price": 16000,
+  "price": 17200,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "0840414617858",
   "name": "New Kindle 16GB ブラック 2024年発売",
-  "price": 16500,
+  "price": 17100,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -6063,6 +6063,12 @@
   "jan": "4550719162286",
   "name": "パナソニック ナノケア EH-NB70-K [アンバーブラック]",
   "price": 32000,
+  "url": "https://www.mobile-ichiban.com/Prod/2"
+ },
+ {
+  "jan": "4549995743371",
+  "name": "Apple TV 4K 第4世代 128GB MLFF4J/A",
+  "price": 45000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -6248,7 +6254,7 @@
  {
   "jan": "4549980997970",
   "name": "パナソニック ラムダッシュ ES-LVFX-K [ブラック]",
-  "price": 14500,
+  "price": 14000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
