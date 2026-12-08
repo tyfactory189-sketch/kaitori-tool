@@ -1,73 +1,75 @@
 {
- "started": "2026-12-07T23:32+09:00",
+ "started": "2026-12-08T11:54+09:00",
  "model_match": {
   "earth": {
    "items": 5485,
-   "matched": 2821,
-   "by_yahoo": 955,
+   "matched": 2842,
+   "by_yahoo": 976,
    "ambiguous": 0,
-   "unmatched": 1717
+   "unmatched": 1696
   }
  },
  "x_hot": {
-  "posts": 232,
-  "items": 32,
-  "updated": "2026-12-07T11:05:20.917Z",
+  "posts": 258,
+  "items": 33,
+  "updated": "2026-12-08T02:05:49.757Z",
   "stats": {
-   "momonnusan": "初回 5件",
-   "MATCHANFIRE": "初回 6件",
-   "TKC_sedori": "初回 5件",
-   "kitagawaKeikoji": "初回 13件",
-   "mappy_fukugyo": "初回 5件",
-   "sedori_osaka": "初回 4件",
+   "momonnusan": "初回 2件",
+   "MATCHANFIRE": "初回 2件",
+   "TKC_sedori": "初回 2件",
+   "kitagawaKeikoji": "初回 2件",
+   "mappy_fukugyo": "初回 2件",
+   "sedori_osaka": "初回 2件",
    "sutti_kun_01": "初回 6件",
-   "okaidoku_77": "初回 5件",
-   "pepusandeth": "初回 5件",
-   "Sunekajiri_Jon": "初回 6件",
+   "okaidoku_77": "初回 6件",
+   "pepusandeth": "初回 2件",
+   "Sunekajiri_Jon": "初回 4件",
    "AnzuNotice": "初回 5件",
-   "yahucheck": "初回 7件",
-   "nao70_king": "初回 2件"
+   "yahucheck": "初回 11件",
+   "nao70_king": "初回 5件"
   }
  },
  "amazon": {
-  "targets": 18809,
+  "targets": 18828,
   "done": 0,
   "failed": 1,
   "last_error": "Amazon 403（{\"message\":\"Your account does not currently meet the eligibility requirements.\",\"reason\":\"AssociateNotEligible\",\"type\":\"AccessDeniedException\"}）",
   "stopped": "Amazon APIの利用資格がありません（403）"
  },
  "model_lookup": {
-  "todo": 1212,
+  "todo": 1182,
   "searched": 30,
-  "found": 26
+  "found": 20
  },
  "rakuten": {
-  "targets": 4301,
-  "done": 4301,
+  "targets": 11733,
+  "done": 6790,
   "failed": 0,
   "last_error": "",
-  "stopped": ""
+  "stopped": "時間切れ（残りは次回）"
  },
  "yahoo": {
   "targets": 9000,
-  "done": 2502,
-  "failed": 0,
-  "errors": {},
-  "last_error": "",
-  "first_400": "",
+  "done": 3910,
+  "failed": 1,
+  "errors": {
+   "HTTP 400": 1
+  },
+  "last_error": "GET失敗 https://shopping.yahooapis.jp/ShoppingWebService/V3/itemSearch: HTTP 400 '{\"Error\":{\"Code\":500,\"Message\":\"\\\\\"Request failed with status code 400\\\\\"\"}}'",
+  "first_400": "10458977962789: GET失敗 https://shopping.yahooapis.jp/ShoppingWebService/V3/itemSearch: HTTP 400 '{\"Error\":{\"Code\":500,\"Message\":\"\\\\\"Request failed with status code 400\\\\\"\"}}'",
   "stopped": "時間切れ（残りは次回）",
-  "skipped_not_due": 8655,
+  "skipped_not_due": 1725,
   "limited_429": 1,
   "first_429": "0件目のあと（開始から5秒）"
  },
  "item_check": {
-  "checked": 3227,
-  "changed": 29,
-  "failed": 14,
-  "last_error": "GET失敗 https://store.shopping.yahoo.co.jp/ecjoyecj30/20052508.html: HTTP 404 '<!DOCTYPE html><html><head><meta charSet=\"utf-8\" data-next-head=\"\"/><link rel=\"stylesheet\" href=\"https://s.yimg.jp/images/s",
+  "checked": 3737,
+  "changed": 27,
+  "failed": 27,
+  "last_error": "GET失敗 https://store.shopping.yahoo.co.jp/ecj/22237566.html: HTTP 404 '<!DOCTYPE html><html><head><meta charSet=\"utf-8\" data-next-head=\"\"/><link rel=\"stylesheet\" href=\"https://s.yimg.jp/images/shp_shar",
   "disabled": false
  },
  "variants_fixed": 7,
- "finished": "2026-12-08T02:12+09:00",
- "items": 5596
+ "finished": "2026-12-08T14:34+09:00",
+ "items": 5584
 }
