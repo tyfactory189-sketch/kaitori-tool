@@ -3,8 +3,8 @@
   "error": "2026-10-23T06:28+09:00 GET失敗 https://kadenkaitori.tokyo/category/: HTTP Error 403: "
  },
  "shouten": {
-  "count": 2444,
-  "updated": "2026-12-08T15:24+09:00",
+  "count": 2449,
+  "updated": "2026-12-09T03:55+09:00",
   "error": ""
  },
  "morimori": {
@@ -13,11 +13,11 @@
  "kaikyo": {
   "count": 1989,
   "updated": "2026-12-08T15:26+09:00",
-  "error": ""
+  "error": "2026-12-09T03:57+09:00 GET失敗 https://www.mobile-ichiban.com/Prod/1: Failed to perform, curl: (28) Connection timed out after 30000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
  },
  "earth": {
   "count": 5485,
-  "updated": "2026-12-08T15:31+09:00",
+  "updated": "2026-12-09T04:02+09:00",
   "error": ""
  }
 }
