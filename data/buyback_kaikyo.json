@@ -18,9 +18,15 @@
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
+  "jan": "4942857251739",
+  "name": "arrows We3 F-52G 4G+64G docomo [ブラック]",
+  "price": 21500,
+  "url": "https://www.mobile-ichiban.com/Prod/1"
+ },
+ {
   "jan": "4549995560084",
   "name": "iPad 11インチ 第11世代 Wi-Fi 128GB MD4A4J/A [ブルー]",
-  "price": 67000,
+  "price": 68500,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
@@ -1050,12 +1056,6 @@
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
-  "jan": "4942857251739",
-  "name": "arrows We3 F-52G 4G+64G docomo [ブラック]",
-  "price": 21500,
-  "url": "https://www.mobile-ichiban.com/Prod/1"
- },
- {
   "jan": "4549046147899",
   "name": "OPPO A3 5G 4GB+128GB Y!mobile [ブラック]",
   "price": 15000,
@@ -1244,7 +1244,7 @@
  {
   "jan": "4549995662009",
   "name": "iPad Air 11インチ Wi-Fi 128GB 第8世代 MH314J/A ブルー",
-  "price": 103000,
+  "price": 104000,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
@@ -1328,19 +1328,19 @@
  {
   "jan": "4549995560077",
   "name": "iPad 11インチ 第11世代 Wi-Fi 128GB MD3Y4J/A [シルバー]",
-  "price": 67000,
+  "price": 68500,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
   "jan": "4549995560107",
   "name": "iPad 11インチ 第11世代 Wi-Fi 128GB MD4E4J/A [ピンク]",
-  "price": 67000,
+  "price": 68500,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
   "jan": "4549995560091",
   "name": "iPad 11インチ 第11世代 Wi-Fi 128GB MD4D4J/A [イエロー]",
-  "price": 67000,
+  "price": 67500,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
@@ -2864,43 +2864,43 @@
  {
   "jan": "4549995661996",
   "name": "iPad Air 11インチ Wi-Fi 128GB 第8世代 MH304J/A スペースグレイ",
-  "price": 103000,
+  "price": 104000,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
   "jan": "4549995662016",
   "name": "iPad Air 11インチ Wi-Fi 128GB 第8世代 MH334J/A スターライト",
-  "price": 103000,
+  "price": 104000,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
   "jan": "4549995662023",
   "name": "iPad Air 11インチ Wi-Fi 128GB 第8世代 MH344J/A パープル",
-  "price": 103000,
+  "price": 104000,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
   "jan": "4549995662047",
   "name": "iPad Air 11インチ Wi-Fi 256GB 第8世代 MH364J/A ブルー",
-  "price": 115000,
+  "price": 118000,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
   "jan": "4549995662030",
   "name": "iPad Air 11インチ Wi-Fi 256GB 第8世代 MH354J/A スペースグレイ",
-  "price": 115000,
+  "price": 118000,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
   "jan": "4549995662054",
   "name": "iPad Air 11インチ Wi-Fi 256GB 第8世代 MH374J/A スターライト",
-  "price": 115000,
+  "price": 118000,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
   "jan": "4549995662061",
   "name": "iPad Air 11インチ Wi-Fi 256GB 第8世代 MH394J/A パープル",
-  "price": 115000,
+  "price": 118000,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
@@ -3104,25 +3104,25 @@
  {
   "jan": "4549995560114",
   "name": "iPad 11インチ 第11世代 Wi-Fi 256GB MD4G4J/A [シルバー]",
-  "price": 81000,
+  "price": 83200,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
   "jan": "4549995560121",
   "name": "iPad 11インチ 第11世代 Wi-Fi 256GB MD4H4J/A [ブルー]",
-  "price": 81000,
+  "price": 83200,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
   "jan": "4549995560145",
   "name": "iPad 11インチ 第11世代 Wi-Fi 256GB MD4P4J/A [ピンク]",
-  "price": 81000,
+  "price": 83200,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
   "jan": "4549995560138",
   "name": "iPad 11インチ 第11世代 Wi-Fi 256GB MD4J4J/A [イエロー]",
-  "price": 81000,
+  "price": 82000,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
@@ -3402,21 +3402,9 @@
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
-  "jan": "4902370554564",
-  "name": "Nintendo Switch 2 Proコントローラー ゼルダの伝説 40周年 アニバーサリーエディション ディスプレイスタンド付き",
-  "price": 14200,
-  "url": "https://www.mobile-ichiban.com/Prod/2"
- },
- {
   "jan": "4902370552843",
   "name": "Nintendo Switch 2 Proコントローラー",
   "price": 8700,
-  "url": "https://www.mobile-ichiban.com/Prod/2"
- },
- {
-  "jan": "4902370542929",
-  "name": "Nintendo Switch Lite グレー",
-  "price": 28500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3468,6 +3456,12 @@
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
+  "jan": "4549995743371",
+  "name": "Apple TV 4K 第4世代 128GB MLFF4J/A",
+  "price": 45000,
+  "url": "https://www.mobile-ichiban.com/Prod/2"
+ },
+ {
   "jan": "4902370555103",
   "name": "Nintendo Switch 2 モンスターハンターワイルズ セット 国内版",
   "price": 54500,
@@ -3477,6 +3471,12 @@
   "jan": "4902370554595",
   "name": "Nintendo Switch 2 ゼルダの伝説 40周年 アニバーサリーエディション 国内版",
   "price": 54500,
+  "url": "https://www.mobile-ichiban.com/Prod/2"
+ },
+ {
+  "jan": "4902370554564",
+  "name": "Nintendo Switch 2 Proコントローラー ゼルダの伝説 40周年 アニバーサリーエディション ディスプレイスタンド付き",
+  "price": 14200,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3624,6 +3624,12 @@
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
+  "jan": "4902370542929",
+  "name": "Nintendo Switch Lite グレー",
+  "price": 28500,
+  "url": "https://www.mobile-ichiban.com/Prod/2"
+ },
+ {
   "jan": "4902370542943",
   "name": "Nintendo Switch Lite ターコイズ",
   "price": 28500,
@@ -3722,7 +3728,7 @@
  {
   "jan": "4948872850995",
   "name": "PlayStation 5 デジタル・エディション \"Marvel’s Wolverine\" バトルイエロー リミテッドエディション CFIJ-10033",
-  "price": 122000,
+  "price": 122700,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3752,7 +3758,7 @@
  {
   "jan": "4948872415934",
   "name": "PlayStation 5 slim CFI-2000A01",
-  "price": 129700,
+  "price": 129900,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3764,7 +3770,7 @@
  {
   "jan": "4948872415910",
   "name": "PlayStation 5 デジタル・エディション slim CFI-2000B01",
-  "price": 122200,
+  "price": 122400,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3800,13 +3806,13 @@
  {
   "jan": "4948872017084",
   "name": "PlayStation Portal リモートプレーヤー CFIJ-18000",
-  "price": 35000,
+  "price": 35200,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4948872017251",
   "name": "PlayStation Portal リモートプレーヤー ミッドナイト ブラック CFIJ-18001",
-  "price": 35000,
+  "price": 35200,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -4028,37 +4034,37 @@
  {
   "jan": "4549576246994",
   "name": "Xbox Series S 1TB ロボット ホワイト EP2-00650",
-  "price": 89800,
+  "price": 90000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4549576247038",
   "name": "Xbox Series X デジタル エディション 1TB ロボット ホワイト　EP2-00708",
-  "price": 120000,
+  "price": 120300,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4549576275383",
   "name": "Xbox series x",
-  "price": 128500,
+  "price": 128800,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4549576215563",
   "name": "Xbox Series S 1TB  XXU-00015",
-  "price": 89800,
+  "price": 90000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4549576250632",
   "name": "Xbox Series S 512GB EP2-10065",
-  "price": 81800,
+  "price": 82000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4549576167718",
   "name": "Xbox series s",
-  "price": 81800,
+  "price": 82000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -4244,7 +4250,7 @@
  {
   "jan": "4902370554113",
   "name": "スーパーマリオブラザーズ ワンダー Nintendo Switch 2 Edition + みんなでリンリンパーク /Switch 2",
-  "price": 6400,
+  "price": 6500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -4568,7 +4574,7 @@
  {
   "jan": "4948872017183",
   "name": "アストロボット[PS5]",
-  "price": 4200,
+  "price": 4300,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -4676,7 +4682,7 @@
  {
   "jan": "4547410348613",
   "name": "FUJIFILM チェキスクエア用 フィルム 10枚 WW1",
-  "price": 1300,
+  "price": 1150,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -5810,19 +5816,19 @@
  {
   "jan": "4549980975312",
   "name": "Panasonic Technics EAH-AZ100-N シャンパンゴールド",
-  "price": 25000,
+  "price": 24500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4549980797297",
   "name": "Panasonic Technics EAH-AZ100-S シルバー",
-  "price": 25000,
+  "price": 24500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4549980797280",
   "name": "Panasonic Technics EAH-AZ100-K ブラック",
-  "price": 25000,
+  "price": 24000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -5900,13 +5906,13 @@
  {
   "jan": "0840414605930",
   "name": "Amazon Kindle Paperwhite シグニチャーエディション 32GB シーグラスグリーン 2026年発売",
-  "price": 39000,
+  "price": 39500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "0840080548203",
   "name": "Amazon Kindle Paperwhite シグニチャーエディション 32GB グラファイト 2026年発売",
-  "price": 39000,
+  "price": 39500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -6117,12 +6123,6 @@
   "jan": "0810037290134",
   "name": "Chromecast with GoogleTV HD バージョン",
   "price": 5100,
-  "url": "https://www.mobile-ichiban.com/Prod/2"
- },
- {
-  "jan": "4549995743371",
-  "name": "Apple TV 4K 第4世代 128GB MLFF4J/A",
-  "price": 45000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -8210,7 +8210,7 @@
  {
   "jan": "4988617529908",
   "name": "EPSON EB-E12",
-  "price": 44000,
+  "price": 42000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -9284,7 +9284,7 @@
  {
   "jan": "5025155139349",
   "name": "Dyson V12 Detect Slim Fluffy SV46 FF2 [シルバー]",
-  "price": 38000,
+  "price": 37000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -10622,7 +10622,7 @@
  {
   "jan": "4987176328809",
   "name": "ブラウン シリーズ5 53-B12000S [アズールブルー]",
-  "price": 6000,
+  "price": 5500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
