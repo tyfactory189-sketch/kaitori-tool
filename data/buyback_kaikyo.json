@@ -1046,13 +1046,13 @@
  {
   "jan": "4942857251746",
   "name": "arrows We3 F-52G 4G+64G docomo [ホワイト]",
-  "price": 21000,
+  "price": 21500,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
   "jan": "4942857251739",
   "name": "arrows We3 F-52G 4G+64G docomo [ブラック]",
-  "price": 21000,
+  "price": 21500,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
@@ -2672,7 +2672,7 @@
  {
   "jan": "4942857251722",
   "name": "arrows We3 F-52G 4G+64G docomo [ライトブルー]",
-  "price": 21000,
+  "price": 21500,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
@@ -3416,31 +3416,25 @@
  {
   "jan": "4902370542929",
   "name": "Nintendo Switch Lite グレー",
-  "price": 29500,
+  "price": 28500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4948872417419",
   "name": "PlayStation 5 デジタル・エディション 日本語専用 CFI-2200B01 [825GB]",
-  "price": 53600,
+  "price": 53700,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4948872418249",
   "name": "PlayStation 5 デジタル・エディション ミッドナイト ブラック 日本語専用 CFI-2200B02S",
-  "price": 53600,
+  "price": 53700,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4948872417075",
   "name": "PlayStation 5 Pro CFI-7100B01 2TB 2025版",
-  "price": 241700,
-  "url": "https://www.mobile-ichiban.com/Prod/2"
- },
- {
-  "jan": "4948872415934",
-  "name": "PlayStation 5 slim CFI-2000A01",
-  "price": 129000,
+  "price": 244200,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3450,9 +3444,9 @@
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
-  "jan": "4549576275383",
-  "name": "Xbox series x",
-  "price": 127800,
+  "jan": "4948872016490",
+  "name": "PlayStation VR2 CFIJ-17000",
+  "price": 47500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3468,9 +3462,9 @@
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
-  "jan": "4549292119008",
-  "name": "CANON PowerShot SX740 HS ブラック",
-  "price": 75200,
+  "jan": "0840414689626",
+  "name": "Amazon Kindle 16GB ウベパープル 2026年発売",
+  "price": 25400,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3566,7 +3560,7 @@
  {
   "jan": "4902370555257",
   "name": "Nintendo Switch 2（日本語・国内専用）選べるソフト セット",
-  "price": 56500,
+  "price": 55500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3584,13 +3578,13 @@
  {
   "jan": "4902370550733",
   "name": "Nintendo Switch Joy-Con(L) ネオンブルー/(R) ネオンレッド　新型 HAD-S-KABAH",
-  "price": 43300,
+  "price": 41000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4902370551198",
   "name": "Nintendo Switch Joy-Con(L)/(R) グレー 新型 HAD-S-KAAAH",
-  "price": 43300,
+  "price": 41000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3632,25 +3626,25 @@
  {
   "jan": "4902370542943",
   "name": "Nintendo Switch Lite ターコイズ",
-  "price": 29500,
+  "price": 28500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4902370545302",
   "name": "Nintendo Switch Lite コーラル",
-  "price": 29900,
+  "price": 28500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4902370542936",
   "name": "Nintendo Switch Lite イエロー",
-  "price": 29900,
+  "price": 28500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4902370547672",
   "name": "Nintendo Switch Lite ブルー",
-  "price": 29900,
+  "price": 28500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3704,7 +3698,7 @@
  {
   "jan": "4902370535730",
   "name": "Nintendo Switch Proコントローラー",
-  "price": 6200,
+  "price": 6000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3722,13 +3716,13 @@
  {
   "jan": "4948872417525",
   "name": "PS5 ワイヤレスコントローラー “グランド・セフト・オートVI” ブラック リミテッドエディション CFI-ZCT2JZH",
-  "price": 16000,
+  "price": 16200,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4948872850995",
   "name": "PlayStation 5 デジタル・エディション \"Marvel’s Wolverine\" バトルイエロー リミテッドエディション CFIJ-10033",
-  "price": 121000,
+  "price": 122000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3740,7 +3734,7 @@
  {
   "jan": "4948872850599",
   "name": "PlayStation 5 デジタル・エディション 日本語専用 DualSense ダブルパック CFIJ-10032",
-  "price": 58500,
+  "price": 59500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3752,7 +3746,13 @@
  {
   "jan": "4948872416320",
   "name": "PlayStation 5 Pro CFI-7000B01 2TB",
-  "price": 241700,
+  "price": 244200,
+  "url": "https://www.mobile-ichiban.com/Prod/2"
+ },
+ {
+  "jan": "4948872415934",
+  "name": "PlayStation 5 slim CFI-2000A01",
+  "price": 129700,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3764,7 +3764,7 @@
  {
   "jan": "4948872415910",
   "name": "PlayStation 5 デジタル・エディション slim CFI-2000B01",
-  "price": 121000,
+  "price": 122200,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3792,27 +3792,21 @@
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
-  "jan": "4948872016490",
-  "name": "PlayStation VR2 CFIJ-17000",
-  "price": 47300,
-  "url": "https://www.mobile-ichiban.com/Prod/2"
- },
- {
   "jan": "4948872016612",
   "name": "PlayStation VR2 \"Horizon Call of the Mountain\" 同梱版 CFIJ-17001",
-  "price": 47300,
+  "price": 47500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4948872017084",
   "name": "PlayStation Portal リモートプレーヤー CFIJ-18000",
-  "price": 34800,
+  "price": 35000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4948872017251",
   "name": "PlayStation Portal リモートプレーヤー ミッドナイト ブラック CFIJ-18001",
-  "price": 34800,
+  "price": 35000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3854,19 +3848,19 @@
  {
   "jan": "4948872416726",
   "name": "PS5 ワイヤレスコントローラー モンスターハンターワイルズ リミテッドエディション CFI-ZCT1JZ5",
-  "price": 8200,
+  "price": 8300,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4948872416412",
   "name": "PS5 ワイヤレスコントローラー　クロマ グリーン　CFI-ZCT1J10",
-  "price": 8200,
+  "price": 8300,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4948872416399",
   "name": "PS5 ワイヤレスコントローラー　クロマ インディゴ　CFI-ZCT1J11",
-  "price": 8200,
+  "price": 8300,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3878,7 +3872,7 @@
  {
   "jan": "4948872416375",
   "name": "PS5 ワイヤレスコントローラー　クロマ パール　CFI-ZCT1J12",
-  "price": 8200,
+  "price": 8300,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3896,61 +3890,61 @@
  {
   "jan": "4948872415644",
   "name": "PS5 ワイヤレスコントローラー スターリング シルバー CFI-ZCT1J08",
-  "price": 8200,
+  "price": 8300,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4948872416139",
   "name": "PS5 ワイヤレスコントローラー コバルト ブルー CFI-ZCT1J09",
-  "price": 8200,
+  "price": 8300,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4948872415668",
   "name": "PS5 ワイヤレスコントローラー ヴォルカニック レッド CFI-ZCT1J07",
-  "price": 8200,
+  "price": 8300,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4948872415163",
   "name": "PS5 ワイヤレスコントローラー ブラック CFI-ZCT1J01",
-  "price": 8200,
+  "price": 8300,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4948872415293",
   "name": "PS5 ワイヤレスコントローラー ノヴァ ピンク CFI-ZCT1J03",
-  "price": 8200,
+  "price": 8300,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4948872415682",
   "name": "PS5 ワイヤレスコントローラー グレー カモフラージュ CFI-ZCT1J06",
-  "price": 8200,
+  "price": 8300,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4948872415286",
   "name": "PS5 ワイヤレスコントローラー スターライト ブルー CFI-ZCT1J05",
-  "price": 8200,
+  "price": 8300,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4948872415187",
   "name": "PS5 ワイヤレスコントローラー レッド CFI-ZCT1J02",
-  "price": 8200,
+  "price": 8300,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4948872415279",
   "name": "PS5 ワイヤレスコントローラー ギャラクティック パープル CFI-ZCT1J04",
-  "price": 8200,
+  "price": 8300,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4948872414975",
   "name": "PS5 ワイヤレスコントローラー ホワイト CFI-ZCT1J",
-  "price": 8200,
+  "price": 8300,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3998,25 +3992,25 @@
  {
   "jan": "4948872417051",
   "name": "PS5 ワイヤレスコントローラー アストロボット ジョイフル リミテッドエディション CFI-ZCT1JZC",
-  "price": 8200,
+  "price": 8300,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4948872417143",
   "name": "PS5 ワイヤレスコントローラー テクノ レッド CFI-ZCT2J13",
-  "price": 8200,
+  "price": 8300,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4948872417129",
   "name": "PS5 ワイヤレスコントローラー リミックス グリーン CFI-ZCT2J14",
-  "price": 8200,
+  "price": 8300,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4948872417105",
   "name": "PS5 ワイヤレスコントローラー リズム ブルー CFI-ZCT2J15",
-  "price": 8200,
+  "price": 8300,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -4034,31 +4028,37 @@
  {
   "jan": "4549576246994",
   "name": "Xbox Series S 1TB ロボット ホワイト EP2-00650",
-  "price": 89500,
+  "price": 89800,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4549576247038",
   "name": "Xbox Series X デジタル エディション 1TB ロボット ホワイト　EP2-00708",
-  "price": 119300,
+  "price": 120000,
+  "url": "https://www.mobile-ichiban.com/Prod/2"
+ },
+ {
+  "jan": "4549576275383",
+  "name": "Xbox series x",
+  "price": 128500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4549576215563",
   "name": "Xbox Series S 1TB  XXU-00015",
-  "price": 89500,
+  "price": 89800,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4549576250632",
   "name": "Xbox Series S 512GB EP2-10065",
-  "price": 81300,
+  "price": 81800,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4549576167718",
   "name": "Xbox series s",
-  "price": 81300,
+  "price": 81800,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -4088,7 +4088,7 @@
  {
   "jan": "4549576126906",
   "name": "Xbox Elite ワイヤレス コントローラー シリーズ 2 FST-00009",
-  "price": 19700,
+  "price": 20100,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -4154,7 +4154,7 @@
  {
   "jan": "0814585022803",
   "name": "Steam Controller",
-  "price": 21000,
+  "price": 20000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -4646,19 +4646,19 @@
  {
   "jan": "4547410576467",
   "name": "instax mini 99 チェキ シルバー",
-  "price": 20500,
+  "price": 20000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4547410529845",
   "name": "instax mini 99 ブラック",
-  "price": 20500,
+  "price": 20000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4547410377224",
   "name": "FUJIFILM チェキ用フィルム 10枚入 INSTAX MINI JP 1",
-  "price": 1160,
+  "price": 1170,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -5024,7 +5024,7 @@
  {
   "jan": "4549292137743",
   "name": "CANON PowerShot G7 X Mark III ブラック",
-  "price": 171500,
+  "price": 174000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -5067,6 +5067,12 @@
   "jan": "4549292205336",
   "name": "EOS R50 ダブルズームキット [ホワイト]",
   "price": 108000,
+  "url": "https://www.mobile-ichiban.com/Prod/2"
+ },
+ {
+  "jan": "4549292119008",
+  "name": "CANON PowerShot SX740 HS ブラック",
+  "price": 75200,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -5414,7 +5420,7 @@
  {
   "jan": "6977644762387",
   "name": "Insta360 X5 ブラック",
-  "price": 50000,
+  "price": 49000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -5868,12 +5874,6 @@
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
-  "jan": "0840414689626",
-  "name": "Amazon Kindle 16GB ウベパープル 2026年発売",
-  "price": 25400,
-  "url": "https://www.mobile-ichiban.com/Prod/2"
- },
- {
   "jan": "0840414601390",
   "name": "Amazon Kindle 16GB グラファイト 2026年発売",
   "price": 25400,
@@ -6044,7 +6044,7 @@
  {
   "jan": "4550719162293",
   "name": "パナソニック ナノケア EH-NB70-P [ミスティローズ]",
-  "price": 32000,
+  "price": 31000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -9104,7 +9104,7 @@
  {
   "jan": "0753759345624",
   "name": "ガーミン Instinct 3 Dual Power 45mm 010-02934-30 [Black]",
-  "price": 50500,
+  "price": 47000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -10406,7 +10406,7 @@
  {
   "jan": "4549980852378",
   "name": "パナソニック ラムダッシュPRO ES-L670U-K [クラフトブラック]",
-  "price": 42000,
+  "price": 41500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -10778,7 +10778,7 @@
  {
   "jan": "4549980676288",
   "name": "パナソニック ES-RT4N-S [シルバー]",
-  "price": 4500,
+  "price": 4000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -11792,19 +11792,19 @@
  {
   "jan": "0840080535111",
   "name": "Echo Show 5 エコーショー5 第3世代 チャコール",
-  "price": 6200,
+  "price": 6300,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "0840080537337",
   "name": "Echo Show 5 エコーショー5 第3世代 グレーシャーホワイト",
-  "price": 6200,
+  "price": 6300,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "0840080525952",
   "name": "Echo Show 5 エコーショー5 第3世代 クラウドブルー",
-  "price": 6200,
+  "price": 6300,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
