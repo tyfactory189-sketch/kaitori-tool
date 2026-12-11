@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T02:05:16.001Z",
+ "updated": "2026-12-11T05:07:07.772Z",
  "items": {
   "4547410377224": {
    "bic": {
@@ -4457,20 +4457,16 @@
   "15767032": "2000602176026"
  },
  "stats": {
-  "nojima": {
-   "checked": 0,
-   "found": 0,
-   "failed": 0
-  },
-  "bic": {
-   "checked": 0,
-   "found": 0,
-   "failed": 0
-  },
   "kojima": {
    "checked": 0,
    "found": 0,
    "failed": 4
+  },
+  "bic": {
+   "error": "Frame with ID 0 was removed."
+  },
+  "nojima": {
+   "error": "Frame with ID 0 was removed."
   }
  }
 }
