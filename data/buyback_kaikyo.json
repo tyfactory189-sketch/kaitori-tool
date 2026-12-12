@@ -3312,12 +3312,6 @@
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
-  "jan": "4948872417419",
-  "name": "PlayStation 5 デジタル・エディション 日本語専用 CFI-2200B01 [825GB]",
-  "price": 54900,
-  "url": "https://www.mobile-ichiban.com/Prod/2"
- },
- {
   "jan": "4948872418249",
   "name": "PlayStation 5 デジタル・エディション ミッドナイト ブラック 日本語専用 CFI-2200B02S",
   "price": 54900,
@@ -3327,6 +3321,12 @@
   "jan": "4948872417075",
   "name": "PlayStation 5 Pro CFI-7100B01 2TB 2025版",
   "price": 246500,
+  "url": "https://www.mobile-ichiban.com/Prod/2"
+ },
+ {
+  "jan": "4948872415934",
+  "name": "PlayStation 5 slim CFI-2000A01",
+  "price": 131000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3380,7 +3380,7 @@
  {
   "jan": "4902370554564",
   "name": "Nintendo Switch 2 Proコントローラー ゼルダの伝説 40周年 アニバーサリーエディション ディスプレイスタンド付き",
-  "price": 14600,
+  "price": 14000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3642,6 +3642,12 @@
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
+  "jan": "4948872417419",
+  "name": "PlayStation 5 デジタル・エディション 日本語専用 CFI-2200B01 [825GB]",
+  "price": 54900,
+  "url": "https://www.mobile-ichiban.com/Prod/2"
+ },
+ {
   "jan": "4948872850599",
   "name": "PlayStation 5 デジタル・エディション 日本語専用 DualSense ダブルパック CFIJ-10032",
   "price": 60000,
@@ -3657,12 +3663,6 @@
   "jan": "4948872416320",
   "name": "PlayStation 5 Pro CFI-7000B01 2TB",
   "price": 246500,
-  "url": "https://www.mobile-ichiban.com/Prod/2"
- },
- {
-  "jan": "4948872415934",
-  "name": "PlayStation 5 slim CFI-2000A01",
-  "price": 131000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -4052,13 +4052,13 @@
  {
   "jan": "0814585023510",
   "name": "Steam Machine 512GB",
-  "price": 163000,
+  "price": 166000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "0814585023497",
   "name": "Steam Machine 512GB + Steam Controller",
-  "price": 183000,
+  "price": 187000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -4466,7 +4466,7 @@
  {
   "jan": "4571304479312",
   "name": "グランド・セフト・オートVI /PS5",
-  "price": 8500,
+  "price": 10300,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -4586,7 +4586,7 @@
  {
   "jan": "4547410377224",
   "name": "FUJIFILM チェキ用フィルム 10枚入 INSTAX MINI JP 1",
-  "price": 1190,
+  "price": 1200,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -6266,13 +6266,13 @@
  {
   "jan": "4988028514760",
   "name": "パイオニア DMH-SZ500",
-  "price": 34500,
+  "price": 33500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4975514066032",
   "name": "ケンウッド DDX5020SR",
-  "price": 26000,
+  "price": 27000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -11570,19 +11570,19 @@
  {
   "jan": "4988028513107",
   "name": "パイオニア DMH-SF900",
-  "price": 82000,
+  "price": 83000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4988028416354",
   "name": "パイオニア FH-8500DVS",
-  "price": 29000,
+  "price": 30000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4958043428885",
   "name": "アルパイン DAF11Z",
-  "price": 73500,
+  "price": 73600,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
