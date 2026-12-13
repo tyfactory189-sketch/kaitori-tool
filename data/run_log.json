@@ -1,10 +1,10 @@
 {
- "started": "2026-12-13T14:45+09:00",
+ "started": "2026-12-13T17:26+09:00",
  "model_match": {
   "earth": {
    "items": 5485,
    "matched": 3245,
-   "by_yahoo": 1408,
+   "by_yahoo": 1407,
    "ambiguous": 0,
    "unmatched": 1293
   }
@@ -37,37 +37,37 @@
   "stopped": "Amazon APIの利用資格がありません（403）"
  },
  "model_lookup": {
-  "todo": 660,
+  "todo": 659,
   "searched": 30,
   "found": 25
  },
  "rakuten": {
-  "targets": 8742,
-  "done": 6811,
+  "targets": 4228,
+  "done": 4228,
   "failed": 0,
   "last_error": "",
-  "stopped": "時間切れ（残りは次回）"
+  "stopped": ""
  },
  "yahoo": {
   "targets": 9000,
-  "done": 3922,
+  "done": 2512,
   "failed": 0,
   "errors": {},
   "last_error": "",
   "first_400": "",
   "stopped": "時間切れ（残りは次回）",
-  "skipped_not_due": 4295,
+  "skipped_not_due": 6348,
   "limited_429": 1,
   "first_429": "0件目のあと（開始から5秒）"
  },
  "item_check": {
-  "checked": 1156,
-  "changed": 12,
-  "failed": 24,
-  "last_error": "GET失敗 https://store.shopping.yahoo.co.jp/joshin/4948872417938-54-62526.html: HTTP 404 '<!DOCTYPE html><html><head><meta charSet=\"utf-8\" data-next-head=\"\"/><link rel=\"stylesheet\" href=\"https://s.yimg.j",
+  "checked": 2004,
+  "changed": 10,
+  "failed": 33,
+  "last_error": "GET失敗 https://store.shopping.yahoo.co.jp/ecjoyecj24/22229914.html: HTTP 404 '<!DOCTYPE html><html><head><meta charSet=\"utf-8\" data-next-head=\"\"/><link rel=\"stylesheet\" href=\"https://s.yimg.jp/images/s",
   "disabled": false
  },
  "variants_fixed": 7,
- "finished": "2026-12-13T17:26+09:00",
- "items": 5536
+ "finished": "2026-12-13T20:06+09:00",
+ "items": 5551
 }
