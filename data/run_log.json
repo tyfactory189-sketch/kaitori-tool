@@ -1,10 +1,10 @@
 {
- "started": "2026-12-14T20:45+09:00",
+ "started": "2026-12-14T23:25+09:00",
  "model_match": {
   "earth": {
    "items": 5485,
    "matched": 3369,
-   "by_yahoo": 1542,
+   "by_yahoo": 1531,
    "ambiguous": 0,
    "unmatched": 1169
   }
@@ -39,37 +39,35 @@
  "model_lookup": {
   "todo": 516,
   "searched": 30,
-  "found": 29
+  "found": 28
  },
  "rakuten": {
-  "targets": 8162,
-  "done": 6495,
+  "targets": 5938,
+  "done": 4335,
   "failed": 0,
   "last_error": "",
   "stopped": "時間切れ（残りは次回）"
  },
  "yahoo": {
   "targets": 9000,
-  "done": 3926,
-  "failed": 1,
-  "errors": {
-   "HTTP 400": 1
-  },
-  "last_error": "GET失敗 https://shopping.yahooapis.jp/ShoppingWebService/V3/itemSearch: HTTP 400 '{\"Error\":{\"Code\":500,\"Message\":\"\\\\\"Request failed with status code 400\\\\\"\"}}'",
-  "first_400": "10458977962789: GET失敗 https://shopping.yahooapis.jp/ShoppingWebService/V3/itemSearch: HTTP 400 '{\"Error\":{\"Code\":500,\"Message\":\"\\\\\"Request failed with status code 400\\\\\"\"}}'",
+  "done": 2501,
+  "failed": 0,
+  "errors": {},
+  "last_error": "",
+  "first_400": "",
   "stopped": "時間切れ（残りは次回）",
-  "skipped_not_due": 4844,
+  "skipped_not_due": 5944,
   "limited_429": 1,
   "first_429": "0件目のあと（開始から5秒）"
  },
  "item_check": {
-  "checked": 3471,
-  "changed": 22,
-  "failed": 58,
-  "last_error": "GET失敗 https://store.shopping.yahoo.co.jp/ecj/22237566.html: HTTP 404 '<!DOCTYPE html><html><head><meta charSet=\"utf-8\" data-next-head=\"\"/><link rel=\"stylesheet\" href=\"https://s.yimg.jp/images/shp_shar",
+  "checked": 2342,
+  "changed": 13,
+  "failed": 43,
+  "last_error": "GET失敗 https://store.shopping.yahoo.co.jp/ecjoyecj24/22229914.html: HTTP 404 '<!DOCTYPE html><html><head><meta charSet=\"utf-8\" data-next-head=\"\"/><link rel=\"stylesheet\" href=\"https://s.yimg.jp/images/s",
   "disabled": false
  },
  "variants_fixed": 7,
- "finished": "2026-12-14T23:25+09:00",
- "items": 5463
+ "finished": "2026-12-15T02:06+09:00",
+ "items": 5473
 }
