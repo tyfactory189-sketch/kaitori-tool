@@ -1,18 +1,18 @@
 {
- "started": "2026-12-14T11:47+09:00",
+ "started": "2026-12-14T14:42+09:00",
  "model_match": {
   "earth": {
    "items": 5485,
-   "matched": 3316,
-   "by_yahoo": 1487,
+   "matched": 3342,
+   "by_yahoo": 1514,
    "ambiguous": 0,
-   "unmatched": 1222
+   "unmatched": 1196
   }
  },
  "x_hot": {
   "posts": 393,
   "items": 44,
-  "updated": "2026-12-14T02:04:47.359Z",
+  "updated": "2026-12-14T05:04:45.467Z",
   "stats": {
    "momonnusan": "初回 0件",
    "MATCHANFIRE": "初回 0件",
@@ -30,44 +30,44 @@
   }
  },
  "amazon": {
-  "targets": 18820,
+  "targets": 18840,
   "done": 0,
   "failed": 1,
   "last_error": "Amazon 403（{\"message\":\"Your account does not currently meet the eligibility requirements.\",\"reason\":\"AssociateNotEligible\",\"type\":\"AccessDeniedException\"}）",
   "stopped": "Amazon APIの利用資格がありません（403）"
  },
  "model_lookup": {
-  "todo": 571,
+  "todo": 544,
   "searched": 30,
-  "found": 25
+  "found": 27
  },
  "rakuten": {
-  "targets": 7600,
-  "done": 6781,
+  "targets": 5146,
+  "done": 5146,
   "failed": 0,
   "last_error": "",
-  "stopped": "時間切れ（残りは次回）"
+  "stopped": ""
  },
  "yahoo": {
   "targets": 9000,
-  "done": 3926,
+  "done": 3930,
   "failed": 0,
   "errors": {},
   "last_error": "",
   "first_400": "",
   "stopped": "時間切れ（残りは次回）",
-  "skipped_not_due": 2417,
+  "skipped_not_due": 4782,
   "limited_429": 1,
-  "first_429": "0件目のあと（開始から7秒）"
+  "first_429": "0件目のあと（開始から5秒）"
  },
  "item_check": {
-  "checked": 2733,
-  "changed": 19,
-  "failed": 41,
-  "last_error": "GET失敗 https://store.shopping.yahoo.co.jp/ecj/22237566.html: HTTP 404 '<!DOCTYPE html><html><head><meta charSet=\"utf-8\" data-next-head=\"\"/><link rel=\"stylesheet\" href=\"https://s.yimg.jp/images/shp_shar",
+  "checked": 2214,
+  "changed": 14,
+  "failed": 39,
+  "last_error": "GET失敗 https://store.shopping.yahoo.co.jp/ecjoyecj24/22229914.html: HTTP 404 '<!DOCTYPE html><html><head><meta charSet=\"utf-8\" data-next-head=\"\"/><link rel=\"stylesheet\" href=\"https://s.yimg.jp/images/s",
   "disabled": false
  },
  "variants_fixed": 7,
- "finished": "2026-12-14T14:27+09:00",
- "items": 5494
+ "finished": "2026-12-14T17:22+09:00",
+ "items": 5466
 }
