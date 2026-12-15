@@ -1,18 +1,18 @@
 {
- "started": "2026-12-15T14:49+09:00",
+ "started": "2026-12-15T20:44+09:00",
  "model_match": {
   "earth": {
    "items": 5485,
-   "matched": 3407,
-   "by_yahoo": 1568,
+   "matched": 3427,
+   "by_yahoo": 1585,
    "ambiguous": 0,
-   "unmatched": 1131
+   "unmatched": 1111
   }
  },
  "x_hot": {
   "posts": 393,
   "items": 44,
-  "updated": "2026-12-15T05:04:47.541Z",
+  "updated": "2026-12-15T11:04:46.808Z",
   "stats": {
    "momonnusan": "初回 0件",
    "MATCHANFIRE": "初回 0件",
@@ -30,44 +30,44 @@
   }
  },
  "amazon": {
-  "targets": 22865,
+  "targets": 22284,
   "done": 0,
   "failed": 1,
   "last_error": "Amazon 403（{\"message\":\"Your account does not currently meet the eligibility requirements.\",\"reason\":\"AssociateNotEligible\",\"type\":\"AccessDeniedException\"}）",
   "stopped": "Amazon APIの利用資格がありません（403）"
  },
  "model_lookup": {
-  "todo": 461,
+  "todo": 433,
   "searched": 30,
   "found": 22
  },
  "rakuten": {
-  "targets": 9926,
-  "done": 6819,
+  "targets": 9420,
+  "done": 6783,
   "failed": 0,
   "last_error": "",
   "stopped": "時間切れ（残りは次回）"
  },
  "yahoo": {
   "targets": 9000,
-  "done": 3913,
+  "done": 3920,
   "failed": 0,
   "errors": {},
   "last_error": "",
   "first_400": "",
   "stopped": "時間切れ（残りは次回）",
-  "skipped_not_due": 3516,
+  "skipped_not_due": 2483,
   "limited_429": 1,
   "first_429": "0件目のあと（開始から5秒）"
  },
  "item_check": {
-  "checked": 3409,
-  "changed": 209,
-  "failed": 41,
-  "last_error": "GET失敗 https://store.shopping.yahoo.co.jp/cyclemarket/a6xc681-260916.html: HTTP 500 '<!DOCTYPE html><html><head><meta charSet=\"utf-8\" data-next-head=\"\"/><link rel=\"stylesheet\" href=\"https://s.yimg.jp/i",
+  "checked": 4906,
+  "changed": 90,
+  "failed": 74,
+  "last_error": "GET失敗 https://store.shopping.yahoo.co.jp/toysrus-babierus/10089212.html: HTTP 404 '<!DOCTYPE html><html><head><meta charSet=\"utf-8\" data-next-head=\"\"/><link rel=\"stylesheet\" href=\"https://s.yimg.jp/im",
   "disabled": false
  },
  "variants_fixed": 7,
- "finished": "2026-12-15T17:29+09:00",
- "items": 8260
+ "finished": "2026-12-15T23:24+09:00",
+ "items": 7865
 }
