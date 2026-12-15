@@ -1,10 +1,10 @@
 {
- "started": "2026-12-15T20:44+09:00",
+ "started": "2026-12-15T23:24+09:00",
  "model_match": {
   "earth": {
    "items": 5485,
    "matched": 3427,
-   "by_yahoo": 1585,
+   "by_yahoo": 1581,
    "ambiguous": 0,
    "unmatched": 1111
   }
@@ -30,7 +30,7 @@
   }
  },
  "amazon": {
-  "targets": 22284,
+  "targets": 22285,
   "done": 0,
   "failed": 1,
   "last_error": "Amazon 403（{\"message\":\"Your account does not currently meet the eligibility requirements.\",\"reason\":\"AssociateNotEligible\",\"type\":\"AccessDeniedException\"}）",
@@ -42,32 +42,32 @@
   "found": 22
  },
  "rakuten": {
-  "targets": 9420,
-  "done": 6783,
+  "targets": 10620,
+  "done": 4357,
   "failed": 0,
   "last_error": "",
   "stopped": "時間切れ（残りは次回）"
  },
  "yahoo": {
   "targets": 9000,
-  "done": 3920,
+  "done": 2511,
   "failed": 0,
   "errors": {},
   "last_error": "",
   "first_400": "",
   "stopped": "時間切れ（残りは次回）",
-  "skipped_not_due": 2483,
+  "skipped_not_due": 4303,
   "limited_429": 1,
   "first_429": "0件目のあと（開始から5秒）"
  },
  "item_check": {
-  "checked": 4906,
-  "changed": 90,
-  "failed": 74,
-  "last_error": "GET失敗 https://store.shopping.yahoo.co.jp/toysrus-babierus/10089212.html: HTTP 404 '<!DOCTYPE html><html><head><meta charSet=\"utf-8\" data-next-head=\"\"/><link rel=\"stylesheet\" href=\"https://s.yimg.jp/im",
+  "checked": 3089,
+  "changed": 131,
+  "failed": 29,
+  "last_error": "GET失敗 https://store.shopping.yahoo.co.jp/ecj/22237566.html: HTTP 404 '<!DOCTYPE html><html><head><meta charSet=\"utf-8\" data-next-head=\"\"/><link rel=\"stylesheet\" href=\"https://s.yimg.jp/images/shp_shar",
   "disabled": false
  },
  "variants_fixed": 7,
- "finished": "2026-12-15T23:24+09:00",
- "items": 7865
+ "finished": "2026-12-16T02:04+09:00",
+ "items": 7861
 }
