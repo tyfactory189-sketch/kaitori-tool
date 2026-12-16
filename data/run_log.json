@@ -1,18 +1,18 @@
 {
- "started": "2026-12-16T11:47+09:00",
+ "started": "2026-12-16T14:44+09:00",
  "model_match": {
   "earth": {
    "items": 5485,
-   "matched": 3450,
-   "by_yahoo": 1606,
+   "matched": 3472,
+   "by_yahoo": 1642,
    "ambiguous": 0,
-   "unmatched": 1088
+   "unmatched": 1066
   }
  },
  "x_hot": {
   "posts": 393,
   "items": 44,
-  "updated": "2026-12-16T02:04:41.429Z",
+  "updated": "2026-12-16T05:04:44.522Z",
   "stats": {
    "momonnusan": "初回 0件",
    "MATCHANFIRE": "初回 0件",
@@ -30,46 +30,44 @@
   }
  },
  "amazon": {
-  "targets": 18994,
+  "targets": 19005,
   "done": 0,
   "failed": 1,
   "last_error": "Amazon 403（{\"message\":\"Your account does not currently meet the eligibility requirements.\",\"reason\":\"AssociateNotEligible\",\"type\":\"AccessDeniedException\"}）",
   "stopped": "Amazon APIの利用資格がありません（403）"
  },
  "model_lookup": {
-  "todo": 403,
+  "todo": 378,
   "searched": 30,
-  "found": 24
+  "found": 26
  },
  "rakuten": {
-  "targets": 14060,
-  "done": 6681,
+  "targets": 8738,
+  "done": 6838,
   "failed": 0,
   "last_error": "",
   "stopped": "時間切れ（残りは次回）"
  },
  "yahoo": {
   "targets": 9000,
-  "done": 3928,
-  "failed": 1,
-  "errors": {
-   "HTTP 400": 1
-  },
-  "last_error": "GET失敗 https://shopping.yahooapis.jp/ShoppingWebService/V3/itemSearch: HTTP 400 '{\"Error\":{\"Code\":500,\"Message\":\"\\\\\"Request failed with status code 400\\\\\"\"}}'",
-  "first_400": "10458977962789: GET失敗 https://shopping.yahooapis.jp/ShoppingWebService/V3/itemSearch: HTTP 400 '{\"Error\":{\"Code\":500,\"Message\":\"\\\\\"Request failed with status code 400\\\\\"\"}}'",
+  "done": 3920,
+  "failed": 0,
+  "errors": {},
+  "last_error": "",
+  "first_400": "",
   "stopped": "時間切れ（残りは次回）",
-  "skipped_not_due": 84,
+  "skipped_not_due": 3272,
   "limited_429": 1,
   "first_429": "0件目のあと（開始から5秒）"
  },
  "item_check": {
-  "checked": 3719,
-  "changed": 29,
-  "failed": 74,
-  "last_error": "GET失敗 https://store.shopping.yahoo.co.jp/ecj/22399047.html: HTTP 404 '<!DOCTYPE html><html><head><meta charSet=\"utf-8\" data-next-head=\"\"/><link rel=\"stylesheet\" href=\"https://s.yimg.jp/images/shp_shar",
+  "checked": 1003,
+  "changed": 14,
+  "failed": 21,
+  "last_error": "GET失敗 https://store.shopping.yahoo.co.jp/onmitu/s-b0cjzpyv8q-20261210.html: HTTP 404 '<!DOCTYPE html><html><head><meta charSet=\"utf-8\" data-next-head=\"\"/><link rel=\"stylesheet\" href=\"https://s.yimg.jp",
   "disabled": false
  },
  "variants_fixed": 7,
- "finished": "2026-12-16T14:28+09:00",
- "items": 5504
+ "finished": "2026-12-16T17:24+09:00",
+ "items": 5505
 }
