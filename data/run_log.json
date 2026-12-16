@@ -1,18 +1,18 @@
 {
- "started": "2026-12-16T17:24+09:00",
+ "started": "2026-12-16T20:43+09:00",
  "model_match": {
   "earth": {
    "items": 5485,
-   "matched": 3472,
-   "by_yahoo": 1638,
+   "matched": 3499,
+   "by_yahoo": 1666,
    "ambiguous": 0,
-   "unmatched": 1066
+   "unmatched": 1039
   }
  },
  "x_hot": {
   "posts": 393,
   "items": 44,
-  "updated": "2026-12-16T05:04:44.522Z",
+  "updated": "2026-12-16T11:04:43.820Z",
   "stats": {
    "momonnusan": "初回 0件",
    "MATCHANFIRE": "初回 0件",
@@ -30,44 +30,44 @@
   }
  },
  "amazon": {
-  "targets": 19005,
+  "targets": 18986,
   "done": 0,
   "failed": 1,
   "last_error": "Amazon 403（{\"message\":\"Your account does not currently meet the eligibility requirements.\",\"reason\":\"AssociateNotEligible\",\"type\":\"AccessDeniedException\"}）",
   "stopped": "Amazon APIの利用資格がありません（403）"
  },
  "model_lookup": {
-  "todo": 378,
+  "todo": 349,
   "searched": 30,
-  "found": 26
+  "found": 27
  },
  "rakuten": {
-  "targets": 3956,
-  "done": 3956,
+  "targets": 2688,
+  "done": 2688,
   "failed": 0,
   "last_error": "",
   "stopped": ""
  },
  "yahoo": {
   "targets": 9000,
-  "done": 2507,
+  "done": 3930,
   "failed": 0,
   "errors": {},
   "last_error": "",
   "first_400": "",
   "stopped": "時間切れ（残りは次回）",
-  "skipped_not_due": 5741,
+  "skipped_not_due": 5501,
   "limited_429": 1,
   "first_429": "0件目のあと（開始から5秒）"
  },
  "item_check": {
-  "checked": 1932,
+  "checked": 2758,
   "changed": 17,
-  "failed": 39,
-  "last_error": "GET失敗 https://store.shopping.yahoo.co.jp/ecjoyecj24/22229914.html: HTTP 404 '<!DOCTYPE html><html><head><meta charSet=\"utf-8\" data-next-head=\"\"/><link rel=\"stylesheet\" href=\"https://s.yimg.jp/images/s",
+  "failed": 56,
+  "last_error": "GET失敗 https://store.shopping.yahoo.co.jp/ecj/7217305.html: HTTP 404 '<!DOCTYPE html><html><head><meta charSet=\"utf-8\" data-next-head=\"\"/><link rel=\"stylesheet\" href=\"https://s.yimg.jp/images/shp_share",
   "disabled": false
  },
  "variants_fixed": 7,
- "finished": "2026-12-16T20:04+09:00",
- "items": 5523
+ "finished": "2026-12-16T23:23+09:00",
+ "items": 5508
 }
