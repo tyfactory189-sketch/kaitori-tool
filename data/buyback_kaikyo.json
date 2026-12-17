@@ -1,11 +1,5 @@
 [
  {
-  "jan": "4582239434185",
-  "name": "moto g06 4GB+128GB SIMフリー [タペストリーブルー]",
-  "price": 14500,
-  "url": "https://www.mobile-ichiban.com/Prod/1"
- },
- {
   "jan": "4942857242850",
   "name": "Galaxy A25 5G SC-53F 4G+64G docomo [ブラック]",
   "price": 16500,
@@ -615,6 +609,12 @@
   "jan": "4582239436974",
   "name": "moto g24 SIMフリー [アイスグリーン]",
   "price": 14000,
+  "url": "https://www.mobile-ichiban.com/Prod/1"
+ },
+ {
+  "jan": "4582239434185",
+  "name": "moto g06 4GB+128GB SIMフリー [タペストリーブルー]",
+  "price": 14500,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
@@ -3306,6 +3306,12 @@
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
+  "jan": "4902370542929",
+  "name": "Nintendo Switch Lite グレー",
+  "price": 29300,
+  "url": "https://www.mobile-ichiban.com/Prod/2"
+ },
+ {
   "jan": "4948872417525",
   "name": "PS5 ワイヤレスコントローラー “グランド・セフト・オートVI” ブラック リミテッドエディション CFI-ZCT2JZH",
   "price": 16800,
@@ -3314,19 +3320,13 @@
  {
   "jan": "4948872417419",
   "name": "PlayStation 5 デジタル・エディション 日本語専用 CFI-2200B01 [825GB]",
-  "price": 56500,
+  "price": 57000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4948872417075",
   "name": "PlayStation 5 Pro CFI-7100B01 2TB 2025版",
-  "price": 253300,
-  "url": "https://www.mobile-ichiban.com/Prod/2"
- },
- {
-  "jan": "4948872415934",
-  "name": "PlayStation 5 slim CFI-2000A01",
-  "price": 135000,
+  "price": 254700,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3342,15 +3342,27 @@
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
+  "jan": "0815820025238",
+  "name": "Meta Quest 3S 128GB",
+  "price": 49300,
+  "url": "https://www.mobile-ichiban.com/Prod/2"
+ },
+ {
   "jan": "0815820024170",
   "name": "Meta Quest 3 512GB",
-  "price": 93300,
+  "price": 93400,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4902370553260",
   "name": "マリオカート ワールド/Switch 2",
   "price": 7900,
+  "url": "https://www.mobile-ichiban.com/Prod/2"
+ },
+ {
+  "jan": "4571304479312",
+  "name": "グランド・セフト・オートVI /PS5",
+  "price": 10800,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3410,7 +3422,7 @@
  {
   "jan": "4902370554564",
   "name": "Nintendo Switch 2 Proコントローラー ゼルダの伝説 40周年 アニバーサリーエディション ディスプレイスタンド付き",
-  "price": 13000,
+  "price": 12700,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3546,12 +3558,6 @@
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
-  "jan": "4902370542929",
-  "name": "Nintendo Switch Lite グレー",
-  "price": 29300,
-  "url": "https://www.mobile-ichiban.com/Prod/2"
- },
- {
   "jan": "4902370542943",
   "name": "Nintendo Switch Lite ターコイズ",
   "price": 28900,
@@ -3674,7 +3680,13 @@
  {
   "jan": "4948872416320",
   "name": "PlayStation 5 Pro CFI-7000B01 2TB",
-  "price": 253300,
+  "price": 254700,
+  "url": "https://www.mobile-ichiban.com/Prod/2"
+ },
+ {
+  "jan": "4948872415934",
+  "name": "PlayStation 5 slim CFI-2000A01",
+  "price": 135000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -4050,12 +4062,6 @@
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
-  "jan": "0815820025238",
-  "name": "Meta Quest 3S 128GB",
-  "price": 49300,
-  "url": "https://www.mobile-ichiban.com/Prod/2"
- },
- {
   "jan": "0815820025290",
   "name": "Meta Quest 3S 256GB",
   "price": 63200,
@@ -4178,7 +4184,7 @@
  {
   "jan": "4902370554472",
   "name": "ファイアーエムブレム 万紫千紅/Switch 2",
-  "price": 7300,
+  "price": 7400,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -4473,12 +4479,6 @@
   "jan": "4988602179248",
   "name": "桃太郎電鉄2 ～あなたの町も きっとある～ 東日本編+西日本編",
   "price": 3400,
-  "url": "https://www.mobile-ichiban.com/Prod/2"
- },
- {
-  "jan": "4571304479312",
-  "name": "グランド・セフト・オートVI /PS5",
-  "price": 10400,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -5804,13 +5804,13 @@
  {
   "jan": "0840414689626",
   "name": "Amazon Kindle 16GB ウベパープル 2026年発売",
-  "price": 25400,
+  "price": 25500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "0840414601390",
   "name": "Amazon Kindle 16GB グラファイト 2026年発売",
-  "price": 25400,
+  "price": 25500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -5822,7 +5822,7 @@
  {
   "jan": "0840268907280",
   "name": "Amazon Kindle Paperwhite 16GB グラファイト 2026年発売",
-  "price": 34000,
+  "price": 34200,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -5990,7 +5990,7 @@
  {
   "jan": "0850049670180",
   "name": "SpaceX 2534013 Starlink Standard kit V4",
-  "price": 35500,
+  "price": 35000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {

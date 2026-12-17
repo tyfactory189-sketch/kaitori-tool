@@ -1,12 +1,12 @@
 {
- "started": "2026-12-17T20:43+09:00",
+ "started": "2026-12-17T23:23+09:00",
  "model_match": {
   "earth": {
    "items": 5485,
-   "matched": 3630,
-   "by_yahoo": 1796,
+   "matched": 3629,
+   "by_yahoo": 1794,
    "ambiguous": 0,
-   "unmatched": 908
+   "unmatched": 909
   }
  },
  "x_hot": {
@@ -42,32 +42,32 @@
   "found": 28
  },
  "rakuten": {
-  "targets": 6663,
-  "done": 6663,
+  "targets": 5006,
+  "done": 4313,
   "failed": 0,
   "last_error": "",
   "stopped": ""
  },
  "yahoo": {
   "targets": 9000,
-  "done": 3923,
+  "done": 2502,
   "failed": 0,
   "errors": {},
   "last_error": "",
   "first_400": "",
   "stopped": "時間切れ（残りは次回）",
-  "skipped_not_due": 7765,
+  "skipped_not_due": 8648,
   "limited_429": 1,
   "first_429": "0件目のあと（開始から5秒）"
  },
  "item_check": {
-  "checked": 2762,
-  "changed": 26,
-  "failed": 45,
-  "last_error": "GET失敗 https://store.shopping.yahoo.co.jp/ecjoyecj25/21419776.html: HTTP 404 '<!DOCTYPE html><html><head><meta charSet=\"utf-8\" data-next-head=\"\"/><link rel=\"stylesheet\" href=\"https://s.yimg.jp/images/s",
+  "checked": 2778,
+  "changed": 18,
+  "failed": 47,
+  "last_error": "GET失敗 https://store.shopping.yahoo.co.jp/ecjoyecj25/21771564.html: HTTP 404 '<!DOCTYPE html><html><head><meta charSet=\"utf-8\" data-next-head=\"\"/><link rel=\"stylesheet\" href=\"https://s.yimg.jp/images/s",
   "disabled": false
  },
  "variants_fixed": 7,
- "finished": "2026-12-17T23:23+09:00",
- "items": 5508
+ "finished": "2026-12-18T02:03+09:00",
+ "items": 5528
 }
