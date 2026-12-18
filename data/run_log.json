@@ -1,12 +1,12 @@
 {
- "started": "2026-12-18T04:40+09:00",
+ "started": "2026-12-18T09:23+09:00",
  "model_match": {
   "earth": {
    "items": 5485,
-   "matched": 3652,
-   "by_yahoo": 1807,
+   "matched": 3676,
+   "by_yahoo": 1833,
    "ambiguous": 0,
-   "unmatched": 886
+   "unmatched": 862
   }
  },
  "x_hot": {
@@ -30,44 +30,46 @@
   }
  },
  "amazon": {
-  "targets": 19109,
+  "targets": 19126,
   "done": 0,
   "failed": 1,
   "last_error": "Amazon 403（{\"message\":\"Your account does not currently meet the eligibility requirements.\",\"reason\":\"AssociateNotEligible\",\"type\":\"AccessDeniedException\"}）",
   "stopped": "Amazon APIの利用資格がありません（403）"
  },
  "model_lookup": {
-  "todo": 171,
+  "todo": 142,
   "searched": 30,
-  "found": 21
+  "found": 26
  },
  "rakuten": {
-  "targets": 2172,
-  "done": 2172,
+  "targets": 5756,
+  "done": 4369,
   "failed": 0,
   "last_error": "",
-  "stopped": ""
+  "stopped": "時間切れ（残りは次回）"
  },
  "yahoo": {
   "targets": 9000,
-  "done": 2506,
-  "failed": 0,
-  "errors": {},
-  "last_error": "",
-  "first_400": "",
+  "done": 2507,
+  "failed": 1,
+  "errors": {
+   "HTTP 400": 1
+  },
+  "last_error": "GET失敗 https://shopping.yahooapis.jp/ShoppingWebService/V3/itemSearch: HTTP 400 '{\"Error\":{\"Code\":500,\"Message\":\"\\\\\"Request failed with status code 400\\\\\"\"}}'",
+  "first_400": "10458977962789: GET失敗 https://shopping.yahooapis.jp/ShoppingWebService/V3/itemSearch: HTTP 400 '{\"Error\":{\"Code\":500,\"Message\":\"\\\\\"Request failed with status code 400\\\\\"\"}}'",
   "stopped": "時間切れ（残りは次回）",
-  "skipped_not_due": 4656,
+  "skipped_not_due": 4004,
   "limited_429": 1,
   "first_429": "0件目のあと（開始から5秒）"
  },
  "item_check": {
-  "checked": 3103,
-  "changed": 23,
-  "failed": 44,
-  "last_error": "GET失敗 https://store.shopping.yahoo.co.jp/ecj/7217305.html: HTTP 404 '<!DOCTYPE html><html><head><meta charSet=\"utf-8\" data-next-head=\"\"/><link rel=\"stylesheet\" href=\"https://s.yimg.jp/images/shp_share",
+  "checked": 2822,
+  "changed": 18,
+  "failed": 34,
+  "last_error": "GET失敗 https://store.shopping.yahoo.co.jp/ecjoyecj25/21771564.html: HTTP 404 '<!DOCTYPE html><html><head><meta charSet=\"utf-8\" data-next-head=\"\"/><link rel=\"stylesheet\" href=\"https://s.yimg.jp/images/s",
   "disabled": false
  },
  "variants_fixed": 7,
- "finished": "2026-12-18T07:20+09:00",
- "items": 5527
+ "finished": "2026-12-18T12:04+09:00",
+ "items": 5507
 }
