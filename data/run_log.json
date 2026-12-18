@@ -1,10 +1,10 @@
 {
- "started": "2026-12-18T18:24+09:00",
+ "started": "2026-12-18T21:05+09:00",
  "model_match": {
   "earth": {
    "items": 5485,
    "matched": 3732,
-   "by_yahoo": 1881,
+   "by_yahoo": 1879,
    "ambiguous": 0,
    "unmatched": 806
   }
@@ -12,7 +12,7 @@
  "x_hot": {
   "posts": 393,
   "items": 44,
-  "updated": "2026-12-18T05:04:43.640Z",
+  "updated": "2026-12-18T11:04:43.953Z",
   "stats": {
    "momonnusan": "初回 0件",
    "MATCHANFIRE": "初回 0件",
@@ -30,7 +30,7 @@
   }
  },
  "amazon": {
-  "targets": 19173,
+  "targets": 19166,
   "done": 0,
   "failed": 1,
   "last_error": "Amazon 403（{\"message\":\"Your account does not currently meet the eligibility requirements.\",\"reason\":\"AssociateNotEligible\",\"type\":\"AccessDeniedException\"}）",
@@ -42,32 +42,32 @@
   "found": 30
  },
  "rakuten": {
-  "targets": 4136,
-  "done": 4136,
+  "targets": 1840,
+  "done": 1840,
   "failed": 0,
   "last_error": "",
   "stopped": ""
  },
  "yahoo": {
   "targets": 9000,
-  "done": 2505,
+  "done": 3929,
   "failed": 0,
   "errors": {},
   "last_error": "",
   "first_400": "",
   "stopped": "時間切れ（残りは次回）",
-  "skipped_not_due": 7788,
+  "skipped_not_due": 8702,
   "limited_429": 1,
-  "first_429": "0件目のあと（開始から5秒）"
+  "first_429": "0件目のあと（開始から6秒）"
  },
  "item_check": {
-  "checked": 2833,
-  "changed": 18,
-  "failed": 2,
-  "last_error": "GET失敗 https://store.shopping.yahoo.co.jp/ecjoyecj23/19388791.html: HTTP 404 '<!DOCTYPE html><html><head><meta charSet=\"utf-8\" data-next-head=\"\"/><link rel=\"stylesheet\" href=\"https://s.yimg.jp/images/s",
+  "checked": 995,
+  "changed": 3,
+  "failed": 0,
+  "last_error": "",
   "disabled": false
  },
  "variants_fixed": 7,
- "finished": "2026-12-18T21:04+09:00",
- "items": 5611
+ "finished": "2026-12-18T23:45+09:00",
+ "items": 5605
 }
