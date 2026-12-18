@@ -8,7 +8,7 @@
  {
   "jan": "4549995560084",
   "name": "iPad 11インチ 第11世代 Wi-Fi 128GB MD4A4J/A [ブルー]",
-  "price": 69000,
+  "price": 69500,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
@@ -1190,7 +1190,7 @@
  {
   "jan": "4549995616606",
   "name": "iPad Pro 11インチ Wi-Fi 256GB MDWK4J/A [スペースブラック] M5",
-  "price": 168000,
+  "price": 169000,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
@@ -1328,13 +1328,13 @@
  {
   "jan": "4549995560077",
   "name": "iPad 11インチ 第11世代 Wi-Fi 128GB MD3Y4J/A [シルバー]",
-  "price": 69000,
+  "price": 69500,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
   "jan": "4549995560107",
   "name": "iPad 11インチ 第11世代 Wi-Fi 128GB MD4E4J/A [ピンク]",
-  "price": 69000,
+  "price": 69500,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
@@ -2816,19 +2816,19 @@
  {
   "jan": "4549995616613",
   "name": "iPad Pro 11インチ Wi-Fi 256GB MDWL4J/A [シルバー] M5",
-  "price": 168000,
+  "price": 169000,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
   "jan": "4549995616620",
   "name": "iPad Pro 11インチ Wi-Fi 512GB MDWM4J/A [スペースブラック] M5",
-  "price": 184000,
+  "price": 184500,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
   "jan": "4549995616637",
   "name": "iPad Pro 11インチ Wi-Fi 512GB MDWN4J/A [シルバー] M5",
-  "price": 184000,
+  "price": 184500,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
@@ -3098,19 +3098,19 @@
  {
   "jan": "4549995560114",
   "name": "iPad 11インチ 第11世代 Wi-Fi 256GB MD4G4J/A [シルバー]",
-  "price": 83500,
+  "price": 83800,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
   "jan": "4549995560121",
   "name": "iPad 11インチ 第11世代 Wi-Fi 256GB MD4H4J/A [ブルー]",
-  "price": 83500,
+  "price": 83800,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
   "jan": "4549995560145",
   "name": "iPad 11インチ 第11世代 Wi-Fi 256GB MD4P4J/A [ピンク]",
-  "price": 83500,
+  "price": 83800,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
@@ -3300,12 +3300,6 @@
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
-  "jan": "4902370552843",
-  "name": "Nintendo Switch 2 Proコントローラー",
-  "price": 8700,
-  "url": "https://www.mobile-ichiban.com/Prod/2"
- },
- {
   "jan": "4902370542929",
   "name": "Nintendo Switch Lite グレー",
   "price": 29300,
@@ -3314,25 +3308,25 @@
  {
   "jan": "4948872417525",
   "name": "PS5 ワイヤレスコントローラー “グランド・セフト・オートVI” ブラック リミテッドエディション CFI-ZCT2JZH",
-  "price": 16800,
+  "price": 16900,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4948872417419",
   "name": "PlayStation 5 デジタル・エディション 日本語専用 CFI-2200B01 [825GB]",
-  "price": 57000,
+  "price": 57200,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4948872417075",
   "name": "PlayStation 5 Pro CFI-7100B01 2TB 2025版",
-  "price": 254700,
+  "price": 256500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4948872416030",
   "name": "PS5 ディスクドライブ(Slimモデル用) CFI-ZDD1J",
-  "price": 9800,
+  "price": 9900,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3344,37 +3338,43 @@
  {
   "jan": "0815820025238",
   "name": "Meta Quest 3S 128GB",
-  "price": 49300,
+  "price": 49500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "0815820024170",
   "name": "Meta Quest 3 512GB",
-  "price": 93500,
+  "price": 93600,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4902370553260",
   "name": "マリオカート ワールド/Switch 2",
-  "price": 7900,
+  "price": 8000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4571304479312",
   "name": "グランド・セフト・オートVI /PS5",
-  "price": 10800,
+  "price": 10900,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4549292137743",
   "name": "CANON PowerShot G7 X Mark III ブラック",
-  "price": 174000,
+  "price": 175000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4549292119060",
   "name": "Canon PowerShot SX740 HS シルバー",
-  "price": 69000,
+  "price": 68500,
+  "url": "https://www.mobile-ichiban.com/Prod/2"
+ },
+ {
+  "jan": "4549995687149",
+  "name": "AirPods Max 2 MHWK4ZA/A ミッドナイト",
+  "price": 64500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3386,19 +3386,13 @@
  {
   "jan": "0850049670302",
   "name": "SpaceX 02535001 Starlink Mini WiFiルーター内蔵 スターリンクミニ",
-  "price": 27000,
-  "url": "https://www.mobile-ichiban.com/Prod/2"
- },
- {
-  "jan": "4549995743371",
-  "name": "Apple TV 4K 第4世代 128GB MLFF4J/A",
-  "price": 45000,
+  "price": 25000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4902370553024",
   "name": "Nintendo Switch 2 国内版",
-  "price": 53500,
+  "price": 54000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3422,7 +3416,7 @@
  {
   "jan": "4902370554564",
   "name": "Nintendo Switch 2 Proコントローラー ゼルダの伝説 40周年 アニバーサリーエディション ディスプレイスタンド付き",
-  "price": 12700,
+  "price": 13100,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3456,15 +3450,21 @@
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
+  "jan": "4902370552843",
+  "name": "Nintendo Switch 2 Proコントローラー",
+  "price": 8600,
+  "url": "https://www.mobile-ichiban.com/Prod/2"
+ },
+ {
   "jan": "4902370554205",
   "name": "Nintendo Switch Joy-Con 2 (L)/(R)  ブルー/ライトイエロー BEE-A-JACAC",
-  "price": 8500,
+  "price": 8300,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4902370552744",
   "name": "Nintendo Switch Joy-Con 2 (L)/(R) ライトブルー/ライトレッド BEE-A-JAAAA",
-  "price": 8500,
+  "price": 8300,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3560,7 +3560,7 @@
  {
   "jan": "4902370542943",
   "name": "Nintendo Switch Lite ターコイズ",
-  "price": 28900,
+  "price": 28800,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3644,7 +3644,7 @@
  {
   "jan": "4948872417501",
   "name": "PS5 ワイヤレスコントローラー “グランド・セフト・オートVI” ホワイト リミテッドエディション CFI-ZCT2JZI",
-  "price": 15000,
+  "price": 15100,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3680,7 +3680,7 @@
  {
   "jan": "4948872416320",
   "name": "PlayStation 5 Pro CFI-7000B01 2TB",
-  "price": 254700,
+  "price": 256500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3692,7 +3692,7 @@
  {
   "jan": "4948872418256",
   "name": "PS5 ディスクドライブ ミッドナイト ブラック CFI-ZDD1J01",
-  "price": 9800,
+  "price": 9900,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3716,13 +3716,13 @@
  {
   "jan": "4948872016940",
   "name": "PlayStation 5 DualSense  slim ダブルパック CFIJ-10018",
-  "price": 135000,
+  "price": 137000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4948872016957",
   "name": "PlayStation 5 デジタル・エディション DualSense  slim CFIJ-10019 ダブルパック",
-  "price": 127000,
+  "price": 129000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3974,37 +3974,37 @@
  {
   "jan": "4549576246994",
   "name": "Xbox Series S 1TB ロボット ホワイト EP2-00650",
-  "price": 91700,
+  "price": 92000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4549576247038",
   "name": "Xbox Series X デジタル エディション 1TB ロボット ホワイト　EP2-00708",
-  "price": 124600,
+  "price": 125000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4549576275383",
   "name": "Xbox series x",
-  "price": 134100,
+  "price": 134300,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4549576215563",
   "name": "Xbox Series S 1TB  XXU-00015",
-  "price": 91700,
+  "price": 92000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4549576250632",
   "name": "Xbox Series S 512GB EP2-10065",
-  "price": 84200,
+  "price": 84600,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4549576167718",
   "name": "Xbox series s",
-  "price": 84200,
+  "price": 84600,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -4082,19 +4082,19 @@
  {
   "jan": "0814585023503",
   "name": "Steam Machine 2TB",
-  "price": 240000,
+  "price": 230000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "0814585023527",
   "name": "Steam Machine 2TB + Steam Controller",
-  "price": 255000,
+  "price": 250000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "0814585022803",
   "name": "Steam Controller",
-  "price": 18500,
+  "price": 18000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -4148,7 +4148,7 @@
  {
   "jan": "4902370554892",
   "name": "Nintendo Switch Sports Resort/Switch 2",
-  "price": 5500,
+  "price": 5600,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -4172,7 +4172,7 @@
  {
   "jan": "4902370553352",
   "name": "スーパー マリオパーティ ジャンボリー Edition＋ジャンボリーTV /Switch 2",
-  "price": 6500,
+  "price": 6600,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -4196,13 +4196,13 @@
  {
   "jan": "4595057030378",
   "name": "Lies of P：コンプリート エディション /Switch２",
-  "price": 5600,
+  "price": 5700,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4976219140690",
   "name": "ドラゴンズドグマ 2 ダークアリズン /Switch2",
-  "price": 4200,
+  "price": 4400,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -4238,7 +4238,7 @@
  {
   "jan": "4938833024800",
   "name": "Split Fiction/Switch 2",
-  "price": 3500,
+  "price": 3600,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -4262,7 +4262,7 @@
  {
   "jan": "4535506303950",
   "name": "牧場物語 Let's 風のグランドバザール/Switch 2",
-  "price": 4100,
+  "price": 4200,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -4292,7 +4292,7 @@
  {
   "jan": "4902370553963",
   "name": "トモダチコレクション わくわく生活",
-  "price": 4900,
+  "price": 5100,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -4550,31 +4550,31 @@
  {
   "jan": "4547410564648",
   "name": "instax mini 13 キャンディピンク",
-  "price": 10600,
+  "price": 10500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4547410564679",
   "name": "instax mini 13 ドリーミーパープル",
-  "price": 10600,
+  "price": 10500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4547410564631",
   "name": "instax mini 13 フロストブルー",
-  "price": 10600,
+  "price": 10500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4547410564655",
   "name": "instax mini 13 ラグーングリーン",
-  "price": 10500,
+  "price": 10400,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4547410564662",
   "name": "instax mini 13 クレイホワイト",
-  "price": 10600,
+  "price": 10500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -4598,7 +4598,7 @@
  {
   "jan": "4547410377224",
   "name": "FUJIFILM チェキ用フィルム 10枚入 INSTAX MINI JP 1",
-  "price": 1200,
+  "price": 1180,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -5006,7 +5006,7 @@
  {
   "jan": "4549292119008",
   "name": "CANON PowerShot SX740 HS ブラック",
-  "price": 73000,
+  "price": 72500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -5652,33 +5652,27 @@
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
-  "jan": "4549995687149",
-  "name": "AirPods Max 2 MHWK4ZA/A ミッドナイト",
-  "price": 63500,
-  "url": "https://www.mobile-ichiban.com/Prod/2"
- },
- {
   "jan": "4549995687163",
   "name": "AirPods Max 2 MHWM4ZA/A ブルー",
-  "price": 63500,
+  "price": 64500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4549995687156",
   "name": "AirPods Max 2 MHWL4ZA/A スターライト",
-  "price": 63500,
+  "price": 64500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4549995687170",
   "name": "AirPods Max 2 MHWN4ZA/A オレンジ",
-  "price": 63500,
+  "price": 64500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4549995687187",
   "name": "AirPods Max 2 MHWP4ZA/A パープル",
-  "price": 63500,
+  "price": 64500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -5840,19 +5834,19 @@
  {
   "jan": "0840414673731",
   "name": "New Kindle 16GB マッチャ 2024年発売",
-  "price": 17600,
+  "price": 17500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "0840414617858",
   "name": "New Kindle 16GB ブラック 2024年発売",
-  "price": 17600,
+  "price": 17500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "0840268942847",
   "name": "New Kindle Paperwhite 16GB ブラック 2024年発売",
-  "price": 23600,
+  "price": 23500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -5990,7 +5984,7 @@
  {
   "jan": "0850049670180",
   "name": "SpaceX 2534013 Starlink Standard kit V4",
-  "price": 35000,
+  "price": 34000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -6002,7 +5996,7 @@
  {
   "jan": "0840414695122",
   "name": "Amazon Fire TV Stick HD 2026年モデル TVer/U-NEXTボタン付",
-  "price": 2600,
+  "price": 3000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -6045,6 +6039,12 @@
   "jan": "0810037290134",
   "name": "Chromecast with GoogleTV HD バージョン",
   "price": 5100,
+  "url": "https://www.mobile-ichiban.com/Prod/2"
+ },
+ {
+  "jan": "4549995743371",
+  "name": "Apple TV 4K 第4世代 128GB MLFF4J/A",
+  "price": 45000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -8906,7 +8906,7 @@
  {
   "jan": "0753759352110",
   "name": "ガーミン vivoactive 6 010-02985-31 [Bone/Lunar Gold]",
-  "price": 37500,
+  "price": 35000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -8918,7 +8918,7 @@
  {
   "jan": "0753759352134",
   "name": "ガーミン vivoactive 6 010-02985-33 [Pink Dawn/P. Dawn Metallic]",
-  "price": 37500,
+  "price": 35000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -9134,7 +9134,7 @@
  {
   "jan": "5025155116425",
   "name": "Dyson PencilVac Fluffycones SV50 FC [マットブラック]",
-  "price": 46000,
+  "price": 42500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -9482,13 +9482,13 @@
  {
   "jan": "4550556143875",
   "name": "シャープ Plasmacluster Beauty IB-P802-W [ルミナスホワイト]",
-  "price": 16500,
+  "price": 16000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4550556143882",
   "name": "シャープ Plasmacluster Beauty IB-P802-B [ミッドナイトブラック]",
-  "price": 16500,
+  "price": 16000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -11132,7 +11132,7 @@
  {
   "jan": "4987176160720",
   "name": "ブラウン オーラルB iO10 iOM10442ADCB",
-  "price": 33500,
+  "price": 31000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
