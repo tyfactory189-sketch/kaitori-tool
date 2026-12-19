@@ -1,12 +1,12 @@
 {
- "started": "2026-12-19T02:39+09:00",
+ "started": "2026-12-19T06:51+09:00",
  "model_match": {
   "earth": {
    "items": 5485,
-   "matched": 3761,
-   "by_yahoo": 1909,
+   "matched": 3786,
+   "by_yahoo": 1937,
    "ambiguous": 0,
-   "unmatched": 777
+   "unmatched": 752
   }
  },
  "x_hot": {
@@ -30,46 +30,44 @@
   }
  },
  "amazon": {
-  "targets": 19185,
+  "targets": 19210,
   "done": 0,
   "failed": 1,
   "last_error": "Amazon 403（{\"message\":\"Your account does not currently meet the eligibility requirements.\",\"reason\":\"AssociateNotEligible\",\"type\":\"AccessDeniedException\"}）",
   "stopped": "Amazon APIの利用資格がありません（403）"
  },
  "model_lookup": {
-  "todo": 55,
-  "searched": 30,
-  "found": 30
+  "todo": 26,
+  "searched": 26,
+  "found": 25
  },
  "rakuten": {
-  "targets": 12710,
-  "done": 4330,
+  "targets": 9787,
+  "done": 4377,
   "failed": 0,
   "last_error": "",
   "stopped": "時間切れ（残りは次回）"
  },
  "yahoo": {
   "targets": 9000,
-  "done": 2505,
-  "failed": 1,
-  "errors": {
-   "HTTP 400": 1
-  },
-  "last_error": "GET失敗 https://shopping.yahooapis.jp/ShoppingWebService/V3/itemSearch: HTTP 400 '{\"Error\":{\"Code\":500,\"Message\":\"\\\\\"Request failed with status code 400\\\\\"\"}}'",
-  "first_400": "10458977962789: GET失敗 https://shopping.yahooapis.jp/ShoppingWebService/V3/itemSearch: HTTP 400 '{\"Error\":{\"Code\":500,\"Message\":\"\\\\\"Request failed with status code 400\\\\\"\"}}'",
+  "done": 2520,
+  "failed": 0,
+  "errors": {},
+  "last_error": "",
+  "first_400": "",
   "stopped": "時間切れ（残りは次回）",
-  "skipped_not_due": 5033,
+  "skipped_not_due": 4475,
   "limited_429": 1,
-  "first_429": "0件目のあと（開始から5秒）"
+  "first_429": "4件目のあと（開始から14秒）"
  },
  "item_check": {
-  "checked": 3367,
-  "changed": 19,
-  "failed": 1,
-  "last_error": "GET失敗 https://store.shopping.yahoo.co.jp/toysrus-babierus/10089212.html: HTTP 404 '<!DOCTYPE html><html><head><meta charSet=\"utf-8\" data-next-head=\"\"/><link rel=\"stylesheet\" href=\"https://s.yimg.jp/im",
+  "checked": 2607,
+  "changed": 20,
+  "failed": 0,
+  "last_error": "",
   "disabled": false
  },
  "variants_fixed": 7,
- "finished": "2026-12-19T05:19+09:00",
- "items": 5592
+ "finished": "2026-12-19T09:31+09:00",
+ "items": 5625
 }
