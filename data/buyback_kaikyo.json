@@ -3384,12 +3384,6 @@
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
-  "jan": "0850049670302",
-  "name": "SpaceX 02535001 Starlink Mini WiFiルーター内蔵 スターリンクミニ",
-  "price": 20000,
-  "url": "https://www.mobile-ichiban.com/Prod/2"
- },
- {
   "jan": "4902370553024",
   "name": "Nintendo Switch 2 国内版",
   "price": 54000,
@@ -5991,6 +5985,12 @@
   "jan": "0850049670180",
   "name": "SpaceX 2534013 Starlink Standard kit V4",
   "price": 34000,
+  "url": "https://www.mobile-ichiban.com/Prod/2"
+ },
+ {
+  "jan": "0850049670302",
+  "name": "SpaceX 02535001 Starlink Mini WiFiルーター内蔵 スターリンクミニ",
+  "price": 19000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -9140,7 +9140,7 @@
  {
   "jan": "5025155116425",
   "name": "Dyson PencilVac Fluffycones SV50 FC [マットブラック]",
-  "price": 42500,
+  "price": 42000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
