@@ -1,10 +1,10 @@
 {
- "started": "2026-12-19T06:51+09:00",
+ "started": "2026-12-19T13:55+09:00",
  "model_match": {
   "earth": {
    "items": 5485,
    "matched": 3786,
-   "by_yahoo": 1937,
+   "by_yahoo": 1938,
    "ambiguous": 0,
    "unmatched": 752
   }
@@ -29,45 +29,45 @@
    "nao70_king": "初回 0件"
   }
  },
+ "model_lookup": {
+  "todo": 0,
+  "searched": 0,
+  "found": 0
+ },
  "amazon": {
-  "targets": 19210,
+  "targets": 19231,
   "done": 0,
   "failed": 1,
   "last_error": "Amazon 403（{\"message\":\"Your account does not currently meet the eligibility requirements.\",\"reason\":\"AssociateNotEligible\",\"type\":\"AccessDeniedException\"}）",
   "stopped": "Amazon APIの利用資格がありません（403）"
  },
- "model_lookup": {
-  "todo": 26,
-  "searched": 26,
-  "found": 25
- },
  "rakuten": {
-  "targets": 9787,
-  "done": 4377,
+  "targets": 9641,
+  "done": 4359,
   "failed": 0,
   "last_error": "",
   "stopped": "時間切れ（残りは次回）"
  },
  "yahoo": {
   "targets": 9000,
-  "done": 2520,
+  "done": 2558,
   "failed": 0,
   "errors": {},
   "last_error": "",
   "first_400": "",
   "stopped": "時間切れ（残りは次回）",
-  "skipped_not_due": 4475,
-  "limited_429": 1,
-  "first_429": "4件目のあと（開始から14秒）"
+  "skipped_not_due": 4218,
+  "limited_429": 0,
+  "first_429": ""
  },
  "item_check": {
-  "checked": 2607,
-  "changed": 20,
+  "checked": 3638,
+  "changed": 21,
   "failed": 0,
   "last_error": "",
   "disabled": false
  },
  "variants_fixed": 7,
- "finished": "2026-12-19T09:31+09:00",
- "items": 5625
+ "finished": "2026-12-19T16:35+09:00",
+ "items": 5621
 }
