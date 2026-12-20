@@ -1,10 +1,10 @@
 {
- "started": "2026-12-20T20:57+09:00",
+ "started": "2026-12-21T02:11+09:00",
  "model_match": {
   "earth": {
    "items": 5485,
    "matched": 3786,
-   "by_yahoo": 1938,
+   "by_yahoo": 1940,
    "ambiguous": 0,
    "unmatched": 752
   }
@@ -29,6 +29,11 @@
    "nao70_king": "初回 0件"
   }
  },
+ "model_lookup": {
+  "todo": 1,
+  "searched": 1,
+  "found": 1
+ },
  "amazon": {
   "targets": 19228,
   "done": 0,
@@ -36,38 +41,33 @@
   "last_error": "Amazon 403（{\"message\":\"Your account does not currently meet the eligibility requirements.\",\"reason\":\"AssociateNotEligible\",\"type\":\"AccessDeniedException\"}）",
   "stopped": "Amazon APIの利用資格がありません（403）"
  },
- "model_lookup": {
-  "todo": 1,
-  "searched": 1,
-  "found": 1
- },
  "rakuten": {
-  "targets": 9533,
-  "done": 4349,
+  "targets": 10465,
+  "done": 4388,
   "failed": 0,
   "last_error": "",
   "stopped": "時間切れ（残りは次回）"
  },
  "yahoo": {
   "targets": 9000,
-  "done": 2554,
+  "done": 2551,
   "failed": 0,
   "errors": {},
   "last_error": "",
   "first_400": "",
   "stopped": "時間切れ（残りは次回）",
-  "skipped_not_due": 1038,
+  "skipped_not_due": 1524,
   "limited_429": 0,
   "first_429": ""
  },
  "item_check": {
-  "checked": 2649,
+  "checked": 3231,
   "changed": 21,
-  "failed": 1,
-  "last_error": "GET失敗 https://store.shopping.yahoo.co.jp/game-arc/4902370543940.html: HTTP 500 '<!DOCTYPE html><html><head><meta charSet=\"utf-8\" data-next-head=\"\"/><link rel=\"stylesheet\" href=\"https://s.yimg.jp/image",
+  "failed": 0,
+  "last_error": "",
   "disabled": false
  },
  "variants_fixed": 7,
- "finished": "2026-12-20T23:37+09:00",
- "items": 5556
+ "finished": "2026-12-21T04:51+09:00",
+ "items": 5549
 }
