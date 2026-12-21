@@ -1,8 +1,20 @@
 [
  {
+  "jan": "0840353949874",
+  "name": "Google Pixel 10a 128GB SIMフリー Lavender",
+  "price": 71000,
+  "url": "https://www.mobile-ichiban.com/Prod/1"
+ },
+ {
   "jan": "4942857242850",
   "name": "Galaxy A25 5G SC-53F 4G+64G docomo [ブラック]",
   "price": 16500,
+  "url": "https://www.mobile-ichiban.com/Prod/1"
+ },
+ {
+  "jan": "4549995662009",
+  "name": "iPad Air 11インチ Wi-Fi 128GB 第8世代 MH314J/A ブルー",
+  "price": 104000,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
@@ -177,12 +189,6 @@
   "jan": "0840353957596",
   "name": "Google Pixel 11 Pro Fold 512GB SIMフリー Obsidian",
   "price": 222000,
-  "url": "https://www.mobile-ichiban.com/Prod/1"
- },
- {
-  "jan": "0840353949874",
-  "name": "Google Pixel 10a 128GB SIMフリー Lavender",
-  "price": 71000,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
@@ -1281,12 +1287,6 @@
   "jan": "4549995452099",
   "name": "iPad Pro 13インチ Wi-Fi 256GB MVX33J/A シルバー M4",
   "price": 163000,
-  "url": "https://www.mobile-ichiban.com/Prod/1"
- },
- {
-  "jan": "4549995662009",
-  "name": "iPad Air 11インチ Wi-Fi 128GB 第8世代 MH314J/A ブルー",
-  "price": 104000,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
@@ -3324,15 +3324,15 @@
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
-  "jan": "4948872416030",
-  "name": "PS5 ディスクドライブ(Slimモデル用) CFI-ZDD1J",
-  "price": 9900,
-  "url": "https://www.mobile-ichiban.com/Prod/2"
- },
- {
   "jan": "4948872016490",
   "name": "PlayStation VR2 CFIJ-17000",
   "price": 47200,
+  "url": "https://www.mobile-ichiban.com/Prod/2"
+ },
+ {
+  "jan": "4549576275383",
+  "name": "Xbox series x",
+  "price": 135500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3360,18 +3360,6 @@
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
-  "jan": "4549292137743",
-  "name": "CANON PowerShot G7 X Mark III ブラック",
-  "price": 175000,
-  "url": "https://www.mobile-ichiban.com/Prod/2"
- },
- {
-  "jan": "4549292119060",
-  "name": "Canon PowerShot SX740 HS シルバー",
-  "price": 66000,
-  "url": "https://www.mobile-ichiban.com/Prod/2"
- },
- {
   "jan": "4549995687149",
   "name": "AirPods Max 2 MHWK4ZA/A ミッドナイト",
   "price": 64500,
@@ -3384,9 +3372,15 @@
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
+  "jan": "0850049670302",
+  "name": "SpaceX 02535001 Starlink Mini WiFiルーター内蔵 スターリンクミニ",
+  "price": 19500,
+  "url": "https://www.mobile-ichiban.com/Prod/2"
+ },
+ {
   "jan": "4902370553024",
   "name": "Nintendo Switch 2 国内版",
-  "price": 54000,
+  "price": 54300,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3638,7 +3632,7 @@
  {
   "jan": "4948872417501",
   "name": "PS5 ワイヤレスコントローラー “グランド・セフト・オートVI” ホワイト リミテッドエディション CFI-ZCT2JZI",
-  "price": 15200,
+  "price": 15100,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3681,6 +3675,12 @@
   "jan": "4948872415934",
   "name": "PlayStation 5 slim CFI-2000A01",
   "price": 135000,
+  "url": "https://www.mobile-ichiban.com/Prod/2"
+ },
+ {
+  "jan": "4948872416030",
+  "name": "PS5 ディスクドライブ(Slimモデル用) CFI-ZDD1J",
+  "price": 9900,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3978,12 +3978,6 @@
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
-  "jan": "4549576275383",
-  "name": "Xbox series x",
-  "price": 135500,
-  "url": "https://www.mobile-ichiban.com/Prod/2"
- },
- {
   "jan": "4549576215563",
   "name": "Xbox Series S 1TB  XXU-00015",
   "price": 92000,
@@ -4148,7 +4142,7 @@
  {
   "jan": "4902370553321",
   "name": "ゼルダの伝説 ティアーズ オブ ザ キングダム/Switch 2",
-  "price": 7000,
+  "price": 6900,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -4550,7 +4544,7 @@
  {
   "jan": "4547410564679",
   "name": "instax mini 13 ドリーミーパープル",
-  "price": 10400,
+  "price": 10300,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -4862,7 +4856,7 @@
  {
   "jan": "4548736154612",
   "name": "SONY α7C II ILCE-7CM2L ズームレンズキット [ブラック]",
-  "price": 224000,
+  "price": 220000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -4956,6 +4950,12 @@
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
+  "jan": "4549292137743",
+  "name": "CANON PowerShot G7 X Mark III ブラック",
+  "price": 175000,
+  "url": "https://www.mobile-ichiban.com/Prod/2"
+ },
+ {
   "jan": "4549292137804",
   "name": "CANON PowerShot G7 X Mark III シルバー",
   "price": 147000,
@@ -4986,6 +4986,12 @@
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
+  "jan": "4549292119060",
+  "name": "Canon PowerShot SX740 HS シルバー",
+  "price": 65000,
+  "url": "https://www.mobile-ichiban.com/Prod/2"
+ },
+ {
   "jan": "4549292205053",
   "name": "EOS R50 ダブルズームキット [ブラック]",
   "price": 106000,
@@ -5000,7 +5006,7 @@
  {
   "jan": "4549292119008",
   "name": "CANON PowerShot SX740 HS ブラック",
-  "price": 70500,
+  "price": 68500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -5985,12 +5991,6 @@
   "jan": "0850049670180",
   "name": "SpaceX 2534013 Starlink Standard kit V4",
   "price": 33000,
-  "url": "https://www.mobile-ichiban.com/Prod/2"
- },
- {
-  "jan": "0850049670302",
-  "name": "SpaceX 02535001 Starlink Mini WiFiルーター内蔵 スターリンクミニ",
-  "price": 19000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {

@@ -1,5 +1,5 @@
 {
- "started": "2026-12-21T20:41+09:00",
+ "started": "2026-12-21T23:54+09:00",
  "model_match": {
   "earth": {
    "items": 5485,
@@ -29,6 +29,11 @@
    "nao70_king": "初回 0件"
   }
  },
+ "model_lookup": {
+  "todo": 0,
+  "searched": 0,
+  "found": 0
+ },
  "amazon": {
   "targets": 19266,
   "done": 0,
@@ -36,40 +41,33 @@
   "last_error": "Amazon 403（{\"message\":\"Your account does not currently meet the eligibility requirements.\",\"reason\":\"AssociateNotEligible\",\"type\":\"AccessDeniedException\"}）",
   "stopped": "Amazon APIの利用資格がありません（403）"
  },
- "model_lookup": {
-  "todo": 3,
-  "searched": 3,
-  "found": 3
- },
  "rakuten": {
-  "targets": 7982,
-  "done": 6825,
+  "targets": 4438,
+  "done": 4383,
   "failed": 0,
   "last_error": "",
   "stopped": "時間切れ（残りは次回）"
  },
  "yahoo": {
   "targets": 9000,
-  "done": 3966,
-  "failed": 1,
-  "errors": {
-   "HTTP 400": 1
-  },
-  "last_error": "GET失敗 https://shopping.yahooapis.jp/ShoppingWebService/V3/itemSearch: HTTP 400 '{\"Error\":{\"Code\":500,\"Message\":\"\\\\\"Request failed with status code 400\\\\\"\"}}'",
-  "first_400": "10458977962789: GET失敗 https://shopping.yahooapis.jp/ShoppingWebService/V3/itemSearch: HTTP 400 '{\"Error\":{\"Code\":500,\"Message\":\"\\\\\"Request failed with status code 400\\\\\"\"}}'",
+  "done": 2558,
+  "failed": 0,
+  "errors": {},
+  "last_error": "",
+  "first_400": "",
   "stopped": "時間切れ（残りは次回）",
-  "skipped_not_due": 4578,
+  "skipped_not_due": 4879,
   "limited_429": 0,
   "first_429": ""
  },
  "item_check": {
-  "checked": 1936,
-  "changed": 16,
+  "checked": 3614,
+  "changed": 22,
   "failed": 0,
   "last_error": "",
   "disabled": false
  },
  "variants_fixed": 0,
- "finished": "2026-12-21T23:21+09:00",
- "items": 5421
+ "finished": "2026-12-22T02:35+09:00",
+ "items": 5424
 }
