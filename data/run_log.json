@@ -1,10 +1,10 @@
 {
- "started": "2026-12-21T23:54+09:00",
+ "started": "2026-12-22T07:30+09:00",
  "model_match": {
   "earth": {
    "items": 5485,
    "matched": 3788,
-   "by_yahoo": 1953,
+   "by_yahoo": 1952,
    "ambiguous": 0,
    "unmatched": 750
   }
@@ -42,32 +42,32 @@
   "stopped": "Amazon APIの利用資格がありません（403）"
  },
  "rakuten": {
-  "targets": 4438,
-  "done": 4383,
+  "targets": 7756,
+  "done": 4389,
   "failed": 0,
   "last_error": "",
   "stopped": "時間切れ（残りは次回）"
  },
  "yahoo": {
   "targets": 9000,
-  "done": 2558,
+  "done": 2559,
   "failed": 0,
   "errors": {},
   "last_error": "",
   "first_400": "",
   "stopped": "時間切れ（残りは次回）",
-  "skipped_not_due": 4879,
+  "skipped_not_due": 2908,
   "limited_429": 0,
   "first_429": ""
  },
  "item_check": {
-  "checked": 3614,
-  "changed": 22,
-  "failed": 0,
-  "last_error": "",
+  "checked": 3558,
+  "changed": 21,
+  "failed": 1,
+  "last_error": "GET失敗 https://store.shopping.yahoo.co.jp/ecjoyecj24/21083342.html: HTTP 404 '<!DOCTYPE html><html><head><meta charSet=\"utf-8\" data-next-head=\"\"/><link rel=\"stylesheet\" href=\"https://s.yimg.jp/images/s",
   "disabled": false
  },
  "variants_fixed": 0,
- "finished": "2026-12-22T02:35+09:00",
- "items": 5424
+ "finished": "2026-12-22T10:10+09:00",
+ "items": 5410
 }
