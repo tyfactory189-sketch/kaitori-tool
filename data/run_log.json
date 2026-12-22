@@ -1,18 +1,18 @@
 {
- "started": "2026-12-22T11:45+09:00",
+ "started": "2026-12-22T14:42+09:00",
  "model_match": {
   "earth": {
    "items": 5485,
-   "matched": 3788,
-   "by_yahoo": 1926,
+   "matched": 3787,
+   "by_yahoo": 1922,
    "ambiguous": 0,
-   "unmatched": 750
+   "unmatched": 751
   }
  },
  "x_hot": {
   "posts": 393,
   "items": 44,
-  "updated": "2026-12-22T02:04:46.057Z",
+  "updated": "2026-12-22T05:04:47.043Z",
   "stats": {
    "momonnusan": "初回 0件",
    "MATCHANFIRE": "初回 0件",
@@ -35,41 +35,39 @@
   "found": 0
  },
  "amazon": {
-  "targets": 19297,
+  "targets": 19332,
   "done": 0,
   "failed": 1,
   "last_error": "Amazon 403（{\"message\":\"Your account does not currently meet the eligibility requirements.\",\"reason\":\"AssociateNotEligible\",\"type\":\"AccessDeniedException\"}）",
   "stopped": "Amazon APIの利用資格がありません（403）"
  },
  "rakuten": {
-  "targets": 6013,
-  "done": 6013,
+  "targets": 1076,
+  "done": 1076,
   "failed": 0,
   "last_error": "",
   "stopped": ""
  },
  "yahoo": {
   "targets": 9000,
-  "done": 3972,
-  "failed": 1,
-  "errors": {
-   "HTTP 400": 1
-  },
-  "last_error": "GET失敗 https://shopping.yahooapis.jp/ShoppingWebService/V3/itemSearch: HTTP 400 '{\"Error\":{\"Code\":500,\"Message\":\"\\\\\"Request failed with status code 400\\\\\"\"}}'",
-  "first_400": "10458977962789: GET失敗 https://shopping.yahooapis.jp/ShoppingWebService/V3/itemSearch: HTTP 400 '{\"Error\":{\"Code\":500,\"Message\":\"\\\\\"Request failed with status code 400\\\\\"\"}}'",
+  "done": 3966,
+  "failed": 0,
+  "errors": {},
+  "last_error": "",
+  "first_400": "",
   "stopped": "時間切れ（残りは次回）",
-  "skipped_not_due": 1974,
+  "skipped_not_due": 4693,
   "limited_429": 0,
   "first_429": ""
  },
  "item_check": {
-  "checked": 2038,
-  "changed": 29,
-  "failed": 1,
-  "last_error": "GET失敗 https://store.shopping.yahoo.co.jp/murauchi3/4573102615817.html: HTTP 500 '<!DOCTYPE html><html><head><meta charSet=\"utf-8\" data-next-head=\"\"/><link rel=\"stylesheet\" href=\"https://s.yimg.jp/imag",
+  "checked": 1858,
+  "changed": 17,
+  "failed": 0,
+  "last_error": "",
   "disabled": false
  },
  "variants_fixed": 0,
- "finished": "2026-12-22T14:25+09:00",
- "items": 5433
+ "finished": "2026-12-22T17:22+09:00",
+ "items": 5470
 }
