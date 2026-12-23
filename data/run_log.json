@@ -1,5 +1,5 @@
 {
- "started": "2026-12-23T23:21+09:00",
+ "started": "2026-12-24T05:34+09:00",
  "model_match": {
   "earth": {
    "items": 5485,
@@ -39,35 +39,35 @@
  "model_lookup": {
   "todo": 1,
   "searched": 1,
-  "found": 0
+  "found": 1
  },
  "rakuten": {
-  "targets": 9410,
-  "done": 4337,
+  "targets": 6997,
+  "done": 4214,
   "failed": 0,
   "last_error": "",
-  "stopped": ""
+  "stopped": "時間切れ（残りは次回）"
  },
  "yahoo": {
   "targets": 9000,
-  "done": 2553,
+  "done": 2548,
   "failed": 0,
   "errors": {},
   "last_error": "",
   "first_400": "",
   "stopped": "時間切れ（残りは次回）",
-  "skipped_not_due": 5953,
+  "skipped_not_due": 4538,
   "limited_429": 0,
   "first_429": ""
  },
  "item_check": {
-  "checked": 3258,
-  "changed": 22,
+  "checked": 2533,
+  "changed": 18,
   "failed": 0,
   "last_error": "",
   "disabled": false
  },
  "variants_fixed": 0,
- "finished": "2026-12-24T02:01+09:00",
- "items": 5575
+ "finished": "2026-12-24T08:14+09:00",
+ "items": 5584
 }
