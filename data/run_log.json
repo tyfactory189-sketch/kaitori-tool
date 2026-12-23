@@ -1,5 +1,5 @@
 {
- "started": "2026-12-23T07:56+09:00",
+ "started": "2026-12-23T14:43+09:00",
  "model_match": {
   "earth": {
    "items": 5485,
@@ -12,7 +12,7 @@
  "x_hot": {
   "posts": 393,
   "items": 44,
-  "updated": "2026-12-22T11:04:44.957Z",
+  "updated": "2026-12-23T05:04:48.581Z",
   "stats": {
    "momonnusan": "初回 0件",
    "MATCHANFIRE": "初回 0件",
@@ -35,39 +35,39 @@
   "found": 0
  },
  "amazon": {
-  "targets": 19465,
+  "targets": 19469,
   "done": 0,
   "failed": 1,
   "last_error": "Amazon 403（{\"message\":\"Your account does not currently meet the eligibility requirements.\",\"reason\":\"AssociateNotEligible\",\"type\":\"AccessDeniedException\"}）",
   "stopped": "Amazon APIの利用資格がありません（403）"
  },
  "rakuten": {
-  "targets": 11291,
-  "done": 4370,
+  "targets": 11514,
+  "done": 6803,
   "failed": 0,
   "last_error": "",
   "stopped": "時間切れ（残りは次回）"
  },
  "yahoo": {
   "targets": 9000,
-  "done": 2557,
+  "done": 3975,
   "failed": 0,
   "errors": {},
   "last_error": "",
   "first_400": "",
   "stopped": "時間切れ（残りは次回）",
-  "skipped_not_due": 3481,
+  "skipped_not_due": 3697,
   "limited_429": 0,
   "first_429": ""
  },
  "item_check": {
-  "checked": 2494,
-  "changed": 22,
-  "failed": 0,
-  "last_error": "",
+  "checked": 3266,
+  "changed": 23,
+  "failed": 1,
+  "last_error": "GET失敗 https://store.shopping.yahoo.co.jp/pc-akindo/hd-lx1225-w.html: HTTP 500 '<!DOCTYPE html><html><head><meta charSet=\"utf-8\" data-next-head=\"\"/><link rel=\"stylesheet\" href=\"https://s.yimg.jp/images",
   "disabled": false
  },
  "variants_fixed": 0,
- "finished": "2026-12-23T10:36+09:00",
- "items": 5558
+ "finished": "2026-12-23T17:23+09:00",
+ "items": 5534
 }
