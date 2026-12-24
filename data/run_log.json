@@ -1,10 +1,10 @@
 {
- "started": "2026-12-24T13:01+09:00",
+ "started": "2026-12-24T19:06+09:00",
  "model_match": {
   "earth": {
    "items": 5485,
    "matched": 3785,
-   "by_yahoo": 1920,
+   "by_yahoo": 1922,
    "ambiguous": 0,
    "unmatched": 753
   }
@@ -35,39 +35,39 @@
   "found": 0
  },
  "amazon": {
-  "targets": 19475,
+  "targets": 19474,
   "done": 0,
   "failed": 1,
   "last_error": "Amazon 403（{\"message\":\"Your account does not currently meet the eligibility requirements.\",\"reason\":\"AssociateNotEligible\",\"type\":\"AccessDeniedException\"}）",
   "stopped": "Amazon APIの利用資格がありません（403）"
  },
  "rakuten": {
-  "targets": 3384,
-  "done": 3384,
+  "targets": 12230,
+  "done": 4369,
   "failed": 0,
   "last_error": "",
-  "stopped": ""
+  "stopped": "時間切れ（残りは次回）"
  },
  "yahoo": {
   "targets": 9000,
-  "done": 3973,
+  "done": 2563,
   "failed": 0,
   "errors": {},
   "last_error": "",
   "first_400": "",
   "stopped": "時間切れ（残りは次回）",
-  "skipped_not_due": 3553,
+  "skipped_not_due": 3722,
   "limited_429": 0,
   "first_429": ""
  },
  "item_check": {
-  "checked": 963,
-  "changed": 4,
-  "failed": 0,
-  "last_error": "",
+  "checked": 3700,
+  "changed": 20,
+  "failed": 1,
+  "last_error": "GET失敗 https://store.shopping.yahoo.co.jp/camera-no-ohbayashi/4549980458181.html: HTTP 500 '<!DOCTYPE html><html><head><meta charSet=\"utf-8\" data-next-head=\"\"/><link rel=\"stylesheet\" href=\"https://s.yi",
   "disabled": false
  },
  "variants_fixed": 0,
- "finished": "2026-12-24T15:41+09:00",
- "items": 5557
+ "finished": "2026-12-24T21:46+09:00",
+ "items": 5538
 }
