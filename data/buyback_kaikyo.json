@@ -3338,7 +3338,7 @@
  {
   "jan": "0815820025238",
   "name": "Meta Quest 3S 128GB",
-  "price": 50100,
+  "price": 50200,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3362,7 +3362,7 @@
  {
   "jan": "4549995687149",
   "name": "AirPods Max 2 MHWK4ZA/A ミッドナイト",
-  "price": 64500,
+  "price": 65000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3374,7 +3374,7 @@
  {
   "jan": "0850049670302",
   "name": "SpaceX 02535001 Starlink Mini WiFiルーター内蔵 スターリンクミニ",
-  "price": 20700,
+  "price": 21000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -4664,13 +4664,13 @@
  {
   "jan": "4547410555844",
   "name": "instax mini Evo チェキ Limited Edition PINK",
-  "price": 53000,
+  "price": 51000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4547410520088",
   "name": "instax mini Evo チェキ USB ブラック",
-  "price": 25500,
+  "price": 25800,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -5276,7 +5276,7 @@
  {
   "jan": "0085126585655",
   "name": "SIGMA 18-50mm F2.8 DC DN [ソニーE用]",
-  "price": 55000,
+  "price": 54000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -5652,27 +5652,33 @@
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
+  "jan": "4549995744101",
+  "name": "AirPods Max 2 MKU14ZA/A シルバー(RED)",
+  "price": 65000,
+  "url": "https://www.mobile-ichiban.com/Prod/2"
+ },
+ {
   "jan": "4549995687163",
   "name": "AirPods Max 2 MHWM4ZA/A ブルー",
-  "price": 64500,
+  "price": 65000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4549995687156",
   "name": "AirPods Max 2 MHWL4ZA/A スターライト",
-  "price": 64500,
+  "price": 65000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4549995687170",
   "name": "AirPods Max 2 MHWN4ZA/A オレンジ",
-  "price": 64500,
+  "price": 65000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4549995687187",
   "name": "AirPods Max 2 MHWP4ZA/A パープル",
-  "price": 64500,
+  "price": 65000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -5684,7 +5690,7 @@
  {
   "jan": "4548736171817",
   "name": "SONY WF-1000XM6 SZ プラチナシルバー",
-  "price": 31500,
+  "price": 31000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -7214,7 +7220,7 @@
  {
   "jan": "4960371006734",
   "name": "TAMRON 17-70mm F/2.8 Di III-A VC RXD (Model B070)",
-  "price": 64000,
+  "price": 62000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
