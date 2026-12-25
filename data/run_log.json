@@ -1,10 +1,10 @@
 {
- "started": "2026-12-25T19:14+09:00",
+ "started": "2026-12-26T03:38+09:00",
  "model_match": {
   "earth": {
    "items": 5485,
    "matched": 3790,
-   "by_yahoo": 1922,
+   "by_yahoo": 1920,
    "ambiguous": 0,
    "unmatched": 748
   }
@@ -12,7 +12,7 @@
  "x_hot": {
   "posts": 393,
   "items": 44,
-  "updated": "2026-12-25T05:04:46.938Z",
+  "updated": "2026-12-25T11:04:26.167Z",
   "stats": {
    "momonnusan": "初回 0件",
    "MATCHANFIRE": "初回 0件",
@@ -42,34 +42,32 @@
   "stopped": "Amazon APIの利用資格がありません（403）"
  },
  "rakuten": {
-  "targets": 4335,
-  "done": 4335,
+  "targets": 10920,
+  "done": 4395,
   "failed": 0,
   "last_error": "",
-  "stopped": ""
+  "stopped": "時間切れ（残りは次回）"
  },
  "yahoo": {
   "targets": 9000,
-  "done": 2600,
-  "failed": 1,
-  "errors": {
-   "HTTP 400": 1
-  },
-  "last_error": "GET失敗 https://shopping.yahooapis.jp/ShoppingWebService/V3/itemSearch: HTTP 400 '{\"Error\":{\"Code\":500,\"Message\":\"\\\\\"Request failed with status code 400\\\\\"\"}}'",
-  "first_400": "10458977962789: GET失敗 https://shopping.yahooapis.jp/ShoppingWebService/V3/itemSearch: HTTP 400 '{\"Error\":{\"Code\":500,\"Message\":\"\\\\\"Request failed with status code 400\\\\\"\"}}'",
+  "done": 2588,
+  "failed": 0,
+  "errors": {},
+  "last_error": "",
+  "first_400": "",
   "stopped": "時間切れ（残りは次回）",
-  "skipped_not_due": 5767,
+  "skipped_not_due": 2863,
   "limited_429": 0,
   "first_429": ""
  },
  "item_check": {
-  "checked": 3327,
-  "changed": 21,
+  "checked": 3731,
+  "changed": 16,
   "failed": 0,
   "last_error": "",
   "disabled": false
  },
  "variants_fixed": 0,
- "finished": "2026-12-25T21:54+09:00",
- "items": 5687
+ "finished": "2026-12-26T06:19+09:00",
+ "items": 5666
 }
