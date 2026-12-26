@@ -1,10 +1,10 @@
 {
- "started": "2026-12-26T18:43+09:00",
+ "started": "2026-12-26T21:23+09:00",
  "model_match": {
   "earth": {
    "items": 5485,
    "matched": 3790,
-   "by_yahoo": 1923,
+   "by_yahoo": 1922,
    "ambiguous": 0,
    "unmatched": 748
   }
@@ -12,7 +12,7 @@
  "x_hot": {
   "posts": 393,
   "items": 44,
-  "updated": "2026-12-26T02:04:38.058Z",
+  "updated": "2026-12-26T11:04:48.441Z",
   "stats": {
    "momonnusan": "初回 0件",
    "MATCHANFIRE": "初回 0件",
@@ -35,39 +35,39 @@
   "found": 0
  },
  "amazon": {
-  "targets": 19477,
+  "targets": 19470,
   "done": 0,
   "failed": 1,
   "last_error": "Amazon 403（{\"message\":\"Your account does not currently meet the eligibility requirements.\",\"reason\":\"AssociateNotEligible\",\"type\":\"AccessDeniedException\"}）",
   "stopped": "Amazon APIの利用資格がありません（403）"
  },
  "rakuten": {
-  "targets": 16166,
-  "done": 4422,
+  "targets": 12202,
+  "done": 6817,
   "failed": 0,
   "last_error": "",
   "stopped": "時間切れ（残りは次回）"
  },
  "yahoo": {
   "targets": 9000,
-  "done": 2599,
+  "done": 3963,
   "failed": 0,
   "errors": {},
   "last_error": "",
   "first_400": "",
   "stopped": "時間切れ（残りは次回）",
-  "skipped_not_due": 411,
+  "skipped_not_due": 2296,
   "limited_429": 0,
   "first_429": ""
  },
  "item_check": {
-  "checked": 3732,
-  "changed": 24,
-  "failed": 1,
-  "last_error": "GET失敗 https://store.shopping.yahoo.co.jp/d-price-ys/jri-g100-wo.html: HTTP 500 '<!DOCTYPE html><html><head><meta charSet=\"utf-8\" data-next-head=\"\"/><link rel=\"stylesheet\" href=\"https://s.yimg.jp/image",
+  "checked": 1071,
+  "changed": 9,
+  "failed": 0,
+  "last_error": "",
   "disabled": false
  },
  "variants_fixed": 0,
- "finished": "2026-12-26T21:23+09:00",
- "items": 5687
+ "finished": "2026-12-27T00:04+09:00",
+ "items": 5654
 }
