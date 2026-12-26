@@ -1,10 +1,10 @@
 {
- "started": "2026-12-26T10:03+09:00",
+ "started": "2026-12-26T18:43+09:00",
  "model_match": {
   "earth": {
    "items": 5485,
    "matched": 3790,
-   "by_yahoo": 1925,
+   "by_yahoo": 1923,
    "ambiguous": 0,
    "unmatched": 748
   }
@@ -12,7 +12,7 @@
  "x_hot": {
   "posts": 393,
   "items": 44,
-  "updated": "2026-12-25T11:04:26.167Z",
+  "updated": "2026-12-26T02:04:38.058Z",
   "stats": {
    "momonnusan": "初回 0件",
    "MATCHANFIRE": "初回 0件",
@@ -35,41 +35,39 @@
   "found": 0
  },
  "amazon": {
-  "targets": 19479,
+  "targets": 19477,
   "done": 0,
   "failed": 1,
   "last_error": "Amazon 403（{\"message\":\"Your account does not currently meet the eligibility requirements.\",\"reason\":\"AssociateNotEligible\",\"type\":\"AccessDeniedException\"}）",
   "stopped": "Amazon APIの利用資格がありません（403）"
  },
  "rakuten": {
-  "targets": 8610,
-  "done": 4430,
+  "targets": 16166,
+  "done": 4422,
   "failed": 0,
   "last_error": "",
   "stopped": "時間切れ（残りは次回）"
  },
  "yahoo": {
   "targets": 9000,
-  "done": 2590,
-  "failed": 1,
-  "errors": {
-   "HTTP 400": 1
-  },
-  "last_error": "GET失敗 https://shopping.yahooapis.jp/ShoppingWebService/V3/itemSearch: HTTP 400 '{\"Error\":{\"Code\":500,\"Message\":\"\\\\\"Request failed with status code 400\\\\\"\"}}'",
-  "first_400": "10458977962789: GET失敗 https://shopping.yahooapis.jp/ShoppingWebService/V3/itemSearch: HTTP 400 '{\"Error\":{\"Code\":500,\"Message\":\"\\\\\"Request failed with status code 400\\\\\"\"}}'",
+  "done": 2599,
+  "failed": 0,
+  "errors": {},
+  "last_error": "",
+  "first_400": "",
   "stopped": "時間切れ（残りは次回）",
-  "skipped_not_due": 1958,
+  "skipped_not_due": 411,
   "limited_429": 0,
   "first_429": ""
  },
  "item_check": {
-  "checked": 2148,
-  "changed": 20,
-  "failed": 0,
-  "last_error": "",
+  "checked": 3732,
+  "changed": 24,
+  "failed": 1,
+  "last_error": "GET失敗 https://store.shopping.yahoo.co.jp/d-price-ys/jri-g100-wo.html: HTTP 500 '<!DOCTYPE html><html><head><meta charSet=\"utf-8\" data-next-head=\"\"/><link rel=\"stylesheet\" href=\"https://s.yimg.jp/image",
   "disabled": false
  },
  "variants_fixed": 0,
- "finished": "2026-12-26T12:43+09:00",
- "items": 5703
+ "finished": "2026-12-26T21:23+09:00",
+ "items": 5687
 }
