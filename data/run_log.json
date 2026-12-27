@@ -1,18 +1,18 @@
 {
- "started": "2026-12-27T11:43+09:00",
+ "started": "2026-12-27T14:29+09:00",
  "model_match": {
   "earth": {
    "items": 5485,
-   "matched": 3790,
-   "by_yahoo": 1920,
+   "matched": 3795,
+   "by_yahoo": 1923,
    "ambiguous": 0,
-   "unmatched": 748
+   "unmatched": 743
   }
  },
  "x_hot": {
   "posts": 393,
   "items": 44,
-  "updated": "2026-12-27T02:04:47.215Z",
+  "updated": "2026-12-27T05:04:47.289Z",
   "stats": {
    "momonnusan": "初回 0件",
    "MATCHANFIRE": "初回 0件",
@@ -29,11 +29,6 @@
    "nao70_king": "初回 0件"
   }
  },
- "model_lookup": {
-  "todo": 0,
-  "searched": 0,
-  "found": 0
- },
  "amazon": {
   "targets": 19470,
   "done": 0,
@@ -41,33 +36,38 @@
   "last_error": "Amazon 403（{\"message\":\"Your account does not currently meet the eligibility requirements.\",\"reason\":\"AssociateNotEligible\",\"type\":\"AccessDeniedException\"}）",
   "stopped": "Amazon APIの利用資格がありません（403）"
  },
+ "model_lookup": {
+  "todo": 9,
+  "searched": 9,
+  "found": 2
+ },
  "rakuten": {
-  "targets": 9169,
-  "done": 6833,
+  "targets": 3326,
+  "done": 3326,
   "failed": 0,
   "last_error": "",
-  "stopped": "時間切れ（残りは次回）"
+  "stopped": ""
  },
  "yahoo": {
   "targets": 9000,
-  "done": 3983,
+  "done": 2583,
   "failed": 0,
   "errors": {},
   "last_error": "",
   "first_400": "",
   "stopped": "時間切れ（残りは次回）",
-  "skipped_not_due": 2137,
+  "skipped_not_due": 3051,
   "limited_429": 0,
   "first_429": ""
  },
  "item_check": {
-  "checked": 3298,
-  "changed": 22,
+  "checked": 2574,
+  "changed": 23,
   "failed": 0,
   "last_error": "",
   "disabled": false
  },
  "variants_fixed": 0,
- "finished": "2026-12-27T14:23+09:00",
- "items": 5672
+ "finished": "2026-12-27T17:09+09:00",
+ "items": 5670
 }

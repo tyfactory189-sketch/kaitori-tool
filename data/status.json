@@ -4,20 +4,20 @@
  },
  "shouten": {
   "count": 2404,
-  "updated": "2026-12-27T07:28+09:00",
+  "updated": "2026-12-27T15:17+09:00",
   "error": ""
  },
  "morimori": {
   "error": "2026-10-23T07:24+09:00 GET失敗 https://www.morimori-kaitori.jp/: Failed to perform, curl: (28) Connection timed out after 30001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
  },
  "kaikyo": {
-  "count": 1948,
-  "updated": "2026-12-27T07:30+09:00",
+  "count": 1947,
+  "updated": "2026-12-27T15:19+09:00",
   "error": ""
  },
  "earth": {
   "count": 5485,
-  "updated": "2026-12-27T07:35+09:00",
+  "updated": "2026-12-27T15:25+09:00",
   "error": ""
  }
 }
