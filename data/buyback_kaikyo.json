@@ -14,7 +14,7 @@
  {
   "jan": "4942857251746",
   "name": "arrows We3 F-52G 4G+64G docomo [ホワイト]",
-  "price": 21000,
+  "price": 20500,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
@@ -27,6 +27,12 @@
   "jan": "4549995560084",
   "name": "iPad 11インチ 第11世代 Wi-Fi 128GB MD4A4J/A [ブルー]",
   "price": 66000,
+  "url": "https://www.mobile-ichiban.com/Prod/1"
+ },
+ {
+  "jan": "4549995801156",
+  "name": "Apple AirTag Daruma 2027年限定 MMN74J/A",
+  "price": 2500,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
@@ -1100,7 +1106,7 @@
  {
   "jan": "4942857251739",
   "name": "arrows We3 F-52G 4G+64G docomo [ブラック]",
-  "price": 21000,
+  "price": 20500,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
@@ -1387,7 +1393,7 @@
  },
  {
   "jan": "4549995682359",
-  "name": "Apple AirTag Daruma 限定 MHXA4J/A",
+  "name": "Apple AirTag Daruma 2026年限定 MHXA4J/A",
   "price": 2000,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
@@ -2648,7 +2654,7 @@
  {
   "jan": "4942857251722",
   "name": "arrows We3 F-52G 4G+64G docomo [ライトブルー]",
-  "price": 21000,
+  "price": 20500,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
@@ -2882,25 +2888,25 @@
  {
   "jan": "4549995662047",
   "name": "iPad Air 11インチ Wi-Fi 256GB 第8世代 MH364J/A ブルー",
-  "price": 116000,
+  "price": 115000,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
   "jan": "4549995662030",
   "name": "iPad Air 11インチ Wi-Fi 256GB 第8世代 MH354J/A スペースグレイ",
-  "price": 116000,
+  "price": 115000,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
   "jan": "4549995662054",
   "name": "iPad Air 11インチ Wi-Fi 256GB 第8世代 MH374J/A スターライト",
-  "price": 116000,
+  "price": 115000,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
   "jan": "4549995662061",
   "name": "iPad Air 11インチ Wi-Fi 256GB 第8世代 MH394J/A パープル",
-  "price": 116000,
+  "price": 115000,
   "url": "https://www.mobile-ichiban.com/Prod/1"
  },
  {
@@ -3308,7 +3314,7 @@
  {
   "jan": "4948872417525",
   "name": "PS5 ワイヤレスコントローラー “グランド・セフト・オートVI” ブラック リミテッドエディション CFI-ZCT2JZH",
-  "price": 16000,
+  "price": 15500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3333,12 +3339,6 @@
   "jan": "4948872016490",
   "name": "PlayStation VR2 CFIJ-17000",
   "price": 47300,
-  "url": "https://www.mobile-ichiban.com/Prod/2"
- },
- {
-  "jan": "0815820025238",
-  "name": "Meta Quest 3S 128GB",
-  "price": 50300,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -3440,7 +3440,7 @@
  {
   "jan": "4902370552843",
   "name": "Nintendo Switch 2 Proコントローラー",
-  "price": 8200,
+  "price": 8100,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -4050,6 +4050,12 @@
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
+  "jan": "0815820025238",
+  "name": "Meta Quest 3S 128GB",
+  "price": 50300,
+  "url": "https://www.mobile-ichiban.com/Prod/2"
+ },
+ {
   "jan": "0815820025290",
   "name": "Meta Quest 3S 256GB",
   "price": 63200,
@@ -4088,7 +4094,7 @@
  {
   "jan": "0814585022308",
   "name": "Steam Deck OLED 1TB",
-  "price": 161000,
+  "price": 160000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -5522,7 +5528,7 @@
  {
   "jan": "4549995656787",
   "name": "MDHE4J/A MacBook Air 13.6インチ Liquid Retinaディスプレイ ミッドナイト 16G+512GB M5",
-  "price": 180000,
+  "price": 170000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -6086,7 +6092,7 @@
  {
   "jan": "4974305232182",
   "name": "象印 炎舞炊き NX-AB10-BZ [黒]",
-  "price": 91000,
+  "price": 90000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -6300,12 +6306,6 @@
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
-  "jan": "4902370553642",
-  "name": "カービィのエアライダー/Switch 2",
-  "price": 4000,
-  "url": "https://www.mobile-ichiban.com/Prod/2"
- },
- {
   "jan": "4902370536003",
   "name": "Nintendo Switch Joy-Con (L)/(R) グレー",
   "price": 7500,
@@ -6501,6 +6501,12 @@
   "jan": "4988602179231",
   "name": "桃太郎電鉄2 ～あなたの町も きっとある～ 東日本編+西日本編 /Switch 2",
   "price": 4300,
+  "url": "https://www.mobile-ichiban.com/Prod/2"
+ },
+ {
+  "jan": "4902370553642",
+  "name": "カービィのエアライダー/Switch 2",
+  "price": 4000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -7922,19 +7928,19 @@
  {
   "jan": "4549995656664",
   "name": "MDH74J/A MacBook Air 13.6インチ Liquid Retinaディスプレイ シルバー 16G+512GB M5",
-  "price": 180000,
+  "price": 170000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4549995656725",
   "name": "MDHA4J/A MacBook Air 13.6インチ Liquid Retinaディスプレイ スターライト 16G+512GB M5",
-  "price": 180000,
+  "price": 170000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
   "jan": "4549995656848",
   "name": "MDHH4J/A MacBook Air 13.6インチ Liquid Retinaディスプレイ スカイブルー 16G+512GB M5",
-  "price": 180000,
+  "price": 170000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -8864,7 +8870,7 @@
  {
   "jan": "0753759352103",
   "name": "ガーミン vivoactive 6 010-02985-30 [Black/Slate]",
-  "price": 34500,
+  "price": 33500,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -8876,7 +8882,7 @@
  {
   "jan": "0753759352127",
   "name": "ガーミン vivoactive 6 010-02985-32 [Jasper Green/J. Green Metallic]",
-  "price": 34000,
+  "price": 32000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -10382,7 +10388,7 @@
  {
   "jan": "4987176269775",
   "name": "ブラウン シリーズ9 Pro+ 9657cc [マットシルバー]",
-  "price": 29000,
+  "price": 25000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
@@ -10400,7 +10406,7 @@
  {
   "jan": "4987176269867",
   "name": "ブラウン シリーズ9 Pro+ 9617s [マットシルバー]",
-  "price": 27000,
+  "price": 25000,
   "url": "https://www.mobile-ichiban.com/Prod/2"
  },
  {
