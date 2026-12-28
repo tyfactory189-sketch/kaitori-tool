@@ -1,5 +1,5 @@
 {
- "started": "2026-12-28T20:10+09:00",
+ "started": "2026-12-28T22:51+09:00",
  "model_match": {
   "earth": {
    "items": 5485,
@@ -30,7 +30,7 @@
   }
  },
  "amazon": {
-  "targets": 19472,
+  "targets": 19473,
   "done": 0,
   "failed": 1,
   "last_error": "Amazon 403（{\"message\":\"Your account does not currently meet the eligibility requirements.\",\"reason\":\"AssociateNotEligible\",\"type\":\"AccessDeniedException\"}）",
@@ -42,32 +42,34 @@
   "found": 3
  },
  "rakuten": {
-  "targets": 12933,
-  "done": 4447,
+  "targets": 8964,
+  "done": 6825,
   "failed": 0,
   "last_error": "",
   "stopped": "時間切れ（残りは次回）"
  },
  "yahoo": {
   "targets": 9000,
-  "done": 2593,
-  "failed": 0,
-  "errors": {},
-  "last_error": "",
+  "done": 3966,
+  "failed": 2,
+  "errors": {
+   "HTTP 503": 2
+  },
+  "last_error": "GET失敗 https://shopping.yahooapis.jp/ShoppingWebService/V3/itemSearch: HTTP 503 '{\"Error\":{\"Code\":500,\"Message\":\"\\\\\"Request failed with status code 503\\\\\"\"}}'",
   "first_400": "",
   "stopped": "時間切れ（残りは次回）",
-  "skipped_not_due": 1669,
+  "skipped_not_due": 2922,
   "limited_429": 0,
   "first_429": ""
  },
  "item_check": {
-  "checked": 3629,
-  "changed": 15,
+  "checked": 1068,
+  "changed": 10,
   "failed": 0,
   "last_error": "",
   "disabled": false
  },
  "variants_fixed": 0,
- "finished": "2026-12-28T22:50+09:00",
- "items": 5682
+ "finished": "2026-12-29T01:31+09:00",
+ "items": 5648
 }
