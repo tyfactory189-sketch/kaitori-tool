@@ -1,10 +1,10 @@
 {
- "started": "2026-12-29T14:41+09:00",
+ "started": "2026-12-29T17:21+09:00",
  "model_match": {
   "earth": {
    "items": 5485,
    "matched": 3796,
-   "by_yahoo": 1935,
+   "by_yahoo": 1936,
    "ambiguous": 0,
    "unmatched": 742
   }
@@ -37,37 +37,37 @@
   "stopped": "Amazon APIの利用資格がありません（403）"
  },
  "model_lookup": {
-  "todo": 7,
-  "searched": 7,
-  "found": 1
+  "todo": 8,
+  "searched": 8,
+  "found": 2
  },
  "rakuten": {
-  "targets": 4327,
-  "done": 4327,
+  "targets": 3187,
+  "done": 3187,
   "failed": 0,
   "last_error": "",
   "stopped": ""
  },
  "yahoo": {
   "targets": 9000,
-  "done": 3970,
+  "done": 2583,
   "failed": 0,
   "errors": {},
   "last_error": "",
   "first_400": "",
   "stopped": "時間切れ（残りは次回）",
-  "skipped_not_due": 3956,
+  "skipped_not_due": 5728,
   "limited_429": 0,
   "first_429": ""
  },
  "item_check": {
-  "checked": 1904,
+  "checked": 3386,
   "changed": 17,
-  "failed": 0,
-  "last_error": "",
+  "failed": 1,
+  "last_error": "GET失敗 https://store.shopping.yahoo.co.jp/townmallneo/y-xd-sa4900we.html: HTTP 500 '<!DOCTYPE html><html><head><meta charSet=\"utf-8\" data-next-head=\"\"/><link rel=\"stylesheet\" href=\"https://s.yimg.jp/im",
   "disabled": false
  },
  "variants_fixed": 0,
- "finished": "2026-12-29T17:21+09:00",
- "items": 5680
+ "finished": "2026-12-29T20:02+09:00",
+ "items": 5674
 }
