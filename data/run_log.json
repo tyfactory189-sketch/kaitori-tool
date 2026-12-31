@@ -1,73 +1,73 @@
 {
- "started": "2026-12-31T11:46+09:00",
+ "started": "2026-12-31T14:43+09:00",
  "model_match": {
   "earth": {
    "items": 5485,
-   "matched": 3810,
-   "by_yahoo": 1949,
+   "matched": 3813,
+   "by_yahoo": 1951,
    "ambiguous": 0,
-   "unmatched": 728
+   "unmatched": 725
   }
  },
  "x_hot": {
-  "posts": 393,
-  "items": 44,
-  "updated": "2026-12-31T02:04:46.804Z",
+  "posts": 486,
+  "items": 53,
+  "updated": "2026-12-31T05:05:25.946Z",
   "stats": {
-   "momonnusan": "初回 0件",
-   "MATCHANFIRE": "初回 0件",
-   "TKC_sedori": "初回 0件",
-   "kitagawaKeikoji": "初回 0件",
-   "mappy_fukugyo": "初回 0件",
-   "sedori_osaka": "初回 0件",
-   "sutti_kun_01": "初回 0件",
-   "okaidoku_77": "初回 0件",
-   "pepusandeth": "初回 0件",
-   "Sunekajiri_Jon": "初回 0件",
-   "AnzuNotice": "初回 0件",
-   "yahucheck": "初回 0件",
-   "nao70_king": "初回 0件"
+   "momonnusan": "初回 2件",
+   "MATCHANFIRE": "初回 5件",
+   "TKC_sedori": "初回 2件",
+   "kitagawaKeikoji": "初回 13件",
+   "mappy_fukugyo": "初回 13件",
+   "sedori_osaka": "初回 4件",
+   "sutti_kun_01": "初回 10件",
+   "okaidoku_77": "初回 13件",
+   "pepusandeth": "初回 2件",
+   "Sunekajiri_Jon": "初回 12件",
+   "AnzuNotice": "初回 5件",
+   "yahucheck": "初回 16件",
+   "nao70_king": "初回 3件"
   }
  },
  "amazon": {
-  "targets": 19484,
+  "targets": 19486,
   "done": 0,
   "failed": 1,
   "last_error": "Amazon 403（{\"message\":\"Your account does not currently meet the eligibility requirements.\",\"reason\":\"AssociateNotEligible\",\"type\":\"AccessDeniedException\"}）",
   "stopped": "Amazon APIの利用資格がありません（403）"
  },
  "model_lookup": {
-  "todo": 12,
-  "searched": 12,
+  "todo": 8,
+  "searched": 8,
   "found": 2
  },
  "rakuten": {
-  "targets": 1677,
-  "done": 1677,
+  "targets": 9847,
+  "done": 6858,
   "failed": 0,
   "last_error": "",
-  "stopped": ""
+  "stopped": "時間切れ（残りは次回）"
  },
  "yahoo": {
   "targets": 9000,
-  "done": 3932,
+  "done": 3967,
   "failed": 0,
   "errors": {},
   "last_error": "",
   "first_400": "",
   "stopped": "時間切れ（残りは次回）",
-  "skipped_not_due": 4847,
-  "limited_429": 1,
-  "first_429": "18件目のあと（開始から48秒）"
+  "skipped_not_due": 6896,
+  "limited_429": 0,
+  "first_429": ""
  },
  "item_check": {
-  "checked": 2485,
-  "changed": 21,
+  "checked": 2739,
+  "changed": 15,
   "failed": 0,
   "last_error": "",
   "disabled": false
  },
  "variants_fixed": 0,
- "finished": "2026-12-31T14:26+09:00",
- "items": 5690
+ "finished": "2026-12-31T17:23+09:00",
+ "items": 5692
 }
