@@ -1,73 +1,73 @@
 {
- "started": "2027-01-01T17:22+09:00",
+ "started": "2027-01-01T20:42+09:00",
  "model_match": {
   "earth": {
    "items": 5485,
-   "matched": 3817,
-   "by_yahoo": 1952,
+   "matched": 3818,
+   "by_yahoo": 1951,
    "ambiguous": 0,
-   "unmatched": 721
+   "unmatched": 720
   }
  },
  "x_hot": {
-  "posts": 569,
-  "items": 63,
-  "updated": "2027-01-01T05:05:12.134Z",
+  "posts": 584,
+  "items": 67,
+  "updated": "2027-01-01T11:05:15.387Z",
   "stats": {
    "momonnusan": "初回 5件",
    "MATCHANFIRE": "初回 5件",
    "TKC_sedori": "初回 5件",
    "kitagawaKeikoji": "初回 5件",
-   "mappy_fukugyo": "初回 5件",
+   "mappy_fukugyo": "初回 4件",
    "sedori_osaka": "初回 5件",
    "sutti_kun_01": "初回 3件",
    "okaidoku_77": "初回 5件",
    "pepusandeth": "初回 5件",
    "Sunekajiri_Jon": "初回 5件",
    "AnzuNotice": "初回 5件",
-   "yahucheck": "初回 6件",
+   "yahucheck": "初回 16件",
    "nao70_king": "初回 4件"
   }
  },
+ "model_lookup": {
+  "todo": 0,
+  "searched": 0,
+  "found": 0
+ },
  "amazon": {
-  "targets": 19492,
+  "targets": 19493,
   "done": 0,
   "failed": 1,
   "last_error": "Amazon 403（{\"message\":\"Your account does not currently meet the eligibility requirements.\",\"reason\":\"AssociateNotEligible\",\"type\":\"AccessDeniedException\"}）",
   "stopped": "Amazon APIの利用資格がありません（403）"
  },
- "model_lookup": {
-  "todo": 18,
-  "searched": 18,
-  "found": 1
- },
  "rakuten": {
-  "targets": 1300,
-  "done": 1300,
+  "targets": 6581,
+  "done": 6581,
   "failed": 0,
   "last_error": "",
   "stopped": ""
  },
  "yahoo": {
   "targets": 9000,
-  "done": 2555,
+  "done": 3973,
   "failed": 0,
   "errors": {},
   "last_error": "",
   "first_400": "",
   "stopped": "時間切れ（残りは次回）",
-  "skipped_not_due": 7688,
-  "limited_429": 1,
-  "first_429": "12件目のあと（開始から33秒）"
+  "skipped_not_due": 8073,
+  "limited_429": 0,
+  "first_429": ""
  },
  "item_check": {
-  "checked": 2157,
-  "changed": 20,
+  "checked": 1779,
+  "changed": 7,
   "failed": 0,
   "last_error": "",
   "disabled": false
  },
  "variants_fixed": 0,
- "finished": "2027-01-01T20:03+09:00",
- "items": 5704
+ "finished": "2027-01-01T23:23+09:00",
+ "items": 5701
 }
