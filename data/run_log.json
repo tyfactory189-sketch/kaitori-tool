@@ -1,38 +1,33 @@
 {
- "started": "2027-01-01T11:45+09:00",
+ "started": "2027-01-01T14:42+09:00",
  "model_match": {
   "earth": {
    "items": 5485,
-   "matched": 3816,
-   "by_yahoo": 1953,
+   "matched": 3819,
+   "by_yahoo": 1955,
    "ambiguous": 0,
-   "unmatched": 722
+   "unmatched": 719
   }
  },
  "x_hot": {
-  "posts": 558,
-  "items": 62,
-  "updated": "2027-01-01T02:05:13.997Z",
+  "posts": 569,
+  "items": 63,
+  "updated": "2027-01-01T05:05:12.134Z",
   "stats": {
    "momonnusan": "初回 5件",
    "MATCHANFIRE": "初回 5件",
    "TKC_sedori": "初回 5件",
    "kitagawaKeikoji": "初回 5件",
-   "mappy_fukugyo": "初回 6件",
-   "sedori_osaka": "初回 4件",
-   "sutti_kun_01": "初回 5件",
+   "mappy_fukugyo": "初回 5件",
+   "sedori_osaka": "初回 5件",
+   "sutti_kun_01": "初回 3件",
    "okaidoku_77": "初回 5件",
    "pepusandeth": "初回 5件",
    "Sunekajiri_Jon": "初回 5件",
-   "AnzuNotice": "初回 4件",
-   "yahucheck": "初回 16件",
+   "AnzuNotice": "初回 5件",
+   "yahucheck": "初回 6件",
    "nao70_king": "初回 4件"
   }
- },
- "model_lookup": {
-  "todo": 0,
-  "searched": 0,
-  "found": 0
  },
  "amazon": {
   "targets": 19492,
@@ -41,35 +36,38 @@
   "last_error": "Amazon 403（{\"message\":\"Your account does not currently meet the eligibility requirements.\",\"reason\":\"AssociateNotEligible\",\"type\":\"AccessDeniedException\"}）",
   "stopped": "Amazon APIの利用資格がありません（403）"
  },
+ "model_lookup": {
+  "todo": 8,
+  "searched": 8,
+  "found": 2
+ },
  "rakuten": {
-  "targets": 6074,
-  "done": 6074,
+  "targets": 3205,
+  "done": 3205,
   "failed": 0,
   "last_error": "",
   "stopped": ""
  },
  "yahoo": {
   "targets": 9000,
-  "done": 3977,
-  "failed": 1,
-  "errors": {
-   "HTTP 400": 1
-  },
-  "last_error": "GET失敗 https://shopping.yahooapis.jp/ShoppingWebService/V3/itemSearch: HTTP 400 '{\"Error\":{\"Code\":500,\"Message\":\"\\\\\"Request failed with status code 400\\\\\"\"}}'",
-  "first_400": "10458977962789: GET失敗 https://shopping.yahooapis.jp/ShoppingWebService/V3/itemSearch: HTTP 400 '{\"Error\":{\"Code\":500,\"Message\":\"\\\\\"Request failed with status code 400\\\\\"\"}}'",
+  "done": 3970,
+  "failed": 0,
+  "errors": {},
+  "last_error": "",
+  "first_400": "",
   "stopped": "時間切れ（残りは次回）",
-  "skipped_not_due": 3306,
+  "skipped_not_due": 5494,
   "limited_429": 0,
   "first_429": ""
  },
  "item_check": {
-  "checked": 2843,
+  "checked": 2274,
   "changed": 17,
-  "failed": 1,
-  "last_error": "GET失敗 https://store.shopping.yahoo.co.jp/ecjoyecj30/20457297.html: HTTP 404 '<!DOCTYPE html><html><head><meta charSet=\"utf-8\" data-next-head=\"\"/><link rel=\"stylesheet\" href=\"https://s.yimg.jp/images/s",
+  "failed": 0,
+  "last_error": "",
   "disabled": false
  },
  "variants_fixed": 0,
- "finished": "2027-01-01T14:25+09:00",
- "items": 5684
+ "finished": "2027-01-01T17:22+09:00",
+ "items": 5700
 }
