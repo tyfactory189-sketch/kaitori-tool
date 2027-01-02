@@ -1,5 +1,5 @@
 {
- "started": "2027-01-02T08:28+09:00",
+ "started": "2027-01-02T11:44+09:00",
  "model_match": {
   "earth": {
    "items": 5485,
@@ -12,21 +12,21 @@
  "x_hot": {
   "posts": 584,
   "items": 67,
-  "updated": "2027-01-01T11:05:15.387Z",
+  "updated": "2027-01-02T02:04:48.264Z",
   "stats": {
-   "momonnusan": "初回 5件",
-   "MATCHANFIRE": "初回 5件",
-   "TKC_sedori": "初回 5件",
-   "kitagawaKeikoji": "初回 5件",
-   "mappy_fukugyo": "初回 4件",
-   "sedori_osaka": "初回 5件",
-   "sutti_kun_01": "初回 3件",
-   "okaidoku_77": "初回 5件",
-   "pepusandeth": "初回 5件",
-   "Sunekajiri_Jon": "初回 5件",
-   "AnzuNotice": "初回 5件",
-   "yahucheck": "初回 16件",
-   "nao70_king": "初回 4件"
+   "momonnusan": "初回 0件",
+   "MATCHANFIRE": "初回 0件",
+   "TKC_sedori": "初回 0件",
+   "kitagawaKeikoji": "初回 0件",
+   "mappy_fukugyo": "初回 0件",
+   "sedori_osaka": "初回 0件",
+   "sutti_kun_01": "初回 0件",
+   "okaidoku_77": "初回 0件",
+   "pepusandeth": "初回 0件",
+   "Sunekajiri_Jon": "初回 0件",
+   "AnzuNotice": "初回 0件",
+   "yahucheck": "初回 0件",
+   "nao70_king": "初回 0件"
   }
  },
  "model_lookup": {
@@ -42,32 +42,34 @@
   "stopped": "Amazon APIの利用資格がありません（403）"
  },
  "rakuten": {
-  "targets": 8875,
-  "done": 4410,
+  "targets": 8616,
+  "done": 6841,
   "failed": 0,
   "last_error": "",
   "stopped": "時間切れ（残りは次回）"
  },
  "yahoo": {
   "targets": 9000,
-  "done": 2599,
-  "failed": 0,
-  "errors": {},
-  "last_error": "",
+  "done": 3972,
+  "failed": 1,
+  "errors": {
+   "HTTP 429": 1
+  },
+  "last_error": "GET失敗 https://shopping.yahooapis.jp/ShoppingWebService/V3/itemSearch: HTTP 429 '{ \"Status\": 429, \"Message\":\"Too Many Requests\" }\\n'",
   "first_400": "",
   "stopped": "時間切れ（残りは次回）",
-  "skipped_not_due": 3306,
+  "skipped_not_due": 4287,
   "limited_429": 0,
   "first_429": ""
  },
  "item_check": {
-  "checked": 2806,
-  "changed": 21,
+  "checked": 1910,
+  "changed": 8,
   "failed": 0,
   "last_error": "",
   "disabled": false
  },
  "variants_fixed": 0,
- "finished": "2027-01-02T11:08+09:00",
- "items": 5692
+ "finished": "2027-01-02T14:24+09:00",
+ "items": 5656
 }
