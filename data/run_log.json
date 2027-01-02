@@ -1,18 +1,18 @@
 {
- "started": "2027-01-02T11:44+09:00",
+ "started": "2027-01-02T14:40+09:00",
  "model_match": {
   "earth": {
    "items": 5485,
-   "matched": 3821,
-   "by_yahoo": 1953,
+   "matched": 3824,
+   "by_yahoo": 1957,
    "ambiguous": 0,
-   "unmatched": 717
+   "unmatched": 714
   }
  },
  "x_hot": {
   "posts": 584,
   "items": 67,
-  "updated": "2027-01-02T02:04:48.264Z",
+  "updated": "2027-01-02T05:04:47.329Z",
   "stats": {
    "momonnusan": "初回 0件",
    "MATCHANFIRE": "初回 0件",
@@ -29,11 +29,6 @@
    "nao70_king": "初回 0件"
   }
  },
- "model_lookup": {
-  "todo": 0,
-  "searched": 0,
-  "found": 0
- },
  "amazon": {
   "targets": 19496,
   "done": 0,
@@ -41,35 +36,38 @@
   "last_error": "Amazon 403（{\"message\":\"Your account does not currently meet the eligibility requirements.\",\"reason\":\"AssociateNotEligible\",\"type\":\"AccessDeniedException\"}）",
   "stopped": "Amazon APIの利用資格がありません（403）"
  },
+ "model_lookup": {
+  "todo": 12,
+  "searched": 12,
+  "found": 2
+ },
  "rakuten": {
-  "targets": 8616,
-  "done": 6841,
+  "targets": 4807,
+  "done": 4807,
   "failed": 0,
   "last_error": "",
-  "stopped": "時間切れ（残りは次回）"
+  "stopped": ""
  },
  "yahoo": {
   "targets": 9000,
-  "done": 3972,
-  "failed": 1,
-  "errors": {
-   "HTTP 429": 1
-  },
-  "last_error": "GET失敗 https://shopping.yahooapis.jp/ShoppingWebService/V3/itemSearch: HTTP 429 '{ \"Status\": 429, \"Message\":\"Too Many Requests\" }\\n'",
+  "done": 3971,
+  "failed": 0,
+  "errors": {},
+  "last_error": "",
   "first_400": "",
   "stopped": "時間切れ（残りは次回）",
-  "skipped_not_due": 4287,
+  "skipped_not_due": 6916,
   "limited_429": 0,
   "first_429": ""
  },
  "item_check": {
-  "checked": 1910,
-  "changed": 8,
+  "checked": 2003,
+  "changed": 21,
   "failed": 0,
   "last_error": "",
   "disabled": false
  },
  "variants_fixed": 0,
- "finished": "2027-01-02T14:24+09:00",
- "items": 5656
+ "finished": "2027-01-02T17:21+09:00",
+ "items": 5651
 }
